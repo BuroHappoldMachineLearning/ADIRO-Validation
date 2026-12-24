@@ -1,0 +1,8 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+
+# CQ 1.2: the title of each drawing, by its drawing number. For one drawing, add: FILTER (?number = "S101")
+SELECT ?sheet ?number ?title WHERE {
+  ?sheet a admeta:DrawingSheet ;
+         admeta:drawingIdentifier ?number ;
+         admeta:drawingTitle ?title .
+}

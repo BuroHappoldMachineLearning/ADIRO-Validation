@@ -1,0 +1,332 @@
+set,page,number,name,printed_name
+DARR,2,G000,Darrington Library Tenant Improvements,Darrington Library
+DARR,3,G051,Darrington Library Tenant Improvements,Darrington Library
+DARR,4,S101,Darrington Library Tenant Improvements,Darrington Library
+DARR,5,S201,Darrington Library Tenant Improvements,Darrington Library
+DARR,6,S202,Darrington Library Tenant Improvements,Darrington Library
+DARR,7,S301,Darrington Library Tenant Improvements,Darrington Library
+DARR,8,S401,Darrington Library Tenant Improvements,Darrington Library
+DARR,9,AD001,Darrington Library Tenant Improvements,Darrington Library
+DARR,10,AD101,Darrington Library Tenant Improvements,Darrington Library
+DARR,11,AD121,Darrington Library Tenant Improvements,Darrington Library
+DARR,12,A001,Darrington Library Tenant Improvements,Darrington Library
+DARR,13,A101,Darrington Library Tenant Improvements,Darrington Library
+DARR,14,A121,Darrington Library Tenant Improvements,Darrington Library
+DARR,15,A151,Darrington Library Tenant Improvements,Darrington Library
+DARR,16,A201,Darrington Library Tenant Improvements,Darrington Library
+DARR,17,A251,Darrington Library Tenant Improvements,Darrington Library
+DARR,18,A301,Darrington Library Tenant Improvements,Darrington Library
+DARR,19,A351,Darrington Library Tenant Improvements,Darrington Library
+DARR,20,A501,Darrington Library Tenant Improvements,Darrington Library
+DARR,21,A551,Darrington Library Tenant Improvements,Darrington Library
+DARR,22,A601,Darrington Library Tenant Improvements,Darrington Library
+DARR,23,A651,Darrington Library Tenant Improvements,Darrington Library
+DARR,24,A701,Darrington Library Tenant Improvements,Darrington Library
+DARR,25,A801,Darrington Library Tenant Improvements,Darrington Library
+DARR,26,A802,Darrington Library Tenant Improvements,Darrington Library
+DARR,27,A803,Darrington Library Tenant Improvements,Darrington Library
+DARR,28,A851,Darrington Library Tenant Improvements,Darrington Library
+DARR,29,A901,Darrington Library Tenant Improvements,Darrington Library
+DARR,30,M100,Darrington Library Tenant Improvements,Darrington Library
+DARR,31,M200,Darrington Library Tenant Improvements,Darrington Library
+DARR,32,M300,Darrington Library Tenant Improvements,Darrington Library
+DARR,33,M301,Darrington Library Tenant Improvements,Darrington Library
+DARR,34,E001,Darrington Library Tenant Improvements,Darrington Library
+DARR,35,E002,Darrington Library Tenant Improvements,Darrington Library
+DARR,36,E100,Darrington Library Tenant Improvements,Darrington Library
+DARR,37,E200,Darrington Library Tenant Improvements,Darrington Library
+DARR,38,E300,Darrington Library Tenant Improvements,Darrington Library
+DARR,39,E400,Darrington Library Tenant Improvements,Darrington Library
+DARR,40,E500,Darrington Library Tenant Improvements,Darrington Library
+HOLABIRD,1,TS-1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,2,TS-2H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,3,M-0.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,4,M-1.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,5,M-1.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,6,M-1.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,7,M-1.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,8,M-1.5,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,9,M-2.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,10,M-2.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,11,M-2.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,12,M-2.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,13,M-2.5,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,14,M-3.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,15,M-4.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,16,M-4.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,17,M-4.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,18,M-4.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,19,M-4.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,20,M-4.5,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,21,M-4.6,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,22,M-4.7,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,23,M-4.8,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,24,M-4.9,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,25,M-5.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,26,M-5.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,27,M-5.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,28,M-5.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,29,M-5.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,30,M-5.5,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,31,M-5.6,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,32,M-6.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,33,M-6.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,34,M-7.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,35,M-7.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,36,M-7.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,37,M-7.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,38,M-8.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,39,M-8.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,40,M-8.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,41,M-8.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,42,M-9.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,43,M-9.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,44,M-9.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,45,M-9.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,46,M-9.5,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,47,M-10.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,48,M-10.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,49,M-11.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,50,M-12.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,51,MD-1.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,52,UM-1.0H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,53,P-0.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,54,PD-1.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,55,PD-1.2H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,56,P-1.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,57,P-1.2H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,58,P-1.3H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,59,P-1.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,60,P-1.5,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,61,P-1.6,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,62,P-1.7H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,63,P-1.8,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,64,P-1.9,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,65,P-4.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,66,P-4.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,67,P-5.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,68,P-5.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,69,P-5.3H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,70,P-5.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,71,P-5.5H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,72,P-6.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,73,P-7.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,74,P-7.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,75,FP-0.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,76,FP-1.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,77,FP-1.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,78,FP-1.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,79,FP-5.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,80,FP-6.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,81,FP-7.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,82,EL-0.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,83,EL-1.0H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,84,EL-1.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,85,EL-1.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,86,EL-1.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,87,EL-1.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,88,EL-1.5,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,89,EL-1.6,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,90,EL-2.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,91,E-0.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,92,E-0.2H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,93,ED-0.3H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,94,ED-0.4H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,95,E-2.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,96,E-2.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,97,E-2.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,98,E-2.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,99,E-2.5,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,100,E-2.6,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,101,E-3.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,102,E-3.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,103,E-3.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,104,E-3.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,105,E-3.5,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,106,E-4.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,107,E-4.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,108,E-5.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,109,E-5.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,110,E-5.3H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,111,E-6.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,112,E-6.2H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,113,E-6.3H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,114,E-6.4H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,115,E-6.5H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,116,E-7.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,117,E-8.1H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,118,E-8.2H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,119,T-0.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,120,T-0.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,121,T-0.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,122,T-1.0H,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,123,T-1.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,124,T-1.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,125,T-1.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,126,T-1.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,127,T-1.5,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,128,T-1.6,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,131,T-5.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,132,T-5.3,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,133,T-5.4,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,134,T-5.5,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,135,T-5.6,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,145,W-0.1,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,146,W-0.2,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,147,W-1.1A,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,148,W-1.1BC,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+HOLABIRD,149,W-2.0,Holabird Academy replacement (EMS 229),Holabird Academy PK-8
+LCAD,1,A0,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,2,A1.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,3,A1.2,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,4,A2.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,5,A2.2,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,6,A2.3,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,7,A2.4,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,8,A3.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,9,A3.2,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,10,A3.3,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,11,A4.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,12,A4.2,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,13,A4.3,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,14,A4.4,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,15,A5.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,16,A5.2,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,17,A5.3,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,18,A6.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,19,S1.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,20,S1.2,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,21,S1.3,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,22,S1.4,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,23,S1.5,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,24,S2.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,25,S2.2,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,26,S3.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,27,S3.2,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,28,M1.0,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,29,M1.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,30,M1.2,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,31,M2.0,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,32,M2.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,33,P001,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,34,P002,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,35,P100,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,36,P101,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,37,P201,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,38,P300,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,39,E1.0,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,40,E2.0,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,41,E3.0,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,42,E4.0,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,43,E5.0,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,44,E5.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,45,E5.2,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,46,E5.3,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,47,FP0.1,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+LCAD,48,FP2.0,LCAD Base Station #2,New Base Station #2 Facility for: Lincoln County Ambulance District
+UCCS,2,G1.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,3,G2.1.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,4,G2.2.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,5,S1.0,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,6,A0.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,7,A0.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,8,A0.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,9,A0.4,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,10,A0.5,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,11,AD2.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,12,AD3.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,13,A1.1.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,14,A2.1.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,15,A2.1.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,16,A2.1.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,17,A2.1.4,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,18,A2.2.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,19,A3.1.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,20,A3.1.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,21,A3.1.2B,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,22,A3.1.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,23,A3.1.4,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,24,A4.1.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,25,A7.1.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,26,A7.1.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,27,A7.1.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,28,A7.1.4,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,29,A7.1.5,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,30,A8.1.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,31,A8.1.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,32,A8.1.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,33,A8.1.4,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,34,A9.1.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,35,A9.2.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,36,A9.2.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,37,A9.2.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,38,A9.3.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,39,A9.3.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,40,A9.4.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,41,A9.4.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,42,A9.6.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,43,A9.7.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,44,A9.9.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,45,A9.9.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,46,AF2.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,47,AF2.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,48,AF2.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,49,AF2.4,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,50,FP0.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,51,FP2.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,52,P0.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,53,PD2.1.A,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,54,PD2.1.B,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,55,P2.1.A,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,56,P2.1.B,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,57,P2.1.C,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,58,P4.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,59,P7.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,60,M0.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,61,M0.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,62,M0.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,63,MD2.1.A,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,64,MD2.1.B,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,65,MD2.2.A,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,66,M2.1.A,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,67,M2.1.B,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,68,M2.1.C,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,69,M2.2.A,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,70,M2.2.B,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,71,M2.2.C,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,72,M3.1.A,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,73,M3.1.B,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,74,M3.1.C,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,75,M3.2.A,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,76,M3.2.B,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,77,M3.2.C,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,78,M6.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,79,M7.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,80,M8.0,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,81,M8.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,82,E0.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,83,E0.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,84,E0.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,85,ED2.1.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,86,ED2.1.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,87,ED2.1.4,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,88,E2.1.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,89,E2.1.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,90,E2.1.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,91,E2.1.4,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,92,E2.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,94,EMP2.1.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,95,EMP2.1.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,96,EMP2.1.4,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,97,EMP2.2.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,98,EMP2.2.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,99,E3.1.2A,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,100,E3.1.2B,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,101,E3.1.3,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,102,E3.1.4,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,103,E5.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,104,E6.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,105,E7.0,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,106,E7.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,107,E8.1,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion
+UCCS,108,E8.2,UCCS Cybersecurity & Space ISAC Expansion,UCCS Cybersecurity and Space Ecosystem Expansion

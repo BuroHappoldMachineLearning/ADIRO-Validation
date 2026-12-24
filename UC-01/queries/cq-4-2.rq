@@ -1,0 +1,8 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+
+# CQ 4.2: the drawings checked by each person, by the initials printed
+SELECT DISTINCT ?drawing ?person ?name WHERE {
+  ?drawing a admeta:DrawingSheet ;
+           admeta:isCheckedBy ?person .
+  ?person admeta:personName ?name .
+}

@@ -1,0 +1,12 @@
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+
+# UC-DRN CQ 6.2 · Find assertions produced by linking steps that used a subsequently revised index.
+# Include historical assertions and rows without a target value.
+SELECT DISTINCT ?assertion ?target ?usedVersion WHERE {
+  ?step adprov:hasStepKind adprov:EntityLinking ;
+        prov:used          ?usedVersion .
+  ?newer prov:wasRevisionOf+ ?usedVersion .
+  ?assertion adprov:hasInferenceMeta ?step .
+  OPTIONAL { ?assertion adprov:hasValueEntity ?target }
+}

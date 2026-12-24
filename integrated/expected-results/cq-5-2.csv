@@ -1,0 +1,8 @@
+set,page,project,name,discipline,layouts
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_discipline_core#Architectural,68
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_discipline_core#Electrical,6
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_discipline_core#FireLifeSafety,3
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_discipline_core#Lighting,1
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_discipline_core#Mechanical,13
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_discipline_core#Plumbing,18
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_discipline_core#Structural,47

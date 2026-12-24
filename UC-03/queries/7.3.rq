@@ -1,0 +1,27 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+
+# UC-DRN CQ 7.3 · Group target assertions by drawing package and report how each was accepted or whether it is pending.
+# Drawing and layout targets contribute separate rows. One reference can have several assertions.
+SELECT DISTINCT ?scope ?reference ?assertion ?target ?review WHERE {
+  ?set admeta:packageName ?scope .
+  ?drawing admeta:belongsToPackage ?set ;
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?reference .
+  # a reference symbol or an inline reference: not a layout, which contains its references, nor a mention in one
+  ?reference a ?referenceClass .
+  FILTER (?referenceClass IN (adsym:ReferenceSymbol, adsym:InlineLayoutDrawingReference))
+  # a layout target is asserted about the reference, a drawing target about the drawing number in it
+  ?reference admeta:contains? ?subject .
+  ?assertion adprov:assertedAbout    ?subject ;
+             adprov:hasAssertionKind ?kind ;
+             adprov:hasValueEntity   ?target .
+  FILTER (?kind IN (adsym:ReferencedDrawingField, adsym:ReferencedLayoutField))
+  FILTER NOT EXISTS { ?newer adprov:supersedes+ ?assertion ; adprov:hasAcceptance adprov:Accepted }
+  OPTIONAL { ?assertion adprov:hasAcceptance ?status }
+  OPTIONAL { ?assertion adprov:acceptedBy ?acceptedBy }
+  BIND (COALESCE(?status, adprov:Pending) AS ?acceptance)
+  FILTER (?acceptance IN (adprov:Accepted, adprov:Pending))
+  BIND (IF(?acceptance = adprov:Pending, "WaitsForPerson",
+        IF(EXISTS { ?acceptedBy a adprov:Person }, "AcceptedByPerson", "AcceptedByRule")) AS ?review)
+}

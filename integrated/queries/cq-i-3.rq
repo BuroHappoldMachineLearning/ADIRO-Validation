@@ -1,0 +1,17 @@
+PREFIX adcore: <https://w3id.org/adiro/adiro_discipline_core#>
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ-I 3: the drawings of project "LCAD Base Station #2" with a layout that is both Structural and a Detail
+SELECT DISTINCT ?sheet ?number WHERE {
+  ?sheet   a admeta:DrawingSheet ;
+           admeta:belongsToProject ?project ;
+           admeta:contains ?layout .
+  ?project admeta:projectName "LCAD Base Station #2" .
+  ?layout  a admeta:Layout ;
+           adcore:hasDiscipline ?discipline ;
+           admeta:hasProperty ?contentType .
+  ?discipline  a/rdfs:subClassOf* adcore:Structural .
+  ?contentType a admeta:Detail .
+  OPTIONAL { ?sheet admeta:drawingIdentifier ?number }
+}

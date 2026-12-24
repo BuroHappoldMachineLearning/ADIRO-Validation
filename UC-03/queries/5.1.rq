@@ -1,0 +1,26 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+PREFIX adgeom: <https://w3id.org/adiro/adiro_geometry#>
+
+# UC-DRN CQ 5.1 · Locate the source PDF and page for each symbol or inline reference with a drawing-number reading.
+# ?inputText is the text read from the drawing number. Page numbers start at one.
+SELECT DISTINCT ?inputText ?src ?reference ?fileName ?pageNumber WHERE {
+  ?drawing admeta:drawingIdentifier ?src ;
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?reference .
+  # a reference symbol or an inline reference: not a layout, which contains its references, nor a mention in one
+  ?reference a ?referenceClass .
+  FILTER (?referenceClass IN (adsym:ReferenceSymbol, adsym:InlineLayoutDrawingReference))
+  ?reference admeta:contains ?drawingNumber .
+  ?drawingNumber a adsym:DrawingIdentifierMention .
+
+  ?reading adprov:isReadingOf ?drawingNumber ;
+           adprov:readText    ?printed .
+  BIND(STR(?printed) AS ?inputText)
+  # the box of the reference, or of a number in it, gives the page
+  ?reference admeta:contains? ?located .
+  ?located adgeom:hasBoundingBox/adgeom:inCoordinateFrame/adgeom:describesPage ?page .
+  ?page adprov:pageNumber    ?pageNumber ;
+        adprov:belongsToFile ?file .
+  ?file adprov:fileName ?fileName .
+}

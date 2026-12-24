@@ -1,0 +1,12 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+
+# UC-DRN CQ 2.1 · Find symbols pointing to each numbered layout on a numbered drawing.
+# Use ?dst and ?num for the printed pair and ?targetLayout for the layout IRI.
+SELECT DISTINCT ?dst ?num ?symbol ?targetLayout WHERE {
+  ?targetDrawing admeta:drawingIdentifier ?dst ;
+                 admeta:hasLayout ?targetLayout .
+  ?targetLayout admeta:layoutIdentifier ?num .
+  ?symbol a adsym:ReferenceSymbol ;
+          adsym:referencesLayout ?targetLayout .
+}

@@ -1,0 +1,13 @@
+state,set,?reference,?number,?candidateLayout,?unresolvedReason
+before,HOLABIRD,https://example.org/uc03#ref/HOLABIRD-p0004-t268-c0-5-M-4-2,https://example.org/uc03#mention/HOLABIRD-p0004-t268-c0-5-M-4-2/l0,,https://w3id.org/adiro/adiro_provenance#NotFound
+before,HOLABIRD,https://example.org/uc03#ref/HOLABIRD-p0004-t459-c0-5-M-4-2,https://example.org/uc03#mention/HOLABIRD-p0004-t459-c0-5-M-4-2/l0,https://example.org/uc03#layout/HOLABIRD/16/1,https://w3id.org/adiro/adiro_provenance#Pending
+before,HOLABIRD,https://example.org/uc03#ref/HOLABIRD-p0004-t459-c0-5-M-4-2,https://example.org/uc03#mention/HOLABIRD-p0004-t459-c0-5-M-4-2/l0,https://example.org/uc03#layout/HOLABIRD/16/5,https://w3id.org/adiro/adiro_provenance#Pending
+before,HOLABIRD,https://example.org/uc03#ref/HOLABIRD-p0009-t138-c0-5-M-4-2,https://example.org/uc03#mention/HOLABIRD-p0009-t138-c0-5-M-4-2/l0,,https://w3id.org/adiro/adiro_provenance#NotFound
+before,HOLABIRD,https://example.org/uc03#ref/HOLABIRD-p0009-t218-c0-5-M-4-2,https://example.org/uc03#mention/HOLABIRD-p0009-t218-c0-5-M-4-2/l0,https://example.org/uc03#layout/HOLABIRD/16/1,https://w3id.org/adiro/adiro_provenance#Pending
+before,HOLABIRD,https://example.org/uc03#ref/HOLABIRD-p0009-t218-c0-5-M-4-2,https://example.org/uc03#mention/HOLABIRD-p0009-t218-c0-5-M-4-2/l0,https://example.org/uc03#layout/HOLABIRD/16/5,https://w3id.org/adiro/adiro_provenance#Pending
+before,LCAD,https://example.org/uc03#ref/LCAD-p0002-t4-c0-4-A1-1,https://example.org/uc03#mention/LCAD-p0002-t4-c0-4-A1-1/l0,,https://w3id.org/adiro/adiro_provenance#NotFound
+before,UCCS,https://example.org/uc03#ref/UCCS-p0049-t436-c0-4-E0-1,https://example.org/uc03#mention/UCCS-p0049-t436-c0-4-E0-1/l0,,https://w3id.org/adiro/adiro_provenance#NotFound
+before,UCCS,https://example.org/uc03#ref/UCCS-p0051-t510-c0-4-E0-1,https://example.org/uc03#mention/UCCS-p0051-t510-c0-4-E0-1/l0,,https://w3id.org/adiro/adiro_provenance#NotFound
+after,LCAD,https://example.org/uc03#ref/LCAD-p0002-t4-c0-4-A1-1,https://example.org/uc03#mention/LCAD-p0002-t4-c0-4-A1-1/l0,,https://w3id.org/adiro/adiro_provenance#NotFound
+after,UCCS,https://example.org/uc03#ref/UCCS-p0049-t436-c0-4-E0-1,https://example.org/uc03#mention/UCCS-p0049-t436-c0-4-E0-1/l0,,https://w3id.org/adiro/adiro_provenance#NotFound
+after,UCCS,https://example.org/uc03#ref/UCCS-p0051-t510-c0-4-E0-1,https://example.org/uc03#mention/UCCS-p0051-t510-c0-4-E0-1/l0,,https://w3id.org/adiro/adiro_provenance#NotFound

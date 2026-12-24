@@ -1,0 +1,8 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+
+# CQ 1.1: the drawings whose drawing number begins with "S"
+SELECT ?drawing ?number WHERE {
+  ?drawing a admeta:DrawingSheet ;
+           admeta:drawingIdentifier ?number .
+  FILTER (STRSTARTS(?number, "S"))
+}

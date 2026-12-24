@@ -1,0 +1,14 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+
+# UC-DRN CQ 2.2 · Find source drawings for each target drawing and layout number pair.
+# Include both symbols and inline references. The source drawing number is optional.
+SELECT DISTINCT ?dst ?num ?drawing ?drawingIdentifier WHERE {
+  ?targetDrawing admeta:drawingIdentifier ?dst ;
+                 admeta:hasLayout ?targetLayout .
+  ?targetLayout admeta:layoutIdentifier ?num .
+  ?reference adsym:referencesLayout ?targetLayout .
+  ?drawing admeta:drawingIdentifier|admeta:hasLayout [] ;
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?reference .
+  OPTIONAL { ?drawing admeta:drawingIdentifier ?drawingIdentifier }
+}

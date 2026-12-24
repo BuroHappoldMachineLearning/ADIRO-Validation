@@ -1,0 +1,21 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+
+# UC-DRN CQ 4.1 · List printed drawing-number occurrences by source drawing.
+# Embedded numbers have a parent ?reference. A standalone number is itself the reference.
+SELECT DISTINCT ?src ?occurrence ?form ?reference WHERE {
+  ?drawing admeta:drawingIdentifier ?src ;
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?occurrence .
+  {
+    VALUES ?referenceClass { adsym:ReferenceSymbol adsym:InlineLayoutDrawingReference }
+    ?reference a ?referenceClass ;
+               admeta:contains ?occurrence .
+    ?occurrence a adsym:DrawingIdentifierMention .
+    BIND("embedded" AS ?form)
+  }
+  UNION
+  {
+    ?occurrence a adsym:StandaloneDrawingReference .
+    BIND("standalone" AS ?form)
+  }
+}

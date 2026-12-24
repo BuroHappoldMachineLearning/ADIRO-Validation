@@ -1,0 +1,9 @@
+snapshot,set,field_kinds,sheets_in_scope,sheets_with_issue_date,Accepted,Pending,Rejected
+before-review,DARR,IssueDateField,39,5,5,34,0
+before-review,HOLABIRD,IssueDateField,138,138,138,0,0
+before-review,LCAD,IssueDateField,48,48,48,0,0
+before-review,UCCS,IssueDateField,106,101,101,5,0
+after-review,DARR,IssueDateField,39,5,39,0,0
+after-review,HOLABIRD,IssueDateField,138,138,138,0,0
+after-review,LCAD,IssueDateField,48,48,48,0,0
+after-review,UCCS,IssueDateField,106,106,106,0,0

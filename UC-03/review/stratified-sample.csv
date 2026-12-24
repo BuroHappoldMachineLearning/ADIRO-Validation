@@ -1,0 +1,172 @@
+sample_id,set,pdf_page,occurrence_id,stratum,sampling_method,review_focus
+S001,HOLABIRD,5,HOLABIRD:p0004:t737:c0-5:M-1.3,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S002,HOLABIRD,6,HOLABIRD:p0005:t703:c0-5:M-1.2,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S003,HOLABIRD,7,HOLABIRD:p0006:t510:c0-5:M-1.5,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S004,HOLABIRD,8,HOLABIRD:p0007:t560:c0-5:M-1.4,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S005,HOLABIRD,11,HOLABIRD:p0010:t257:c0-5:M-2.2,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S006,HOLABIRD,12,HOLABIRD:p0011:t168:c0-5:M-2.5,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S007,HOLABIRD,13,HOLABIRD:p0012:t180:c0-5:M-2.4,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S008,HOLABIRD,42,HOLABIRD:p0041:t35:c0-5:M-9.2,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S009,HOLABIRD,42,HOLABIRD:p0041:t37:c0-5:M-9.3,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S010,HOLABIRD,43,HOLABIRD:p0042:t326:c0-5:M-9.3,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S011,HOLABIRD,43,HOLABIRD:p0042:t338:c0-5:M-9.1,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S012,HOLABIRD,44,HOLABIRD:p0043:t298:c0-5:M-9.2,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S013,HOLABIRD,44,HOLABIRD:p0043:t320:c0-5:M-9.1,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S014,HOLABIRD,45,HOLABIRD:p0044:t268:c0-5:M-9.5,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S015,HOLABIRD,45,HOLABIRD:p0044:t26:c0-5:M-9.5,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S016,HOLABIRD,45,HOLABIRD:p0044:t280:c0-5:M-9.5,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S017,HOLABIRD,46,HOLABIRD:p0045:t290:c0-5:M-9.4,INL_TIGHT,all_eligible,Inline classification and transcription of drawing and layout numbers
+S018,HOLABIRD,65,HOLABIRD:p0064:t167:c4-11:FP-1.1H,INL_AMP,all_eligible,Inline classification and transcription of drawing and layout numbers
+S019,DARR,2,DARR:p0001:t513:c0-4:A101,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S020,UCCS,15,UCCS:p0014:t100:c0-6:A9.9.2,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S021,UCCS,15,UCCS:p0014:t132:c0-6:A8.1.4,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S022,UCCS,15,UCCS:p0014:t25:c0-6:A8.1.2,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S023,UCCS,15,UCCS:p0014:t43:c0-6:A9.4.2,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S024,UCCS,20,UCCS:p0019:t101:c0-6:A9.9.2,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S025,UCCS,20,UCCS:p0019:t114:c0-6:A9.4.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S026,UCCS,20,UCCS:p0019:t124:c0-6:A9.4.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S027,UCCS,20,UCCS:p0019:t127:c0-6:A9.4.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S028,UCCS,20,UCCS:p0019:t137:c0-6:A9.4.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S029,UCCS,20,UCCS:p0019:t140:c0-6:A9.4.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S030,UCCS,20,UCCS:p0019:t146:c0-6:A9.4.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S031,UCCS,20,UCCS:p0019:t148:c0-6:A9.4.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S032,UCCS,20,UCCS:p0019:t168:c0-6:A9.4.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S033,UCCS,20,UCCS:p0019:t192:c0-6:A9.4.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S034,UCCS,20,UCCS:p0019:t91:c0-6:A9.4.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S035,UCCS,21,UCCS:p0020:t53:c0-6:A9.9.2,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S036,UCCS,21,UCCS:p0020:t63:c0-6:A9.9.2,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S037,UCCS,21,UCCS:p0020:t81:c0-6:A9.9.2,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S038,UCCS,21,UCCS:p0020:t95:c0-6:A9.9.2,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S039,UCCS,26,UCCS:p0025:t51:c0-6:A9.6.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S040,UCCS,50,UCCS:p0049:t436:c0-4:E0.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S041,UCCS,52,UCCS:p0051:t510:c0-4:E0.1,LEG,all_eligible,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S042,DARR,13,DARR:p0012:t167:c0-4:A301,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S043,DARR,13,DARR:p0012:t186:c0-4:A551,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S044,DARR,13,DARR:p0012:t266:c0-4:A201,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S045,DARR,13,DARR:p0012:t81:c0-4:A501,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S046,DARR,18,DARR:p0017:t15:c0-4:A651,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S047,DARR,18,DARR:p0017:t59:c0-4:A601,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S048,DARR,20,DARR:p0019:t191:c0-4:A251,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S049,DARR,27,DARR:p0026:t71:c0-4:A851,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S050,HOLABIRD,4,HOLABIRD:p0003:t758:c0-5:M-5.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S051,HOLABIRD,4,HOLABIRD:p0003:t966:c0-5:M-5.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S052,HOLABIRD,9,HOLABIRD:p0008:t244:c0-5:M-5.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S053,HOLABIRD,70,HOLABIRD:p0069:t88:c0-5:P-7.1,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S054,HOLABIRD,70,HOLABIRD:p0069:t92:c0-5:P-7.1,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S055,LCAD,15,LCAD:p0014:t177:c0-4:A5.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S056,LCAD,24,LCAD:p0023:t15:c0-4:S3.1,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S057,LCAD,24,LCAD:p0023:t184:c0-4:S3.1,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S058,LCAD,25,LCAD:p0024:t100:c0-4:S3.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S059,LCAD,25,LCAD:p0024:t84:c0-4:S3.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S060,UCCS,15,UCCS:p0014:t101:c0-6:A9.9.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S061,UCCS,15,UCCS:p0014:t220:c0-6:A8.1.1,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S062,UCCS,20,UCCS:p0019:t40:c0-6:A9.4.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S063,UCCS,25,UCCS:p0024:t93:c0-6:A9.6.1,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S064,UCCS,26,UCCS:p0025:t50:c0-6:A9.6.1,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S065,UCCS,29,UCCS:p0028:t321:c0-6:A8.1.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S066,UCCS,30,UCCS:p0029:t283:c0-6:A9.3.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S067,UCCS,31,UCCS:p0030:t216:c0-6:A9.1.1,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S068,UCCS,32,UCCS:p0031:t47:c0-6:A9.3.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S069,UCCS,33,UCCS:p0032:t168:c0-6:A9.3.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S070,UCCS,33,UCCS:p0032:t174:c0-6:A9.3.2,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S071,UCCS,44,UCCS:p0043:t101:c0-6:A9.1.1,SYM,random_without_replacement,"Reference symbol or legend example, completeness of layout numbers, and target drawing and layouts"
+S072,DARR,22,DARR:p0021:t215:c2-6:A551,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S073,DARR,22,DARR:p0021:t217:c2-6:A551,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S074,DARR,22,DARR:p0021:t67:c2-6:A651,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S075,HOLABIRD,4,HOLABIRD:p0003:t44:c0-5:M-1.3,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S076,HOLABIRD,4,HOLABIRD:p0003:t83:c0-5:M-1.2,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S077,HOLABIRD,4,HOLABIRD:p0003:t86:c0-5:M-1.2,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S078,HOLABIRD,4,HOLABIRD:p0003:t92:c0-5:M-1.3,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S079,HOLABIRD,5,HOLABIRD:p0004:t204:c0-5:M-1.3,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S080,HOLABIRD,5,HOLABIRD:p0004:t564:c0-5:M-1.3,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S081,HOLABIRD,6,HOLABIRD:p0005:t48:c0-5:M-1.2,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S082,HOLABIRD,7,HOLABIRD:p0006:t56:c0-5:M-1.5,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S083,HOLABIRD,8,HOLABIRD:p0007:t535:c0-5:M-1.4,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S084,HOLABIRD,9,HOLABIRD:p0008:t43:c0-5:M-2.3,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S085,HOLABIRD,9,HOLABIRD:p0008:t63:c0-5:M-2.2,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S086,HOLABIRD,11,HOLABIRD:p0010:t114:c0-5:M-2.2,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S087,HOLABIRD,11,HOLABIRD:p0010:t266:c0-5:M-2.2,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S088,HOLABIRD,12,HOLABIRD:p0011:t48:c0-5:M-2.5,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S089,HOLABIRD,42,HOLABIRD:p0041:t51:c0-5:M-9.2,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S090,HOLABIRD,57,HOLABIRD:p0056:t214:c14-19:P-1.3H,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S091,HOLABIRD,58,HOLABIRD:p0057:t223:c6-11:P-4.1,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S092,HOLABIRD,95,HOLABIRD:p0094:t31:c0-5:E-2.3,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S093,HOLABIRD,95,HOLABIRD:p0094:t67:c0-5:E-2.2,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S094,HOLABIRD,97,HOLABIRD:p0096:t49:c0-5:E-2.2,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S095,HOLABIRD,99,HOLABIRD:p0098:t27:c0-5:E-2.4,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S096,HOLABIRD,101,HOLABIRD:p0100:t47:c0-5:E-3.2,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S097,HOLABIRD,117,HOLABIRD:p0116:t24:c20-26:E-8.2H,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S098,UCCS,40,UCCS:p0039:t13:c14-21:A9.2.3,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S099,UCCS,56,UCCS:p0055:t105:c14-19:P7.1,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S100,UCCS,72,UCCS:p0071:t168:c51-56:M6.1,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S101,UCCS,73,UCCS:p0072:t93:c51-56:M6.1,INL_RUN,random_without_replacement,Inline classification and transcription of drawing and layout numbers
+S102,DARR,38,DARR:p0037:t15:c32-36:E002,NEG_MECH,random_without_replacement,Standalone drawing number or part of an inline reference
+S103,HOLABIRD,2,HOLABIRD:p0001:t321:c0-6:E-5.1H,NEG_MECH,random_without_replacement,Standalone drawing number or part of an inline reference
+S104,HOLABIRD,2,HOLABIRD:p0001:t490:c0-5:T-5.3,NEG_MECH,random_without_replacement,Standalone drawing number or part of an inline reference
+S105,HOLABIRD,3,HOLABIRD:p0002:t160:c0-5:M-5.0,NEG_MECH,random_without_replacement,Standalone drawing number or part of an inline reference
+S106,HOLABIRD,4,HOLABIRD:p0003:t504:c6-11:M-4.8,NEG_MECH,random_without_replacement,Standalone drawing number or part of an inline reference
+S107,HOLABIRD,75,HOLABIRD:p0074:t399:c0-7:FP-1.1H,NEG_MECH,random_without_replacement,Standalone drawing number or part of an inline reference
+S108,HOLABIRD,91,HOLABIRD:p0090:t466:c0-5:E-3.3,NEG_MECH,random_without_replacement,Standalone drawing number or part of an inline reference
+S109,HOLABIRD,91,HOLABIRD:p0090:t519:c0-6:E-6.3H,NEG_MECH,random_without_replacement,Standalone drawing number or part of an inline reference
+S110,LCAD,1,LCAD:p0000:t101:c0-4:A2.3,NEG_MECH,random_without_replacement,Standalone drawing number or part of an inline reference
+S111,UCCS,2,UCCS:p0001:t190:c0-6:A4.1.2,NEG_MECH,random_without_replacement,Standalone drawing number or part of an inline reference
+S112,HOLABIRD,19,HOLABIRD:p0018:t252:c0-5:M-1.4,NEG_REV,random_without_replacement,Standalone drawing number or part of an inline reference
+S113,HOLABIRD,22,HOLABIRD:p0021:t241:c0-5:M-1.5,NEG_REV,random_without_replacement,Standalone drawing number or part of an inline reference
+S114,HOLABIRD,23,HOLABIRD:p0022:t198:c0-5:M-1.1,NEG_REV,random_without_replacement,Standalone drawing number or part of an inline reference
+S115,HOLABIRD,24,HOLABIRD:p0023:t106:c0-5:M-1.1,NEG_REV,random_without_replacement,Standalone drawing number or part of an inline reference
+S116,HOLABIRD,26,HOLABIRD:p0025:t131:c0-5:M-4.0,NEG_REV,random_without_replacement,Standalone drawing number or part of an inline reference
+S117,HOLABIRD,27,HOLABIRD:p0026:t241:c0-5:M-1.1,NEG_REV,random_without_replacement,Standalone drawing number or part of an inline reference
+S118,HOLABIRD,30,HOLABIRD:p0029:t59:c0-5:M-1.1,NEG_REV,random_without_replacement,Standalone drawing number or part of an inline reference
+S119,HOLABIRD,30,HOLABIRD:p0029:t91:c0-5:M-1.1,NEG_REV,random_without_replacement,Standalone drawing number or part of an inline reference
+S120,HOLABIRD,31,HOLABIRD:p0030:t221:c0-5:M-1.1,NEG_REV,random_without_replacement,Standalone drawing number or part of an inline reference
+S121,HOLABIRD,31,HOLABIRD:p0030:t225:c0-5:M-4.1,NEG_REV,random_without_replacement,Standalone drawing number or part of an inline reference
+S122,HOLABIRD,96,HOLABIRD:p0095:t23:c0-6:E-6.1H,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S123,HOLABIRD,96,HOLABIRD:p0095:t24:c0-6:E-6.5H,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S124,HOLABIRD,97,HOLABIRD:p0096:t21:c17-23:E-0.1H,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S125,HOLABIRD,98,HOLABIRD:p0097:t28:c0-6:E-6.5H,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S126,HOLABIRD,99,HOLABIRD:p0098:t28:c0-6:E-6.5H,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S127,HOLABIRD,100,HOLABIRD:p0099:t25:c0-6:E-6.1H,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S128,HOLABIRD,103,HOLABIRD:p0102:t20:c17-23:E-0.1H,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S129,HOLABIRD,103,HOLABIRD:p0102:t23:c51-56:E-5.3H,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S130,HOLABIRD,107,HOLABIRD:p0106:t183:c15-21:E-5.1H,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S131,HOLABIRD,109,HOLABIRD:p0108:t26:c17-23:E-0.1H,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S132,HOLABIRD,109,HOLABIRD:p0108:t30:c51-56:E-5.3H,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S133,LCAD,3,LCAD:p0002:t79:c0-4:A1.1,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S134,LCAD,15,LCAD:p0014:t108:c0-4:A2.1,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S135,LCAD,15,LCAD:p0014:t197:c0-4:A2.1,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S136,LCAD,15,LCAD:p0014:t291:c0-4:A2.1,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S137,LCAD,15,LCAD:p0014:t374:c0-4:A2.1,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S138,LCAD,15,LCAD:p0014:t380:c0-4:A2.1,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S139,LCAD,15,LCAD:p0014:t92:c0-4:A2.1,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S140,LCAD,15,LCAD:p0014:t98:c0-4:A2.1,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S141,LCAD,17,LCAD:p0016:t83:c0-4:A2.1,OOS,random_without_replacement,Whether exclusion from detection was appropriate
+S142,DARR,2,DARR:p0001:t316:c0-5:AD121,DN,random_without_replacement,Reference type and intended target drawing
+S143,DARR,30,DARR:p0029:t429:c0-4:M301,DN,random_without_replacement,Reference type and intended target drawing
+S144,HOLABIRD,2,HOLABIRD:p0001:t161:c0-7:EL-1.0H,DN,random_without_replacement,Reference type and intended target drawing
+S145,HOLABIRD,2,HOLABIRD:p0001:t319:c0-5:M-1.2,DN,random_without_replacement,Reference type and intended target drawing
+S146,HOLABIRD,2,HOLABIRD:p0001:t368:c0-5:E-7.1,DN,random_without_replacement,Reference type and intended target drawing
+S147,HOLABIRD,2,HOLABIRD:p0001:t402:c0-5:M-4.4,DN,random_without_replacement,Reference type and intended target drawing
+S148,HOLABIRD,2,HOLABIRD:p0001:t529:c0-5:M-8.2,DN,random_without_replacement,Reference type and intended target drawing
+S149,HOLABIRD,3,HOLABIRD:p0002:t122:c0-5:M-4.4,DN,random_without_replacement,Reference type and intended target drawing
+S150,HOLABIRD,5,HOLABIRD:p0004:t675:c0-5:M-5.2,DN,random_without_replacement,Reference type and intended target drawing
+S151,HOLABIRD,6,HOLABIRD:p0005:t758:c0-5:M-1.1,DN,random_without_replacement,Reference type and intended target drawing
+S152,HOLABIRD,14,HOLABIRD:p0013:t25:c21-26:M-4.1,DN,random_without_replacement,Reference type and intended target drawing
+S153,HOLABIRD,46,HOLABIRD:p0045:t21:c15-19:M-4.0,DN,random_without_replacement,Reference type and intended target drawing
+S154,HOLABIRD,91,HOLABIRD:p0090:t430:c0-5:E-2.3,DN,random_without_replacement,Reference type and intended target drawing
+S155,LCAD,1,LCAD:p0000:t115:c0-4:A4.4,DN,random_without_replacement,Reference type and intended target drawing
+S156,LCAD,24,LCAD:p0023:t13:c0-4:S3.1,DN,random_without_replacement,Reference type and intended target drawing
+S157,LCAD,24,LCAD:p0023:t239:c0-4:S3.1,DN,random_without_replacement,Reference type and intended target drawing
+S158,LCAD,25,LCAD:p0024:t75:c0-4:S3.2,DN,random_without_replacement,Reference type and intended target drawing
+S159,UCCS,2,UCCS:p0001:t434:c0-6:M2.2.B,DN,random_without_replacement,Reference type and intended target drawing
+S160,UCCS,2,UCCS:p0001:t439:c0-6:M2.2.C,DN,random_without_replacement,Reference type and intended target drawing
+S161,UCCS,18,UCCS:p0017:t128:c6-10:S1.0,DN,random_without_replacement,Reference type and intended target drawing
+S162,UCCS,21,UCCS:p0020:t183:c0-6:A9.9.2,DN,random_without_replacement,Reference type and intended target drawing
+S163,UCCS,27,UCCS:p0026:t446:c0-6:A9.7.1,DN,random_without_replacement,Reference type and intended target drawing
+S164,UCCS,28,UCCS:p0027:t189:c0-6:A9.3.2,DN,random_without_replacement,Reference type and intended target drawing
+S165,UCCS,30,UCCS:p0029:t449:c0-6:A9.3.2,DN,random_without_replacement,Reference type and intended target drawing
+S166,UCCS,30,UCCS:p0029:t487:c0-6:A9.3.2,DN,random_without_replacement,Reference type and intended target drawing
+S167,UCCS,45,UCCS:p0044:t180:c0-6:A9.2.1,DN,random_without_replacement,Reference type and intended target drawing
+S168,UCCS,55,UCCS:p0054:t260:c0-6:P2.1.C,DN,random_without_replacement,Reference type and intended target drawing
+S169,UCCS,56,UCCS:p0055:t125:c0-4:P4.1,DN,random_without_replacement,Reference type and intended target drawing
+S170,UCCS,66,UCCS:p0065:t549:c0-6:M2.1.C,DN,random_without_replacement,Reference type and intended target drawing
+S171,UCCS,68,UCCS:p0067:t258:c0-6:M2.1.A,DN,random_without_replacement,Reference type and intended target drawing

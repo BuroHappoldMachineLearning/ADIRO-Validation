@@ -1,0 +1,13 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym: <https://w3id.org/adiro/adiro_drawing_symbology#>
+
+# UC-DRN CQ 4.2 · List distinct accepted target layouts per destination drawing number.
+# The drawing identified by the mention must contain the target layout.
+SELECT DISTINCT ?dst ?targetLayout WHERE {
+  ?reference admeta:contains ?sheetMention ;
+             adsym:referencesLayout ?targetLayout .
+  ?sheetMention a adsym:DrawingIdentifierMention ;
+                adsym:denotesDrawingSheet ?sheet .
+  ?sheet admeta:drawingIdentifier ?dst ;
+         admeta:hasLayout ?targetLayout .
+}

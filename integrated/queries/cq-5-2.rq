@@ -1,0 +1,16 @@
+PREFIX adcore: <https://w3id.org/adiro/adiro_discipline_core#>
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ 5.2: the disciplines of the layouts of each project, with the number of layouts. A discipline is given as it was
+# recorded, so Lighting is not also counted as Electrical. For one project, add: FILTER (?name = "LCAD Base Station #2")
+SELECT ?project ?name ?discipline (COUNT(DISTINCT ?layout) AS ?layouts) WHERE {
+  ?sheet   a admeta:DrawingSheet ;
+           admeta:belongsToProject ?project ;
+           admeta:contains ?layout .
+  ?project admeta:projectName ?name .
+  ?layout  a admeta:Layout ;
+           adcore:hasDiscipline ?value .
+  ?value   a ?discipline .
+  ?discipline rdfs:subClassOf+ adcore:Discipline .
+} GROUP BY ?project ?name ?discipline

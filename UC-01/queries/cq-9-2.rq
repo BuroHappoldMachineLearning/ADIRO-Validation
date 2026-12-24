@@ -1,0 +1,10 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+
+# CQ 9.2: the drawings in file "MEP-Holabird-Bid-Set-Drawings.pdf"
+SELECT ?drawing WHERE {
+  ?drawing a admeta:DrawingSheet ;
+           admeta:isOnPage ?page .
+  ?page adprov:belongsToFile ?file .
+  ?file adprov:fileName "MEP-Holabird-Bid-Set-Drawings.pdf" .
+}

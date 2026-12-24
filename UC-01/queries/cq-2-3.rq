@@ -1,0 +1,10 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+
+# CQ 2.3: the project the title block of each drawing names. For one drawing, add: FILTER (?number = "S101")
+SELECT DISTINCT ?drawing ?number ?project ?name WHERE {
+  ?drawing admeta:drawingIdentifier ?number .
+  ?titleblock a admeta:Titleblock ;
+              admeta:assertsMetadataFor ?drawing ;
+              admeta:assertsProject     ?project .
+  OPTIONAL { ?project admeta:projectName ?name }
+}

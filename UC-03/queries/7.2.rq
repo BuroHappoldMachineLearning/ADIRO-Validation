@@ -1,0 +1,15 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+
+# UC-DRN CQ 7.2 · Find references with an Inconclusive outcome on the current identifier assertion.
+# Use ?step to inspect the reading activity when recorded.
+SELECT ?src ?reference ?assertion ?step WHERE {
+  ?drawing admeta:drawingIdentifier ?src ;
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?reference .
+  ?assertion adprov:assertedAbout    ?reference ;
+             adprov:hasAssertionKind adsym:ReferenceIdentifiersField ;
+             adprov:hasOutcome       adprov:Inconclusive .
+  FILTER NOT EXISTS { ?newer adprov:supersedes+ ?assertion ; adprov:hasAcceptance adprov:Accepted }
+  OPTIONAL { ?assertion adprov:hasInferenceMeta ?step }
+}

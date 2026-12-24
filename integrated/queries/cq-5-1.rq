@@ -1,0 +1,13 @@
+PREFIX adcore: <https://w3id.org/adiro/adiro_discipline_core#>
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ 5.1: the drawings with at least one layout of the Structural discipline, or of a discipline below it in ADIRO
+SELECT DISTINCT ?sheet ?number WHERE {
+  ?sheet  a admeta:DrawingSheet ;
+          admeta:contains ?layout .
+  ?layout a admeta:Layout ;
+          adcore:hasDiscipline ?discipline .
+  ?discipline a/rdfs:subClassOf* adcore:Structural .
+  OPTIONAL { ?sheet admeta:drawingIdentifier ?number }
+}

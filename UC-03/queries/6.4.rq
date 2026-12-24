@@ -1,0 +1,22 @@
+PREFIX admeta:  <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adprov:  <https://w3id.org/adiro/adiro_provenance#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+# UC-DRN CQ 6.4 · Trace current number, title and scale assertions for identified layouts on numbered drawings.
+# The required ?num excludes unnumbered layouts. A recorded outcome can explain an absent value.
+SELECT ?dst ?num ?layout ?assertion ?kind ?value ?outcome ?step ?run ?acceptance ?acceptedBy ?rule WHERE {
+  ?drawing admeta:drawingIdentifier ?dst ;
+           admeta:hasLayout ?layout .
+  ?layout admeta:layoutIdentifier ?num .
+  ?assertion adprov:assertedAbout    ?layout ;
+             adprov:hasAssertionKind ?kind .
+  FILTER (?kind IN (admeta:LayoutNumberField, admeta:LayoutTitleField, admeta:LayoutScaleField))
+  FILTER NOT EXISTS { ?newer adprov:supersedes+ ?assertion ; adprov:hasAcceptance adprov:Accepted }
+  OPTIONAL { ?assertion adprov:hasLiteralValue ?value }
+  OPTIONAL { ?assertion adprov:hasOutcome ?outcome }
+  OPTIONAL { ?assertion adprov:hasInferenceMeta ?step . OPTIONAL { ?step dcterms:isPartOf ?run } }
+  OPTIONAL { ?assertion adprov:hasAcceptance ?status }
+  OPTIONAL { ?assertion adprov:acceptedBy ?acceptedBy }
+  OPTIONAL { ?assertion adprov:acceptedUnder ?rule }
+  BIND (COALESCE(?status, adprov:Pending) AS ?acceptance)
+}

@@ -1,0 +1,7 @@
+set,page,project,name,contentType,layouts
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_drawing_metadata#Detail,58
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_drawing_metadata#Elevation,26
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_drawing_metadata#Perspective,2
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_drawing_metadata#Plan,20
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_drawing_metadata#Section,42
+LCAD,,https://example.org/uc03#project/LCAD,LCAD Base Station #2,https://w3id.org/adiro/adiro_drawing_metadata#Table,6

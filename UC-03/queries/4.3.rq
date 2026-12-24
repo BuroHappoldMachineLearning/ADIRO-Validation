@@ -1,0 +1,23 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+
+# UC-DRN CQ 4.3 · Return the drawing denoted by each embedded or standalone drawing number.
+# Check for an unbound ?drawing to find unresolved drawing numbers. ?drawingIdentifier is optional.
+SELECT DISTINCT ?src ?occurrence ?drawing ?drawingIdentifier WHERE {
+  ?source admeta:drawingIdentifier ?src ;
+          (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?occurrence .
+  {
+    VALUES ?referenceClass { adsym:ReferenceSymbol adsym:InlineLayoutDrawingReference }
+    ?reference a ?referenceClass ;
+               admeta:contains ?occurrence .
+    ?occurrence a adsym:DrawingIdentifierMention .
+  }
+  UNION
+  {
+    ?occurrence a adsym:StandaloneDrawingReference .
+  }
+  OPTIONAL {
+    ?occurrence adsym:denotesDrawingSheet ?drawing .
+    OPTIONAL { ?drawing admeta:drawingIdentifier ?drawingIdentifier }
+  }
+}

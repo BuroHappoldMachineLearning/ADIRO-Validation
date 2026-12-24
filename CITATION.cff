@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as follows."
+title: "ADIRO Validation"
+type: dataset
+version: 1.0.0
+license: CC-BY-4.0
+authors:
+  - family-names: Huang
+    given-names: Tianyang
+    orcid: "https://orcid.org/0009-0008-3649-7115"
+    affiliation: "Buro Happold Ltd., London, United Kingdom; Birmingham City University, Birmingham, United Kingdom"
+  - family-names: Elnagar
+    given-names: Ahmed
+    orcid: "https://orcid.org/0009-0003-0140-332X"
+    affiliation: "Buro Happold Ltd., London, United Kingdom"
+  - family-names: Lombardi
+    given-names: Alessio
+    orcid: "https://orcid.org/0009-0002-3338-7806"
+    affiliation: "Buro Happold Ltd., London, United Kingdom"
+  - family-names: Najjarpour
+    given-names: Sepehr
+    orcid: "https://orcid.org/0009-0000-5966-8409"
+    affiliation: "Buro Happold Ltd., London, United Kingdom"
+repository-code: "https://github.com/BuroHappoldMachineLearning/ADIRO-Validation"
+abstract: "Engineering drawing instance graphs, SPARQL queries, review decisions and expected results for validation of the ADIRO ontology suite."

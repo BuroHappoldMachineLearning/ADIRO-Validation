@@ -1,0 +1,21 @@
+PREFIX m: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX s: <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX p: <https://w3id.org/adiro/adiro_provenance#>
+# UC-DRN CQ 3.1 (extended) | Section 5.3, Listing 1.3
+# Run on DS02 (HOLABIRD), drawing M-1.1, in either review state.
+# Keep each ?symbol even if it has no accepted target. ?targetSheetNo is ?drawingNo in the paper.
+# ?layoutNo and the optional ?layoutTitle describe the target layout.
+# Expect 12 symbols, 12 distinct target layouts and seven target drawings. See expected-results/listing-1.csv.
+SELECT ?symbol ?targetSheetNo ?layoutNo ?layoutTitle WHERE {
+  ?sourceSheet m:drawingIdentifier "M-1.1" ;
+    (m:hasLayout|m:contains|s:hasReferenceSymbol)+ ?symbol .
+
+  ?symbol a s:ReferenceSymbol .
+  OPTIONAL {
+    ?symbol s:referencesLayout ?targetLayout .
+    ?targetSheet m:hasLayout ?targetLayout ;
+                 m:drawingIdentifier ?targetSheetNo .
+    ?targetLayout m:layoutIdentifier ?layoutNo .
+    OPTIONAL { ?targetLayout m:layoutTitle ?layoutTitle }
+  }
+}

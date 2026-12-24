@@ -1,0 +1,8 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+
+# CQ 2.2: how many drawings are registered under project "UCCS Cybersecurity & Space ISAC Expansion"
+SELECT (COUNT(DISTINCT ?drawing) AS ?drawings) WHERE {
+  ?drawing a admeta:DrawingSheet ;
+           admeta:belongsToProject ?project .
+  ?project admeta:projectName "UCCS Cybersecurity & Space ISAC Expansion" .
+}

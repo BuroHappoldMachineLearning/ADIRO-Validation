@@ -1,0 +1,55 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+
+# UC-DRN CQ 7.1 · Explain missing targets for drawing and layout numbers in symbols and inline references.
+# A number can have multiple candidate assertions. Listing 1.4 (listing-2.rq) focuses on layout numbers.
+SELECT ?src ?reference ?number ?assertion ?value ?reason ?dependsOn ?dependencyReason WHERE {
+  ?drawing admeta:drawingIdentifier ?src ;
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?reference .
+  ?reference a ?referenceClass ;
+             admeta:contains ?number .
+  FILTER (?referenceClass IN (adsym:ReferenceSymbol, adsym:InlineLayoutDrawingReference))
+  ?number a ?numberClass .
+  FILTER (?numberClass IN (adsym:DrawingIdentifierMention, adsym:LayoutIdentifierMention))
+  # an accepted target: an accepted assertion read from the number, in force, whose edge was promoted
+  FILTER NOT EXISTS {
+    ?accepted adprov:hasSource      ?number ;
+              adprov:assertedAbout  ?subject ;
+              adprov:hasValueEntity ?target ;
+              adprov:hasAcceptance  adprov:Accepted .
+    { ?accepted adprov:hasAssertionKind adsym:ReferencedDrawingField . ?subject adsym:denotesDrawingSheet ?target }
+    UNION
+    { ?accepted adprov:hasAssertionKind adsym:ReferencedLayoutField . ?subject adsym:referencesLayout ?target }
+    FILTER NOT EXISTS { ?newer adprov:supersedes+ ?accepted ; adprov:hasAcceptance adprov:Accepted }
+  }
+  OPTIONAL {
+    ?assertion adprov:hasSource        ?number ;
+               adprov:hasAssertionKind ?kind .
+    FILTER (?kind IN (adsym:ReferencedDrawingField, adsym:ReferencedLayoutField))
+    FILTER NOT EXISTS { ?newer adprov:supersedes+ ?assertion ; adprov:hasAcceptance adprov:Accepted }
+    OPTIONAL { ?assertion adprov:hasValueEntity ?value }
+    OPTIONAL { ?assertion adprov:hasOutcome ?o }
+    OPTIONAL { ?assertion adprov:hasAcceptance ?s }
+    BIND (STRAFTER(STR(?o), "#") AS ?outcome)
+    BIND (STRAFTER(STR(COALESCE(?s, adprov:Pending)), "#") AS ?acceptance)
+    # not looked up: the assertion about the reference's drawing number that the step depended on, and why it has no target
+    OPTIONAL {
+      ?assertion adprov:hasInferenceMeta/prov:used ?dependsOn .
+      ?dependsOn adprov:hasAssertionKind adsym:ReferencedDrawingField ;
+                 adprov:hasSource        ?drawingNumber .
+      ?reference admeta:contains ?drawingNumber .
+      FILTER (?o = adprov:NotAttempted)
+      FILTER NOT EXISTS { ?newerDependency adprov:supersedes+ ?dependsOn ; adprov:hasAcceptance adprov:Accepted }
+      OPTIONAL { ?dependsOn adprov:hasOutcome ?dependencyOutcome }
+      OPTIONAL { ?dependsOn adprov:hasAcceptance ?dependencyStatus }
+      BIND (STRAFTER(STR(COALESCE(?dependencyOutcome, ?dependencyStatus, adprov:Pending)), "#") AS ?dependencyReason)
+    }
+  }
+  BIND (IF(!BOUND(?assertion), "NotProcessed",
+        IF(?acceptance = "Rejected", "Rejected",
+        IF(BOUND(?outcome), ?outcome,
+        IF(!BOUND(?value), "NoValue",
+        IF(?acceptance = "Accepted", "AcceptedNotPromoted", "Pending"))))) AS ?reason)
+}

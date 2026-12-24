@@ -1,0 +1,11 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+
+# UC-DRN CQ 1.2 · Count distinct reference symbols per drawing number (?src).
+# Include numbered drawings with zero symbols. Drawings without a number are outside this grouping.
+SELECT ?src (COUNT(DISTINCT ?symbol) AS ?symbols) WHERE {
+  ?drawing admeta:drawingIdentifier ?src . OPTIONAL { ?drawing
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?symbol .
+  ?symbol a adsym:ReferenceSymbol .
+}
+} GROUP BY ?src

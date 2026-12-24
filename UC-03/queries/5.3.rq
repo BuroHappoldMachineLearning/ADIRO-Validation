@@ -1,0 +1,24 @@
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+PREFIX adgeom: <https://w3id.org/adiro/adiro_geometry#>
+
+# UC-DRN CQ 5.3 · Return symbol boxes, coordinate frames and the confidence of the current type assertion.
+# A human decision can leave ?confidence unbound.
+SELECT ?symbol ?confidence ?box ?xyxy ?frame ?space ?unit WHERE {
+  ?symbol a adsym:ReferenceSymbol .   # the symbol asked about
+  ?symbol adgeom:hasBoundingBox ?box .
+  OPTIONAL { ?box adgeom:bboxXYXY ?xyxy }
+  OPTIONAL {
+    ?box adgeom:inCoordinateFrame ?frame .
+    OPTIONAL { ?frame adgeom:coordinateSpace ?space }
+    OPTIONAL { ?frame adgeom:unit ?unit }
+  }
+  # the confidence is that of the assertion of its type, in force
+  OPTIONAL {
+    ?type adprov:assertedAbout    ?symbol ;
+          adprov:hasAssertionKind adprov:DetectedType ;
+          adprov:hasValueEntity   adsym:ReferenceSymbol ;
+          adprov:hasConfidence    ?confidence .
+    FILTER NOT EXISTS { ?newer adprov:supersedes+ ?type ; adprov:hasAcceptance adprov:Accepted }
+  }
+}

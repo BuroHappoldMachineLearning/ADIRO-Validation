@@ -1,0 +1,891 @@
+set,page,layout,scale,basis
+DARR,3,https://example.org/uc03#layout/DARR/2/0,"1/16"" = 1'-0""",own
+DARR,3,https://example.org/uc03#layout/DARR/2/1,"1/8"" = 1'-0""",own
+DARR,9,https://example.org/uc03#layout/DARR/8/0,"1/8"" = 1'-0""",own
+DARR,10,https://example.org/uc03#layout/DARR/9/0,"1/4"" = 1'-0""",own
+DARR,11,https://example.org/uc03#layout/DARR/10/0,"1/4"" = 1'-0""",own
+DARR,12,https://example.org/uc03#layout/DARR/11/0,"1/8"" = 1'-0""",own
+DARR,13,https://example.org/uc03#layout/DARR/12/0,"1/4"" = 1'-0""",own
+DARR,14,https://example.org/uc03#layout/DARR/13/0,"1/4"" = 1'-0""",own
+DARR,15,https://example.org/uc03#layout/DARR/14/0,"1/4"" = 1'-0""",own
+DARR,15,https://example.org/uc03#layout/DARR/14/1,"1/4"" = 1'-0""",own
+DARR,15,https://example.org/uc03#layout/DARR/14/2,"1/4"" = 1'-0""",own
+DARR,15,https://example.org/uc03#layout/DARR/14/3,"1/4"" = 1'-0""",own
+DARR,15,https://example.org/uc03#layout/DARR/14/4,"1/2"" = 1'-0""",own
+DARR,16,https://example.org/uc03#layout/DARR/15/0,"1/4"" = 1'-0""",own
+DARR,16,https://example.org/uc03#layout/DARR/15/1,"1/4"" = 1'-0""",own
+DARR,16,https://example.org/uc03#layout/DARR/15/2,"1/4"" = 1'-0""",own
+DARR,16,https://example.org/uc03#layout/DARR/15/3,"1/4"" = 1'-0""",own
+DARR,17,https://example.org/uc03#layout/DARR/16/0,"1/4"" = 1'-0""",own
+DARR,17,https://example.org/uc03#layout/DARR/16/1,"1/4"" = 1'-0""",own
+DARR,17,https://example.org/uc03#layout/DARR/16/2,"1/4"" = 1'-0""",own
+DARR,18,https://example.org/uc03#layout/DARR/17/0,"1/2"" = 1'-0""",own
+DARR,18,https://example.org/uc03#layout/DARR/17/1,"1/2"" = 1'-0""",own
+DARR,18,https://example.org/uc03#layout/DARR/17/2,"1/2"" = 1'-0""",own
+DARR,18,https://example.org/uc03#layout/DARR/17/3,"1/2"" = 1'-0""",own
+DARR,19,https://example.org/uc03#layout/DARR/18/0,"1 1/2"" = 1'-0""",own
+DARR,19,https://example.org/uc03#layout/DARR/18/1,"1 1/2"" = 1'-0""",own
+DARR,19,https://example.org/uc03#layout/DARR/18/2,"1 1/2"" = 1'-0""",own
+DARR,19,https://example.org/uc03#layout/DARR/18/3,"3"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/0,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/1,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/10,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/11,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/12,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/13,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/14,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/15,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/16,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/17,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/18,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/19,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/2,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/3,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/4,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/5,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/6,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/7,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/8,"1/4"" = 1'-0""",own
+DARR,20,https://example.org/uc03#layout/DARR/19/9,"1/4"" = 1'-0""",own
+DARR,21,https://example.org/uc03#layout/DARR/20/0,"3"" = 1'-0""",own
+DARR,21,https://example.org/uc03#layout/DARR/20/1,"1 1/2"" = 1'-0""",own
+DARR,21,https://example.org/uc03#layout/DARR/20/2,"1 1/2"" = 1'-0""",own
+DARR,21,https://example.org/uc03#layout/DARR/20/3,"1 1/2"" = 1'-0""",own
+DARR,21,https://example.org/uc03#layout/DARR/20/4,"3"" = 1'-0""",own
+DARR,21,https://example.org/uc03#layout/DARR/20/5,"3"" = 1'-0""",own
+DARR,21,https://example.org/uc03#layout/DARR/20/6,"3"" = 1'-0""",own
+DARR,21,https://example.org/uc03#layout/DARR/20/7,"3"" = 1'-0""",own
+DARR,21,https://example.org/uc03#layout/DARR/20/8,"3"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/0,"1/2"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/1,"3"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/10,"3"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/11,"3"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/12,"3"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/2,"3"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/3,"1/2"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/4,"3"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/5,"3"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/6,"3"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/7,"3"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/8,"3"" = 1'-0""",own
+DARR,22,https://example.org/uc03#layout/DARR/21/9,"3"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/0,"3"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/1,"1/4"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/10,"3"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/11,"3"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/12,"1/2"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/2,"3"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/3,"3"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/4,"3"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/5,"3"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/6,"3"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/7,"3"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/8,"1 1/2"" = 1'-0""",own
+DARR,23,https://example.org/uc03#layout/DARR/22/9,"3"" = 1'-0""",own
+DARR,24,https://example.org/uc03#layout/DARR/23/0,"1/4"" = 1'-0""",own
+DARR,25,https://example.org/uc03#layout/DARR/24/0,"1/4"" = 1'-0""",own
+DARR,26,https://example.org/uc03#layout/DARR/25/0,"1/2"" = 1'-0""",own
+DARR,26,https://example.org/uc03#layout/DARR/25/1,"1/2"" = 1'-0""",own
+DARR,26,https://example.org/uc03#layout/DARR/25/10,,none
+DARR,26,https://example.org/uc03#layout/DARR/25/2,,none
+DARR,26,https://example.org/uc03#layout/DARR/25/3,"1/2"" = 1'-0""",own
+DARR,26,https://example.org/uc03#layout/DARR/25/4,"1/2"" = 1'-0""",own
+DARR,26,https://example.org/uc03#layout/DARR/25/5,"1/2"" = 1'-0""",own
+DARR,26,https://example.org/uc03#layout/DARR/25/6,"1/2"" = 1'-0""",own
+DARR,26,https://example.org/uc03#layout/DARR/25/7,,none
+DARR,26,https://example.org/uc03#layout/DARR/25/8,"1/2"" = 1'-0""",own
+DARR,26,https://example.org/uc03#layout/DARR/25/9,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/0,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/1,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/10,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/11,,none
+DARR,27,https://example.org/uc03#layout/DARR/26/12,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/13,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/14,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/15,,none
+DARR,27,https://example.org/uc03#layout/DARR/26/2,"3"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/3,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/4,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/5,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/6,,none
+DARR,27,https://example.org/uc03#layout/DARR/26/7,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/8,"1/2"" = 1'-0""",own
+DARR,27,https://example.org/uc03#layout/DARR/26/9,"1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/0,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/1,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/10,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/11,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/12,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/13,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/2,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/3,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/4,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/5,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/6,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/7,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/8,"1 1/2"" = 1'-0""",own
+DARR,28,https://example.org/uc03#layout/DARR/27/9,"1 1/2"" = 1'-0""",own
+DARR,29,https://example.org/uc03#layout/DARR/28/0,"1/4"" = 1'-0""",own
+DARR,31,https://example.org/uc03#layout/DARR/30/0,"SCALE: 1/4"" = 1'-0""",own
+DARR,31,https://example.org/uc03#layout/DARR/30/1,"SCALE: 1/4"" = 1'-0""",own
+DARR,32,https://example.org/uc03#layout/DARR/31/0,"SCALE: 1/4"" = 1'-0""",own
+DARR,33,https://example.org/uc03#layout/DARR/32/0,"SCALE: 1/4"" = 1'-0""",own
+DARR,35,https://example.org/uc03#layout/DARR/34/1,SCALE:  NO SCARE,own
+DARR,36,https://example.org/uc03#layout/DARR/35/0,"SCALE: 1/4"" = 1'-0""",own
+DARR,37,https://example.org/uc03#layout/DARR/36/0,"SCALE: 1/4"" = 1'-0""",own
+DARR,38,https://example.org/uc03#layout/DARR/37/0,"SCALE: 1/4"" = 1'-0""",own
+DARR,39,https://example.org/uc03#layout/DARR/38/0,"SCALE: 1/4"" = 1'-0""",own
+DARR,40,https://example.org/uc03#layout/DARR/39/0,NO SCARE,own
+HOLABIRD,4,https://example.org/uc03#layout/HOLABIRD/3/0,"1/8"" = 1'-0""",own
+HOLABIRD,5,https://example.org/uc03#layout/HOLABIRD/4/0,"1/8"" = 1'-0""",own
+HOLABIRD,6,https://example.org/uc03#layout/HOLABIRD/5/0,"1/8"" = 1'-0""",own
+HOLABIRD,7,https://example.org/uc03#layout/HOLABIRD/6/0,"1/8"" = 1'-0""",own
+HOLABIRD,8,https://example.org/uc03#layout/HOLABIRD/7/0,"1/8"" = 1'-0""",own
+HOLABIRD,9,https://example.org/uc03#layout/HOLABIRD/8/0,"1/8"" = 1'-0""",own
+HOLABIRD,10,https://example.org/uc03#layout/HOLABIRD/9/0,"1/8"" = 1'-0""",own
+HOLABIRD,11,https://example.org/uc03#layout/HOLABIRD/10/0,"1/8"" = 1'-0""",own
+HOLABIRD,12,https://example.org/uc03#layout/HOLABIRD/11/0,"1/8"" = 1'-0""",own
+HOLABIRD,13,https://example.org/uc03#layout/HOLABIRD/12/0,"1/8"" = 1'-0""",own
+HOLABIRD,14,https://example.org/uc03#layout/HOLABIRD/13/0,"1/16"" = 1'-0""",own
+HOLABIRD,15,https://example.org/uc03#layout/HOLABIRD/14/0,"1/4"" = 1'-0""",own
+HOLABIRD,15,https://example.org/uc03#layout/HOLABIRD/14/1,"1/2"" = 1'-0""",own
+HOLABIRD,16,https://example.org/uc03#layout/HOLABIRD/15/0,"1/4"" = 1'-0""",own
+HOLABIRD,17,https://example.org/uc03#layout/HOLABIRD/16/0,"1/2"" = 1'-0""",own
+HOLABIRD,17,https://example.org/uc03#layout/HOLABIRD/16/1,"1/2"" = 1'-0""",own
+HOLABIRD,17,https://example.org/uc03#layout/HOLABIRD/16/2,"1/2"" = 1'-0""",own
+HOLABIRD,17,https://example.org/uc03#layout/HOLABIRD/16/3,,none
+HOLABIRD,17,https://example.org/uc03#layout/HOLABIRD/16/4,"1/2"" = 1'-0""",own
+HOLABIRD,17,https://example.org/uc03#layout/HOLABIRD/16/5,"1/2"" = 1'-0""",own
+HOLABIRD,17,https://example.org/uc03#layout/HOLABIRD/16/6,"1/2"" = 1'-0""",own
+HOLABIRD,17,https://example.org/uc03#layout/HOLABIRD/16/7,,none
+HOLABIRD,18,https://example.org/uc03#layout/HOLABIRD/17/0,"SCALE:  1/2"" = 1'-0""",own
+HOLABIRD,18,https://example.org/uc03#layout/HOLABIRD/17/1,SCALE: NONE,own
+HOLABIRD,18,https://example.org/uc03#layout/HOLABIRD/17/2,"SCALE:  1/2"" = 1'-0""",own
+HOLABIRD,18,https://example.org/uc03#layout/HOLABIRD/17/3,SCALE: NONE,own
+HOLABIRD,18,https://example.org/uc03#layout/HOLABIRD/17/4,"SCALE:  1/2"" = 1'-0""",own
+HOLABIRD,18,https://example.org/uc03#layout/HOLABIRD/17/5,"SCALE:  1/2"" = 1'-0""",own
+HOLABIRD,18,https://example.org/uc03#layout/HOLABIRD/17/6,"SCALE:  1/2"" = 1'-0""",own
+HOLABIRD,18,https://example.org/uc03#layout/HOLABIRD/17/7,"SCALE:  1/2"" = 1'-0""",own
+HOLABIRD,18,https://example.org/uc03#layout/HOLABIRD/17/8,"SCALE:  1/2"" = 1'-0""",own
+HOLABIRD,18,https://example.org/uc03#layout/HOLABIRD/17/9,"SCALE:  1/2"" = 1'-0""",own
+HOLABIRD,19,https://example.org/uc03#layout/HOLABIRD/18/0,"1/2"" = 1'-0""",own
+HOLABIRD,19,https://example.org/uc03#layout/HOLABIRD/18/1,"1/2"" = 1'-0""",own
+HOLABIRD,19,https://example.org/uc03#layout/HOLABIRD/18/2,"1/2"" = 1'-0""",own
+HOLABIRD,19,https://example.org/uc03#layout/HOLABIRD/18/3,"1/2"" = 1'-0""",own
+HOLABIRD,19,https://example.org/uc03#layout/HOLABIRD/18/4,"1/2"" = 1'-0""",own
+HOLABIRD,19,https://example.org/uc03#layout/HOLABIRD/18/5,"1/2"" = 1'-0""",own
+HOLABIRD,19,https://example.org/uc03#layout/HOLABIRD/18/6,"1/2"" = 1'-0""",own
+HOLABIRD,19,https://example.org/uc03#layout/HOLABIRD/18/7,"1/2"" = 1'-0""",own
+HOLABIRD,19,https://example.org/uc03#layout/HOLABIRD/18/8,"1/2"" = 1'-0""",own
+HOLABIRD,20,https://example.org/uc03#layout/HOLABIRD/19/0,"1/2"" = 1'-0""",own
+HOLABIRD,20,https://example.org/uc03#layout/HOLABIRD/19/1,"1/2"" = 1'-0""",own
+HOLABIRD,20,https://example.org/uc03#layout/HOLABIRD/19/2,"1/2"" = 1'-0""",own
+HOLABIRD,20,https://example.org/uc03#layout/HOLABIRD/19/3,NONE,own
+HOLABIRD,20,https://example.org/uc03#layout/HOLABIRD/19/4,"1/2"" = 1'-0""",own
+HOLABIRD,20,https://example.org/uc03#layout/HOLABIRD/19/5,"1/2"" = 1'-0""",own
+HOLABIRD,20,https://example.org/uc03#layout/HOLABIRD/19/6,"1/2"" = 1'-0""",own
+HOLABIRD,21,https://example.org/uc03#layout/HOLABIRD/20/0,"1/2"" = 1'-0""",own
+HOLABIRD,21,https://example.org/uc03#layout/HOLABIRD/20/1,"1/2"" = 1'-0""",own
+HOLABIRD,21,https://example.org/uc03#layout/HOLABIRD/20/2,"1/2"" = 1'-0""",own
+HOLABIRD,21,https://example.org/uc03#layout/HOLABIRD/20/3,"1/2"" = 1'-0""",own
+HOLABIRD,22,https://example.org/uc03#layout/HOLABIRD/21/0,"1/2"" = 1'-0""",own
+HOLABIRD,22,https://example.org/uc03#layout/HOLABIRD/21/1,"1/2"" = 1'-0""",own
+HOLABIRD,22,https://example.org/uc03#layout/HOLABIRD/21/2,"1/2"" = 1'-0""",own
+HOLABIRD,22,https://example.org/uc03#layout/HOLABIRD/21/3,"1/2"" = 1'-0""",own
+HOLABIRD,23,https://example.org/uc03#layout/HOLABIRD/22/0,"1/2"" = 1'-0""",own
+HOLABIRD,23,https://example.org/uc03#layout/HOLABIRD/22/1,"1/4"" = 1'-0""",own
+HOLABIRD,23,https://example.org/uc03#layout/HOLABIRD/22/2,NONE,own
+HOLABIRD,24,https://example.org/uc03#layout/HOLABIRD/23/0,"1/2"" = 1'-0""",own
+HOLABIRD,24,https://example.org/uc03#layout/HOLABIRD/23/1,"1/2"" = 1'-0""",own
+HOLABIRD,25,https://example.org/uc03#layout/HOLABIRD/24/0,"1/4"" = 1'-0""",own
+HOLABIRD,26,https://example.org/uc03#layout/HOLABIRD/25/0,"1/2"" = 1'-0""",own
+HOLABIRD,26,https://example.org/uc03#layout/HOLABIRD/25/1,"1/2"" = 1'-0""",own
+HOLABIRD,26,https://example.org/uc03#layout/HOLABIRD/25/2,"1/2"" = 1'-0""",own
+HOLABIRD,27,https://example.org/uc03#layout/HOLABIRD/26/0,"1/4"" = 1'-0""",own
+HOLABIRD,27,https://example.org/uc03#layout/HOLABIRD/26/1,"1/4"" = 1'-0""",own
+HOLABIRD,27,https://example.org/uc03#layout/HOLABIRD/26/2,"1/4"" = 1'-0""",own
+HOLABIRD,27,https://example.org/uc03#layout/HOLABIRD/26/3,"1/4"" = 1'-0""",own
+HOLABIRD,28,https://example.org/uc03#layout/HOLABIRD/27/0,"1/4"" = 1'-0""",own
+HOLABIRD,28,https://example.org/uc03#layout/HOLABIRD/27/1,"1/4"" = 1'-0""",own
+HOLABIRD,29,https://example.org/uc03#layout/HOLABIRD/28/0,"1/4"" = 1'-0""",own
+HOLABIRD,29,https://example.org/uc03#layout/HOLABIRD/28/1,"1/4"" = 1'-0""",own
+HOLABIRD,30,https://example.org/uc03#layout/HOLABIRD/29/0,"1/2"" = 1'-0""",own
+HOLABIRD,30,https://example.org/uc03#layout/HOLABIRD/29/1,"1/2"" = 1'-0""",own
+HOLABIRD,31,https://example.org/uc03#layout/HOLABIRD/30/0,"1/4"" = 1'-0""",own
+HOLABIRD,31,https://example.org/uc03#layout/HOLABIRD/30/1,"1/4"" = 1'-0""",own
+HOLABIRD,31,https://example.org/uc03#layout/HOLABIRD/30/2,"1/4"" = 1'-0""",own
+HOLABIRD,31,https://example.org/uc03#layout/HOLABIRD/30/3,"1/4"" = 1'-0""",own
+HOLABIRD,31,https://example.org/uc03#layout/HOLABIRD/30/4,"1/4"" = 1'-0""",own
+HOLABIRD,32,https://example.org/uc03#layout/HOLABIRD/31/0,"1/8"" = 1'-0""",own
+HOLABIRD,32,https://example.org/uc03#layout/HOLABIRD/31/1,NONE,own
+HOLABIRD,33,https://example.org/uc03#layout/HOLABIRD/32/0,SCALE: NONE,own
+HOLABIRD,33,https://example.org/uc03#layout/HOLABIRD/32/1,SCALE: NONE,own
+HOLABIRD,33,https://example.org/uc03#layout/HOLABIRD/32/2,SCALE: NONE,own
+HOLABIRD,33,https://example.org/uc03#layout/HOLABIRD/32/4,SCALE: NONE,own
+HOLABIRD,34,https://example.org/uc03#layout/HOLABIRD/33/0,SCALE: NONE,own
+HOLABIRD,34,https://example.org/uc03#layout/HOLABIRD/33/1,SCALE: NONE,own
+HOLABIRD,34,https://example.org/uc03#layout/HOLABIRD/33/10,SCALE: NONE,own
+HOLABIRD,34,https://example.org/uc03#layout/HOLABIRD/33/2,SCALE: NONE,own
+HOLABIRD,34,https://example.org/uc03#layout/HOLABIRD/33/3,SCALE: NONE,own
+HOLABIRD,34,https://example.org/uc03#layout/HOLABIRD/33/4,SCALE: NONE,own
+HOLABIRD,34,https://example.org/uc03#layout/HOLABIRD/33/5,SCALE: NONE,own
+HOLABIRD,34,https://example.org/uc03#layout/HOLABIRD/33/6,SCALE: NONE,own
+HOLABIRD,34,https://example.org/uc03#layout/HOLABIRD/33/7,SCALE: NONE,own
+HOLABIRD,34,https://example.org/uc03#layout/HOLABIRD/33/8,SCALE: NONE,own
+HOLABIRD,34,https://example.org/uc03#layout/HOLABIRD/33/9,SCALE: NONE,own
+HOLABIRD,35,https://example.org/uc03#layout/HOLABIRD/34/0,SCALE: NONE,own
+HOLABIRD,35,https://example.org/uc03#layout/HOLABIRD/34/1,SCALE: NONE,own
+HOLABIRD,35,https://example.org/uc03#layout/HOLABIRD/34/2,SCALE: NONE,own
+HOLABIRD,35,https://example.org/uc03#layout/HOLABIRD/34/3,SCALE: NONE,own
+HOLABIRD,35,https://example.org/uc03#layout/HOLABIRD/34/4,SCALE: NONE,own
+HOLABIRD,35,https://example.org/uc03#layout/HOLABIRD/34/5,SCALE: NONE,own
+HOLABIRD,35,https://example.org/uc03#layout/HOLABIRD/34/6,NOT TO SCALE,own
+HOLABIRD,35,https://example.org/uc03#layout/HOLABIRD/34/7,NOT TO SCALE,own
+HOLABIRD,36,https://example.org/uc03#layout/HOLABIRD/35/0,SCALE: NONE,own
+HOLABIRD,36,https://example.org/uc03#layout/HOLABIRD/35/1,SCALE: NONE,own
+HOLABIRD,36,https://example.org/uc03#layout/HOLABIRD/35/2,SCALE: NONE,own
+HOLABIRD,36,https://example.org/uc03#layout/HOLABIRD/35/3,"SCALE:  1/8"" = 1'-0""",own
+HOLABIRD,36,https://example.org/uc03#layout/HOLABIRD/35/4,SCALE: NONE,own
+HOLABIRD,37,https://example.org/uc03#layout/HOLABIRD/36/0,SCALE: NONE,own
+HOLABIRD,38,https://example.org/uc03#layout/HOLABIRD/37/0,NOT TO SCALE,own
+HOLABIRD,38,https://example.org/uc03#layout/HOLABIRD/37/1,NOT TO SCALE,own
+HOLABIRD,39,https://example.org/uc03#layout/HOLABIRD/38/0,NOT TO SCALE,own
+HOLABIRD,39,https://example.org/uc03#layout/HOLABIRD/38/1,NOT TO SCALE,own
+HOLABIRD,39,https://example.org/uc03#layout/HOLABIRD/38/2,NOT TO SCALE,own
+HOLABIRD,40,https://example.org/uc03#layout/HOLABIRD/39/0,NOT TO SCALE,own
+HOLABIRD,42,https://example.org/uc03#layout/HOLABIRD/41/0,"SCALE:  1/8"" = 1'-0""",own
+HOLABIRD,43,https://example.org/uc03#layout/HOLABIRD/42/0,"SCALE:  1/8"" = 1'-0""",own
+HOLABIRD,44,https://example.org/uc03#layout/HOLABIRD/43/0,"1/8"" = 1'-0""",own
+HOLABIRD,45,https://example.org/uc03#layout/HOLABIRD/44/0,"1/8"" = 1'-0""",own
+HOLABIRD,46,https://example.org/uc03#layout/HOLABIRD/45/0,"1/8"" = 1'-0""",own
+HOLABIRD,50,https://example.org/uc03#layout/HOLABIRD/49/0,"1/16"" = 1'-0""",own
+HOLABIRD,50,https://example.org/uc03#layout/HOLABIRD/49/1,"1/16"" = 1'-0""",own
+HOLABIRD,50,https://example.org/uc03#layout/HOLABIRD/49/2,"1/16"" = 1'-0""",own
+HOLABIRD,50,https://example.org/uc03#layout/HOLABIRD/49/3,"1/16"" = 1'-0""",own
+HOLABIRD,51,https://example.org/uc03#layout/HOLABIRD/50/0,"1/8"" = 1'-0""",own
+HOLABIRD,51,https://example.org/uc03#layout/HOLABIRD/50/1,"1/8"" = 1'-0""",own
+HOLABIRD,52,https://example.org/uc03#layout/HOLABIRD/51/0,"1"" = 30'-0""",own
+HOLABIRD,54,https://example.org/uc03#layout/HOLABIRD/53/0,NOT TO SCALE,own
+HOLABIRD,54,https://example.org/uc03#layout/HOLABIRD/53/1,NOT TO SCALE,own
+HOLABIRD,54,https://example.org/uc03#layout/HOLABIRD/53/2,NOT TO SCALE,own
+HOLABIRD,54,https://example.org/uc03#layout/HOLABIRD/53/3,"1/16"" = 1'-0""",own
+HOLABIRD,55,https://example.org/uc03#layout/HOLABIRD/54/0,"SCALE: 1"" = 20'-0""",own
+HOLABIRD,56,https://example.org/uc03#layout/HOLABIRD/55/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,57,https://example.org/uc03#layout/HOLABIRD/56/0,"1/8"" = 1'-0""",own
+HOLABIRD,57,https://example.org/uc03#layout/HOLABIRD/56/1,NOT TO SCALE,own
+HOLABIRD,58,https://example.org/uc03#layout/HOLABIRD/57/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,59,https://example.org/uc03#layout/HOLABIRD/58/0,NOT TO SCALE,own
+HOLABIRD,60,https://example.org/uc03#layout/HOLABIRD/59/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,61,https://example.org/uc03#layout/HOLABIRD/60/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,62,https://example.org/uc03#layout/HOLABIRD/61/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,63,https://example.org/uc03#layout/HOLABIRD/62/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,64,https://example.org/uc03#layout/HOLABIRD/63/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,65,https://example.org/uc03#layout/HOLABIRD/64/0,NOT TO SCALE,own
+HOLABIRD,65,https://example.org/uc03#layout/HOLABIRD/64/1,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,65,https://example.org/uc03#layout/HOLABIRD/64/2,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,65,https://example.org/uc03#layout/HOLABIRD/64/3,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,65,https://example.org/uc03#layout/HOLABIRD/64/4,NOT TO SCALE,own
+HOLABIRD,66,https://example.org/uc03#layout/HOLABIRD/65/0,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,67,https://example.org/uc03#layout/HOLABIRD/66/0,NOT TO SCALE,own
+HOLABIRD,67,https://example.org/uc03#layout/HOLABIRD/66/1,NOT TO SCALE,own
+HOLABIRD,67,https://example.org/uc03#layout/HOLABIRD/66/2,NOT TO SCALE,own
+HOLABIRD,67,https://example.org/uc03#layout/HOLABIRD/66/3,NOT TO SCALE,own
+HOLABIRD,67,https://example.org/uc03#layout/HOLABIRD/66/4,NOT TO SCALE,own
+HOLABIRD,67,https://example.org/uc03#layout/HOLABIRD/66/5,NOT TO SCALE,own
+HOLABIRD,68,https://example.org/uc03#layout/HOLABIRD/67/0,NOT TO SCALE,own
+HOLABIRD,68,https://example.org/uc03#layout/HOLABIRD/67/1,NOT TO SCALE,own
+HOLABIRD,68,https://example.org/uc03#layout/HOLABIRD/67/2,NOT TO SCALE,own
+HOLABIRD,69,https://example.org/uc03#layout/HOLABIRD/68/0,NOT TO SCALE,own
+HOLABIRD,69,https://example.org/uc03#layout/HOLABIRD/68/1,NOT TO SCALE,own
+HOLABIRD,70,https://example.org/uc03#layout/HOLABIRD/69/0,NOT TO SCALE,own
+HOLABIRD,71,https://example.org/uc03#layout/HOLABIRD/70/0,SCALE: NOT TO SCALE,own
+HOLABIRD,73,https://example.org/uc03#layout/HOLABIRD/72/0,NOT TO SCALE,own
+HOLABIRD,73,https://example.org/uc03#layout/HOLABIRD/72/1,NOT TO SCALE,own
+HOLABIRD,73,https://example.org/uc03#layout/HOLABIRD/72/2,NOT TO SCALE,own
+HOLABIRD,73,https://example.org/uc03#layout/HOLABIRD/72/3,NOT TO SCALE,own
+HOLABIRD,73,https://example.org/uc03#layout/HOLABIRD/72/4,NOT TO SCALE,own
+HOLABIRD,73,https://example.org/uc03#layout/HOLABIRD/72/5,NOT TO SCALE,own
+HOLABIRD,73,https://example.org/uc03#layout/HOLABIRD/72/6,NOT TO SCALE,own
+HOLABIRD,73,https://example.org/uc03#layout/HOLABIRD/72/7,NOT TO SCALE,own
+HOLABIRD,74,https://example.org/uc03#layout/HOLABIRD/73/0,NOT TO SCALE,own
+HOLABIRD,74,https://example.org/uc03#layout/HOLABIRD/73/1,NOT TO SCALE,own
+HOLABIRD,74,https://example.org/uc03#layout/HOLABIRD/73/2,NOT TO SCALE,own
+HOLABIRD,74,https://example.org/uc03#layout/HOLABIRD/73/3,NOT TO SCALE,own
+HOLABIRD,74,https://example.org/uc03#layout/HOLABIRD/73/4,NOT TO SCALE,own
+HOLABIRD,74,https://example.org/uc03#layout/HOLABIRD/73/5,NOT TO SCALE,own
+HOLABIRD,74,https://example.org/uc03#layout/HOLABIRD/73/6,NOT TO SCALE,own
+HOLABIRD,74,https://example.org/uc03#layout/HOLABIRD/73/7,NOT TO SCALE,own
+HOLABIRD,75,https://example.org/uc03#layout/HOLABIRD/74/0,NOT TO SCALE,own
+HOLABIRD,75,https://example.org/uc03#layout/HOLABIRD/74/1,"SCALE: 1/32"" = 1'-0""",own
+HOLABIRD,75,https://example.org/uc03#layout/HOLABIRD/74/2,NOT TO SCALE,own
+HOLABIRD,75,https://example.org/uc03#layout/HOLABIRD/74/3,NOT TO SCALE,own
+HOLABIRD,76,https://example.org/uc03#layout/HOLABIRD/75/0,NOT TO SCALE,own
+HOLABIRD,76,https://example.org/uc03#layout/HOLABIRD/75/1,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,77,https://example.org/uc03#layout/HOLABIRD/76/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,78,https://example.org/uc03#layout/HOLABIRD/77/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,79,https://example.org/uc03#layout/HOLABIRD/78/0,NOT TO SCALE,own
+HOLABIRD,79,https://example.org/uc03#layout/HOLABIRD/78/1,NOT TO SCALE,own
+HOLABIRD,81,https://example.org/uc03#layout/HOLABIRD/80/0,SCALE: NOT TO SCALE,own
+HOLABIRD,81,https://example.org/uc03#layout/HOLABIRD/80/1,SCALE: NOT TO SCALE,own
+HOLABIRD,81,https://example.org/uc03#layout/HOLABIRD/80/2,SCALE: NOT TO SCALE,own
+HOLABIRD,81,https://example.org/uc03#layout/HOLABIRD/80/3,NOT TO SCALE,own
+HOLABIRD,81,https://example.org/uc03#layout/HOLABIRD/80/4,NOT TO SCALE,own
+HOLABIRD,81,https://example.org/uc03#layout/HOLABIRD/80/5,NOT TO SCALE,own
+HOLABIRD,81,https://example.org/uc03#layout/HOLABIRD/80/6,NOT TO SCALE,own
+HOLABIRD,83,https://example.org/uc03#layout/HOLABIRD/82/0,"1"" = 30'-0""",own
+HOLABIRD,83,https://example.org/uc03#layout/HOLABIRD/82/1,NONE,own
+HOLABIRD,83,https://example.org/uc03#layout/HOLABIRD/82/2,NOT TO SCALE,own
+HOLABIRD,86,https://example.org/uc03#layout/HOLABIRD/85/0,"1/8"" = 1'-0""",own
+HOLABIRD,87,https://example.org/uc03#layout/HOLABIRD/86/0,"1/8"" = 1'-0""",own
+HOLABIRD,88,https://example.org/uc03#layout/HOLABIRD/87/0,"1/8"" = 1'-0""",own
+HOLABIRD,89,https://example.org/uc03#layout/HOLABIRD/88/0,"1/8"" = 1'-0""",own
+HOLABIRD,89,https://example.org/uc03#layout/HOLABIRD/88/1,"1/8"" = 1'-0""",own
+HOLABIRD,89,https://example.org/uc03#layout/HOLABIRD/88/2,"1/8"" = 1'-0""",own
+HOLABIRD,92,https://example.org/uc03#layout/HOLABIRD/91/0,"SCALE: 1"" = 30'-0""",own
+HOLABIRD,92,https://example.org/uc03#layout/HOLABIRD/91/1,SCALE: NOT TO SCALE,own
+HOLABIRD,92,https://example.org/uc03#layout/HOLABIRD/91/2,SCALE: NOT TO SCALE,own
+HOLABIRD,92,https://example.org/uc03#layout/HOLABIRD/91/3,SCALE: NOT TO SCALE,own
+HOLABIRD,93,https://example.org/uc03#layout/HOLABIRD/92/0,NOT TO SCALE,own
+HOLABIRD,93,https://example.org/uc03#layout/HOLABIRD/92/1,NOT TO SCALE,own
+HOLABIRD,93,https://example.org/uc03#layout/HOLABIRD/92/2,"1/16"" = 1'-0""",own
+HOLABIRD,93,https://example.org/uc03#layout/HOLABIRD/92/3,NOT TO SCALE,own
+HOLABIRD,94,https://example.org/uc03#layout/HOLABIRD/93/0,"SCALE: 1"" = 20'-0""",own
+HOLABIRD,95,https://example.org/uc03#layout/HOLABIRD/94/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,95,https://example.org/uc03#layout/HOLABIRD/94/1,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,96,https://example.org/uc03#layout/HOLABIRD/95/0,NOT TO SCALE,own
+HOLABIRD,96,https://example.org/uc03#layout/HOLABIRD/95/1,"1/8"" = 1'-0""",own
+HOLABIRD,97,https://example.org/uc03#layout/HOLABIRD/96/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,98,https://example.org/uc03#layout/HOLABIRD/97/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,99,https://example.org/uc03#layout/HOLABIRD/98/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,99,https://example.org/uc03#layout/HOLABIRD/98/1,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,100,https://example.org/uc03#layout/HOLABIRD/99/0,"SCALE: 1/16"" = 1'-0""",own
+HOLABIRD,101,https://example.org/uc03#layout/HOLABIRD/100/0,NOT TO SCALE,own
+HOLABIRD,101,https://example.org/uc03#layout/HOLABIRD/100/1,NOT TO SCALE,own
+HOLABIRD,102,https://example.org/uc03#layout/HOLABIRD/101/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,102,https://example.org/uc03#layout/HOLABIRD/101/1,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,103,https://example.org/uc03#layout/HOLABIRD/102/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,104,https://example.org/uc03#layout/HOLABIRD/103/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,105,https://example.org/uc03#layout/HOLABIRD/104/0,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,105,https://example.org/uc03#layout/HOLABIRD/104/1,"SCALE: 1/8"" = 1'-0""",own
+HOLABIRD,106,https://example.org/uc03#layout/HOLABIRD/105/0,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,106,https://example.org/uc03#layout/HOLABIRD/105/1,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,106,https://example.org/uc03#layout/HOLABIRD/105/2,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,106,https://example.org/uc03#layout/HOLABIRD/105/3,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,106,https://example.org/uc03#layout/HOLABIRD/105/4,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,106,https://example.org/uc03#layout/HOLABIRD/105/5,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,106,https://example.org/uc03#layout/HOLABIRD/105/6,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,107,https://example.org/uc03#layout/HOLABIRD/106/0,"SCALE: 1/4"" = 1'-0""",own
+HOLABIRD,108,https://example.org/uc03#layout/HOLABIRD/107/0,SCALE: NOT TO SCALE,own
+HOLABIRD,108,https://example.org/uc03#layout/HOLABIRD/107/1,SCALE: NOT TO SCALE,own
+HOLABIRD,108,https://example.org/uc03#layout/HOLABIRD/107/2,SCALE: NOT TO SCALE,own
+HOLABIRD,109,https://example.org/uc03#layout/HOLABIRD/108/0,NOT TO SCALE,own
+HOLABIRD,116,https://example.org/uc03#layout/HOLABIRD/115/0,NOT TO SCALE,own
+HOLABIRD,116,https://example.org/uc03#layout/HOLABIRD/115/1,NOT TO SCALE,own
+HOLABIRD,116,https://example.org/uc03#layout/HOLABIRD/115/2,NOT TO SCALE,own
+HOLABIRD,116,https://example.org/uc03#layout/HOLABIRD/115/3,NOT TO SCALE,own
+HOLABIRD,116,https://example.org/uc03#layout/HOLABIRD/115/4,NOT TO SCALE,own
+HOLABIRD,116,https://example.org/uc03#layout/HOLABIRD/115/5,NOT TO SCALE,own
+HOLABIRD,117,https://example.org/uc03#layout/HOLABIRD/116/0,NOT TO SCALE,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/0,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/1,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/10,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/11,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/12,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/13,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/14,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/15,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/2,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/3,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/4,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/5,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/6,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/7,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/8,NTS,own
+HOLABIRD,118,https://example.org/uc03#layout/HOLABIRD/117/9,NTS,own
+HOLABIRD,119,https://example.org/uc03#layout/HOLABIRD/118/0,N.T.S.,own
+HOLABIRD,119,https://example.org/uc03#layout/HOLABIRD/118/1,N.T.S.,own
+HOLABIRD,120,https://example.org/uc03#layout/HOLABIRD/119/0,"1/16"" = 1'-0""",own
+HOLABIRD,120,https://example.org/uc03#layout/HOLABIRD/119/1,"1/4"" = 1'-0""",own
+HOLABIRD,120,https://example.org/uc03#layout/HOLABIRD/119/2,"1/4"" = 1'-0""",own
+HOLABIRD,121,https://example.org/uc03#layout/HOLABIRD/120/0,"1/16"" = 1'-0""",own
+HOLABIRD,122,https://example.org/uc03#layout/HOLABIRD/121/0,"1/32"" = 1'-0""",own
+HOLABIRD,123,https://example.org/uc03#layout/HOLABIRD/122/0,"1/8"" = 1'-0""",own
+HOLABIRD,124,https://example.org/uc03#layout/HOLABIRD/123/0,"1/8"" = 1'-0""",own
+HOLABIRD,125,https://example.org/uc03#layout/HOLABIRD/124/0,"1/8"" = 1'-0""",own
+HOLABIRD,126,https://example.org/uc03#layout/HOLABIRD/125/0,"1/8"" = 1'-0""",own
+HOLABIRD,127,https://example.org/uc03#layout/HOLABIRD/126/0,"1/8"" = 1'-0""",own
+HOLABIRD,128,https://example.org/uc03#layout/HOLABIRD/127/0,"1/8"" = 1'-0""",own
+HOLABIRD,132,https://example.org/uc03#layout/HOLABIRD/131/0,,none
+HOLABIRD,133,https://example.org/uc03#layout/HOLABIRD/132/0,N.T.S.,own
+HOLABIRD,133,https://example.org/uc03#layout/HOLABIRD/132/1,N.T.S.,own
+HOLABIRD,133,https://example.org/uc03#layout/HOLABIRD/132/2,N.T.S.,own
+HOLABIRD,134,https://example.org/uc03#layout/HOLABIRD/133/0,N.T.S.,own
+HOLABIRD,134,https://example.org/uc03#layout/HOLABIRD/133/1,N.T.S.,own
+HOLABIRD,134,https://example.org/uc03#layout/HOLABIRD/133/2,N.T.S.,own
+HOLABIRD,135,https://example.org/uc03#layout/HOLABIRD/134/0,N.T.S.,own
+HOLABIRD,135,https://example.org/uc03#layout/HOLABIRD/134/1,N.T.S.,own
+HOLABIRD,135,https://example.org/uc03#layout/HOLABIRD/134/2,N.T.S.,own
+HOLABIRD,145,https://example.org/uc03#layout/HOLABIRD/144/0,SCALE: NONE,own
+HOLABIRD,145,https://example.org/uc03#layout/HOLABIRD/144/1,SCALE: NONE,own
+HOLABIRD,145,https://example.org/uc03#layout/HOLABIRD/144/2,SCALE: NONE,own
+HOLABIRD,147,https://example.org/uc03#layout/HOLABIRD/146/0,"1/8"" = 1'-0""",own
+HOLABIRD,148,https://example.org/uc03#layout/HOLABIRD/147/0,"1/8"" = 1'-0""",own
+HOLABIRD,149,https://example.org/uc03#layout/HOLABIRD/148/0,"1/4"" = 1'-0""",own
+HOLABIRD,149,https://example.org/uc03#layout/HOLABIRD/148/1,"1/4"" = 1'-0""",own
+HOLABIRD,149,https://example.org/uc03#layout/HOLABIRD/148/2,"1/4"" = 1'-0""",own
+LCAD,2,https://example.org/uc03#layout/LCAD/1/0,"1/16"" = 1'-0""",own
+LCAD,3,https://example.org/uc03#layout/LCAD/2/0,"1/4"" = 1'-0""",own
+LCAD,3,https://example.org/uc03#layout/LCAD/2/1,"1/4"" = 1'-0""",own
+LCAD,3,https://example.org/uc03#layout/LCAD/2/2,"3/8""=1'-0""",own
+LCAD,3,https://example.org/uc03#layout/LCAD/2/3,"1 1/2"" = 1'-0""",own
+LCAD,3,https://example.org/uc03#layout/LCAD/2/4,"1/4"" = 1'-0""",own
+LCAD,3,https://example.org/uc03#layout/LCAD/2/5,"1/4"" = 1'-0""",own
+LCAD,3,https://example.org/uc03#layout/LCAD/2/6,"1/4"" = 1'-0""",own
+LCAD,3,https://example.org/uc03#layout/LCAD/2/7,"1/4"" = 1'-0""",own
+LCAD,3,https://example.org/uc03#layout/LCAD/2/8,"3/4"" = 1'-0""",own
+LCAD,4,https://example.org/uc03#layout/LCAD/3/0,"3/16"" = 1'-0""",own
+LCAD,4,https://example.org/uc03#layout/LCAD/3/1,"1"" = 1'-0""",own
+LCAD,5,https://example.org/uc03#layout/LCAD/4/0,"1/4"" = 1'-0""",own
+LCAD,5,https://example.org/uc03#layout/LCAD/4/1,"3/4"" = 1'-0""",own
+LCAD,5,https://example.org/uc03#layout/LCAD/4/2,,none
+LCAD,6,https://example.org/uc03#layout/LCAD/5/0,"3/16"" = 1'-0""",own
+LCAD,6,https://example.org/uc03#layout/LCAD/5/1,"1 1/2"" = 1'-0""",own
+LCAD,6,https://example.org/uc03#layout/LCAD/5/2,"1 1/2"" = 1'-0""",own
+LCAD,6,https://example.org/uc03#layout/LCAD/5/3,"1 1/2""=1'-0""",own
+LCAD,6,https://example.org/uc03#layout/LCAD/5/4,"1 1/2"" = 1'-0""",own
+LCAD,7,https://example.org/uc03#layout/LCAD/6/0,"3/16"" = 1'-0""",own
+LCAD,8,https://example.org/uc03#layout/LCAD/7/0,"3/16""=1'-0""",own
+LCAD,8,https://example.org/uc03#layout/LCAD/7/1,"3/16""=1'-0""",own
+LCAD,9,https://example.org/uc03#layout/LCAD/8/0,"3/16""=1'-0""",own
+LCAD,9,https://example.org/uc03#layout/LCAD/8/1,"3/16""=1'-0""",own
+LCAD,10,https://example.org/uc03#layout/LCAD/9/0,"3/16""=1'-0""",own
+LCAD,10,https://example.org/uc03#layout/LCAD/9/1,"3/16""=1'-0""",own
+LCAD,10,https://example.org/uc03#layout/LCAD/9/2,"3/16""=1'-0""",own
+LCAD,10,https://example.org/uc03#layout/LCAD/9/3,"3/16""=1'-0""",own
+LCAD,11,https://example.org/uc03#layout/LCAD/10/0,"3/4"" = 1'-0""",own
+LCAD,11,https://example.org/uc03#layout/LCAD/10/1,"3/4"" = 1'-0""",own
+LCAD,11,https://example.org/uc03#layout/LCAD/10/2,"3/4"" = 1'-0""",own
+LCAD,11,https://example.org/uc03#layout/LCAD/10/3,"SCALE: 1-1/2"" = 1'-0""",own
+LCAD,12,https://example.org/uc03#layout/LCAD/11/0,"3/4"" = 1'-0""",own
+LCAD,12,https://example.org/uc03#layout/LCAD/11/1,"3/4"" = 1'-0""",own
+LCAD,13,https://example.org/uc03#layout/LCAD/12/0,"3/4"" = 1'-0""",own
+LCAD,13,https://example.org/uc03#layout/LCAD/12/1,"3/4"" = 1'-0""",own
+LCAD,14,https://example.org/uc03#layout/LCAD/13/0,"3/4"" = 1'-0""",own
+LCAD,14,https://example.org/uc03#layout/LCAD/13/1,"3/4"" = 1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/0,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/1,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/10,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/11,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/12,"3/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/13,"3/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/14,"3/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/15,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/2,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/3,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/4,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/5,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/6,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/7,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/8,"1/4""=1'-0""",own
+LCAD,15,https://example.org/uc03#layout/LCAD/14/9,"1/4""=1'-0""",own
+LCAD,16,https://example.org/uc03#layout/LCAD/15/0,"3/4""=1'-0""",own
+LCAD,16,https://example.org/uc03#layout/LCAD/15/1,"3/4""=1'-0""",own
+LCAD,16,https://example.org/uc03#layout/LCAD/15/2,"3/4""=1'-0""",own
+LCAD,16,https://example.org/uc03#layout/LCAD/15/3,"3/4""=1'-0""",own
+LCAD,16,https://example.org/uc03#layout/LCAD/15/4,"3/4""=1'-0""",own
+LCAD,17,https://example.org/uc03#layout/LCAD/16/0,"1/4""=1'-0""",own
+LCAD,17,https://example.org/uc03#layout/LCAD/16/1,,none
+LCAD,17,https://example.org/uc03#layout/LCAD/16/2,,none
+LCAD,17,https://example.org/uc03#layout/LCAD/16/3,,none
+LCAD,17,https://example.org/uc03#layout/LCAD/16/4,,none
+LCAD,18,https://example.org/uc03#layout/LCAD/17/0,"SCALE: 1/4"" = 1'-0""",own
+LCAD,18,https://example.org/uc03#layout/LCAD/17/1,"SCALE: 1/4"" = 1'-0""",own
+LCAD,18,https://example.org/uc03#layout/LCAD/17/2,"SCALE: 1/4"" = 1'-0""",own
+LCAD,21,https://example.org/uc03#layout/LCAD/20/0,N.T.S.,own
+LCAD,21,https://example.org/uc03#layout/LCAD/20/1,N.T.S.,own
+LCAD,21,https://example.org/uc03#layout/LCAD/20/10,N.T.S.,own
+LCAD,21,https://example.org/uc03#layout/LCAD/20/2,N.T.S.,own
+LCAD,21,https://example.org/uc03#layout/LCAD/20/3,N.T.S.,own
+LCAD,21,https://example.org/uc03#layout/LCAD/20/4,N.T.S.,own
+LCAD,21,https://example.org/uc03#layout/LCAD/20/5,N.T.S.,own
+LCAD,21,https://example.org/uc03#layout/LCAD/20/6,N.T.S.,own
+LCAD,21,https://example.org/uc03#layout/LCAD/20/7,N.T.S.,own
+LCAD,21,https://example.org/uc03#layout/LCAD/20/8,N.T.S.,own
+LCAD,21,https://example.org/uc03#layout/LCAD/20/9,N.T.S.,own
+LCAD,22,https://example.org/uc03#layout/LCAD/21/0,N.T.S.,own
+LCAD,22,https://example.org/uc03#layout/LCAD/21/1,N.T.S.,own
+LCAD,22,https://example.org/uc03#layout/LCAD/21/2,N.T.S.,own
+LCAD,22,https://example.org/uc03#layout/LCAD/21/3,N.T.S.,own
+LCAD,22,https://example.org/uc03#layout/LCAD/21/4,N.T.S.,own
+LCAD,22,https://example.org/uc03#layout/LCAD/21/5,N.T.S.,own
+LCAD,22,https://example.org/uc03#layout/LCAD/21/6,N.T.S.,own
+LCAD,22,https://example.org/uc03#layout/LCAD/21/7,N.T.S.,own
+LCAD,23,https://example.org/uc03#layout/LCAD/22/0,N.T.S.,own
+LCAD,23,https://example.org/uc03#layout/LCAD/22/1,N.T.S.,own
+LCAD,23,https://example.org/uc03#layout/LCAD/22/2,N.T.S.,own
+LCAD,23,https://example.org/uc03#layout/LCAD/22/3,N.T.S.,own
+LCAD,24,https://example.org/uc03#layout/LCAD/23/0,"3/16"" = 1'-0""",own
+LCAD,24,https://example.org/uc03#layout/LCAD/23/1,"1/4"" = 1'-0""",own
+LCAD,25,https://example.org/uc03#layout/LCAD/24/0,"3/16"" = 1'-0""",own
+LCAD,25,https://example.org/uc03#layout/LCAD/24/1,,none
+LCAD,25,https://example.org/uc03#layout/LCAD/24/2,,none
+LCAD,25,https://example.org/uc03#layout/LCAD/24/4,"1/4"" = 1'-0""",own
+LCAD,26,https://example.org/uc03#layout/LCAD/25/0,"3/4"" = 1'-0""",own
+LCAD,26,https://example.org/uc03#layout/LCAD/25/1,"3/4"" = 1'-0""",own
+LCAD,26,https://example.org/uc03#layout/LCAD/25/10,"3/4"" = 1'-0""",own
+LCAD,26,https://example.org/uc03#layout/LCAD/25/2,"3/4"" = 1'-0""",own
+LCAD,26,https://example.org/uc03#layout/LCAD/25/3,"3/4"" = 1'-0""",own
+LCAD,26,https://example.org/uc03#layout/LCAD/25/4,"3/4"" = 1'-0""",own
+LCAD,26,https://example.org/uc03#layout/LCAD/25/5,"3/4"" = 1'-0""",own
+LCAD,26,https://example.org/uc03#layout/LCAD/25/6,"3/4"" = 1'-0""",own
+LCAD,26,https://example.org/uc03#layout/LCAD/25/7,"3/4"" = 1'-0""",own
+LCAD,26,https://example.org/uc03#layout/LCAD/25/8,"3/4"" = 1'-0""",own
+LCAD,26,https://example.org/uc03#layout/LCAD/25/9,"3/4"" = 1'-0""",own
+LCAD,27,https://example.org/uc03#layout/LCAD/26/0,"3/4"" = 1'-0""",own
+LCAD,27,https://example.org/uc03#layout/LCAD/26/1,"3/4"" = 1'-0""",own
+LCAD,27,https://example.org/uc03#layout/LCAD/26/2,"3/4"" = 1'-0""",own
+LCAD,27,https://example.org/uc03#layout/LCAD/26/3,"3/4"" = 1'-0""",own
+LCAD,27,https://example.org/uc03#layout/LCAD/26/4,"3/4"" = 1'-0""",own
+LCAD,27,https://example.org/uc03#layout/LCAD/26/5,"3/4"" = 1'-0""",own
+LCAD,27,https://example.org/uc03#layout/LCAD/26/6,"3/4"" = 1'-0""",own
+LCAD,30,https://example.org/uc03#layout/LCAD/29/0,N.T.S.,own
+LCAD,30,https://example.org/uc03#layout/LCAD/29/1,NO SCALE,own
+LCAD,30,https://example.org/uc03#layout/LCAD/29/10,NO SCALE,own
+LCAD,30,https://example.org/uc03#layout/LCAD/29/2,NO SCALE,own
+LCAD,30,https://example.org/uc03#layout/LCAD/29/3,NO SCALE,own
+LCAD,30,https://example.org/uc03#layout/LCAD/29/4,NO SCALE,own
+LCAD,30,https://example.org/uc03#layout/LCAD/29/5,NO SCALE,own
+LCAD,30,https://example.org/uc03#layout/LCAD/29/6,NO SCALE,own
+LCAD,30,https://example.org/uc03#layout/LCAD/29/7,NO SCALE,own
+LCAD,30,https://example.org/uc03#layout/LCAD/29/8,NO SCALE,own
+LCAD,30,https://example.org/uc03#layout/LCAD/29/9,NO SCALE,own
+LCAD,31,https://example.org/uc03#layout/LCAD/30/0,"SCALE: 1/4"" = 1'-0""",own
+LCAD,32,https://example.org/uc03#layout/LCAD/31/0,"1/4"" = 1'-0""",own
+LCAD,35,https://example.org/uc03#layout/LCAD/34/0,"3/16"" = 1'-0""",own
+LCAD,35,https://example.org/uc03#layout/LCAD/34/1,NONE,own
+LCAD,36,https://example.org/uc03#layout/LCAD/35/0,"SCALE:  1/8"" = 1'-0""",own
+LCAD,36,https://example.org/uc03#layout/LCAD/35/1,SCALE: NO SCALE,own
+LCAD,36,https://example.org/uc03#layout/LCAD/35/2,"SCALE:  1/8"" = 1'-0""",own
+LCAD,36,https://example.org/uc03#layout/LCAD/35/3,"3/16"" = 1'-0""",own
+LCAD,37,https://example.org/uc03#layout/LCAD/36/0,SCALE: NONE,own
+LCAD,37,https://example.org/uc03#layout/LCAD/36/1,SCALE: NONE,own
+LCAD,37,https://example.org/uc03#layout/LCAD/36/2,SCALE: NONE,own
+LCAD,37,https://example.org/uc03#layout/LCAD/36/3,SCALE: NONE,own
+LCAD,37,https://example.org/uc03#layout/LCAD/36/4,"SCALE:  1/8"" = 1'-0""",own
+LCAD,37,https://example.org/uc03#layout/LCAD/36/5,"SCALE:  1/8"" = 1'-0""",own
+LCAD,37,https://example.org/uc03#layout/LCAD/36/6,"SCALE:  1/8"" = 1'-0""",own
+LCAD,37,https://example.org/uc03#layout/LCAD/36/7,SCALE: NONE,own
+LCAD,37,https://example.org/uc03#layout/LCAD/36/8,"SCALE:  1/8"" = 1'-0""",own
+LCAD,37,https://example.org/uc03#layout/LCAD/36/9,SCALE: NONE,own
+LCAD,38,https://example.org/uc03#layout/LCAD/37/0,,none
+LCAD,38,https://example.org/uc03#layout/LCAD/37/1,,none
+LCAD,39,https://example.org/uc03#layout/LCAD/38/0,SCALE: NONE,own
+LCAD,39,https://example.org/uc03#layout/LCAD/38/1,,none
+LCAD,40,https://example.org/uc03#layout/LCAD/39/0,"1/4"" = 1'-0""",own
+LCAD,41,https://example.org/uc03#layout/LCAD/40/0,"SCALE: 1/4"" = 1'-0""",own
+LCAD,41,https://example.org/uc03#layout/LCAD/40/1,SCALE: NONE,own
+LCAD,42,https://example.org/uc03#layout/LCAD/41/0,"1"" = 20'-0""",own
+LCAD,42,https://example.org/uc03#layout/LCAD/41/1,SCALE: NONE,own
+LCAD,48,https://example.org/uc03#layout/LCAD/47/0,SCALE:NTS.,own
+LCAD,48,https://example.org/uc03#layout/LCAD/47/1,SCALE: NTS.,own
+LCAD,48,https://example.org/uc03#layout/LCAD/47/2,"SCALE: 1/4"" = 1'-0""",own
+UCCS,2,https://example.org/uc03#layout/UCCS/1/0,"12"" = 1'-0""",own
+UCCS,2,https://example.org/uc03#layout/UCCS/1/1,"12"" = 1'-0""",own
+UCCS,4,https://example.org/uc03#layout/UCCS/3/0,"3/64"" = 1'-0""",own
+UCCS,5,https://example.org/uc03#layout/UCCS/4/0,NO SCALE,own
+UCCS,5,https://example.org/uc03#layout/UCCS/4/1,NO SCALE,own
+UCCS,7,https://example.org/uc03#layout/UCCS/6/0,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/1,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/10,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/11,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/12,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/13,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/14,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/15,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/2,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/3,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/4,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/5,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/6,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/7,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/8,,none
+UCCS,7,https://example.org/uc03#layout/UCCS/6/9,,none
+UCCS,11,https://example.org/uc03#layout/UCCS/10/0,"3/64"" = 1'-0""",own
+UCCS,12,https://example.org/uc03#layout/UCCS/11/0,"3/64"" = 1'-0""",own
+UCCS,13,https://example.org/uc03#layout/UCCS/12/0,"1"" = 30'-0""",own
+UCCS,14,https://example.org/uc03#layout/UCCS/13/0,"3/64"" = 1'-0""",own
+UCCS,15,https://example.org/uc03#layout/UCCS/14/0,"1/8"" = 1'-0""",own
+UCCS,16,https://example.org/uc03#layout/UCCS/15/0,"1/8"" = 1'-0""",own
+UCCS,17,https://example.org/uc03#layout/UCCS/16/0,"1/8"" = 1'-0""",own
+UCCS,18,https://example.org/uc03#layout/UCCS/17/0,"3/64"" = 1'-0""",own
+UCCS,19,https://example.org/uc03#layout/UCCS/18/0,"3/64"" = 1'-0""",own
+UCCS,20,https://example.org/uc03#layout/UCCS/19/0,"1/8"" = 1'-0""",own
+UCCS,21,https://example.org/uc03#layout/UCCS/20/0,"1/8"" = 1'-0""",own
+UCCS,22,https://example.org/uc03#layout/UCCS/21/0,"1/8"" = 1'-0""",own
+UCCS,23,https://example.org/uc03#layout/UCCS/22/0,"1/8"" = 1'-0""",own
+UCCS,24,https://example.org/uc03#layout/UCCS/23/0,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/0,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/1,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/10,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/11,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/2,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/3,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/4,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/5,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/6,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/7,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/8,"1/4"" = 1'-0""",own
+UCCS,25,https://example.org/uc03#layout/UCCS/24/9,"1/4"" = 1'-0""",own
+UCCS,26,https://example.org/uc03#layout/UCCS/25/0,"1/4"" = 1'-0""",own
+UCCS,26,https://example.org/uc03#layout/UCCS/25/1,"1/4"" = 1'-0""",own
+UCCS,26,https://example.org/uc03#layout/UCCS/25/10,"1/4"" = 1'-0""",own
+UCCS,26,https://example.org/uc03#layout/UCCS/25/2,"1/4"" = 1'-0""",own
+UCCS,26,https://example.org/uc03#layout/UCCS/25/3,"1/4"" = 1'-0""",own
+UCCS,26,https://example.org/uc03#layout/UCCS/25/4,"1/4"" = 1'-0""",own
+UCCS,26,https://example.org/uc03#layout/UCCS/25/5,"1/4"" = 1'-0""",own
+UCCS,26,https://example.org/uc03#layout/UCCS/25/6,"1/4"" = 1'-0""",own
+UCCS,26,https://example.org/uc03#layout/UCCS/25/7,"1/4"" = 1'-0""",own
+UCCS,26,https://example.org/uc03#layout/UCCS/25/8,"1/4"" = 1'-0""",own
+UCCS,26,https://example.org/uc03#layout/UCCS/25/9,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/0,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/1,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/10,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/11,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/2,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/3,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/4,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/5,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/6,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/7,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/8,"1/4"" = 1'-0""",own
+UCCS,27,https://example.org/uc03#layout/UCCS/26/9,"1/4"" = 1'-0""",own
+UCCS,28,https://example.org/uc03#layout/UCCS/27/0,"1/4"" = 1'-0""",own
+UCCS,28,https://example.org/uc03#layout/UCCS/27/1,"1/4"" = 1'-0""",own
+UCCS,28,https://example.org/uc03#layout/UCCS/27/2,"1/4"" = 1'-0""",own
+UCCS,28,https://example.org/uc03#layout/UCCS/27/3,"1/4"" = 1'-0""",own
+UCCS,28,https://example.org/uc03#layout/UCCS/27/4,"1/4"" = 1'-0""",own
+UCCS,28,https://example.org/uc03#layout/UCCS/27/5,"1/4"" = 1'-0""",own
+UCCS,28,https://example.org/uc03#layout/UCCS/27/6,"1/4"" = 1'-0""",own
+UCCS,28,https://example.org/uc03#layout/UCCS/27/7,"1/4"" = 1'-0""",own
+UCCS,29,https://example.org/uc03#layout/UCCS/28/0,"1/4"" = 1'-0""",own
+UCCS,29,https://example.org/uc03#layout/UCCS/28/1,"1/4"" = 1'-0""",own
+UCCS,29,https://example.org/uc03#layout/UCCS/28/2,"1/4"" = 1'-0""",own
+UCCS,29,https://example.org/uc03#layout/UCCS/28/3,"1/4"" = 1'-0""",own
+UCCS,29,https://example.org/uc03#layout/UCCS/28/4,"1/4"" = 1'-0""",own
+UCCS,29,https://example.org/uc03#layout/UCCS/28/5,"1/4"" = 1'-0""",own
+UCCS,29,https://example.org/uc03#layout/UCCS/28/6,"1/4"" = 1'-0""",own
+UCCS,30,https://example.org/uc03#layout/UCCS/29/0,"1/4"" = 1'-0""",own
+UCCS,30,https://example.org/uc03#layout/UCCS/29/1,"1/4"" = 1'-0""",own
+UCCS,30,https://example.org/uc03#layout/UCCS/29/2,"1/4"" = 1'-0""",own
+UCCS,30,https://example.org/uc03#layout/UCCS/29/3,"1/4"" = 1'-0""",own
+UCCS,30,https://example.org/uc03#layout/UCCS/29/4,"1/4"" = 1'-0""",own
+UCCS,30,https://example.org/uc03#layout/UCCS/29/5,"1/4"" = 1'-0""",own
+UCCS,31,https://example.org/uc03#layout/UCCS/30/0,"1/4"" = 1'-0""",own
+UCCS,31,https://example.org/uc03#layout/UCCS/30/1,"1/4"" = 1'-0""",own
+UCCS,31,https://example.org/uc03#layout/UCCS/30/2,"1/4"" = 1'-0""",own
+UCCS,31,https://example.org/uc03#layout/UCCS/30/3,"1/4"" = 1'-0""",own
+UCCS,31,https://example.org/uc03#layout/UCCS/30/4,"1/4"" = 1'-0""",own
+UCCS,31,https://example.org/uc03#layout/UCCS/30/5,"1/4"" = 1'-0""",own
+UCCS,31,https://example.org/uc03#layout/UCCS/30/6,"1/4"" = 1'-0""",own
+UCCS,31,https://example.org/uc03#layout/UCCS/30/7,"1/4"" = 1'-0""",own
+UCCS,31,https://example.org/uc03#layout/UCCS/30/8,"1/4"" = 1'-0""",own
+UCCS,31,https://example.org/uc03#layout/UCCS/30/9,"1/4"" = 1'-0""",own
+UCCS,32,https://example.org/uc03#layout/UCCS/31/0,"1/4"" = 1'-0""",own
+UCCS,32,https://example.org/uc03#layout/UCCS/31/1,"1/4"" = 1'-0""",own
+UCCS,32,https://example.org/uc03#layout/UCCS/31/2,"1/4"" = 1'-0""",own
+UCCS,32,https://example.org/uc03#layout/UCCS/31/3,"1/4"" = 1'-0""",own
+UCCS,32,https://example.org/uc03#layout/UCCS/31/4,"1/4"" = 1'-0""",own
+UCCS,32,https://example.org/uc03#layout/UCCS/31/5,"1/4"" = 1'-0""",own
+UCCS,33,https://example.org/uc03#layout/UCCS/32/0,"1/4"" = 1'-0""",own
+UCCS,33,https://example.org/uc03#layout/UCCS/32/1,"1/4"" = 1'-0""",own
+UCCS,33,https://example.org/uc03#layout/UCCS/32/2,"1/4"" = 1'-0""",own
+UCCS,33,https://example.org/uc03#layout/UCCS/32/3,"1/4"" = 1'-0""",own
+UCCS,33,https://example.org/uc03#layout/UCCS/32/4,"1/4"" = 1'-0""",own
+UCCS,33,https://example.org/uc03#layout/UCCS/32/5,"1/4"" = 1'-0""",own
+UCCS,33,https://example.org/uc03#layout/UCCS/32/6,"1/4"" = 1'-0""",own
+UCCS,33,https://example.org/uc03#layout/UCCS/32/7,"1/4"" = 1'-0""",own
+UCCS,33,https://example.org/uc03#layout/UCCS/32/8,"1/4"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/0,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/1,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/10,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/11,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/12,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/13,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/2,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/3,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/4,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/5,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/6,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/7,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/8,"6"" = 1'-0""",own
+UCCS,34,https://example.org/uc03#layout/UCCS/33/9,"6"" = 1'-0""",own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/0,"3"" = 1'-0""",own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/1,"3"" = 1'-0""",own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/10,NTS,own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/11,NTS,own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/12,NTS,own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/13,NTS,own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/2,"3"" = 1'-0""",own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/3,"3"" = 1'-0""",own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/5,NTS,own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/6,NTS,own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/7,NTS,own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/8,NTS,own
+UCCS,35,https://example.org/uc03#layout/UCCS/34/9,NTS,own
+UCCS,36,https://example.org/uc03#layout/UCCS/35/0,,none
+UCCS,36,https://example.org/uc03#layout/UCCS/35/1,,none
+UCCS,36,https://example.org/uc03#layout/UCCS/35/10,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,36,https://example.org/uc03#layout/UCCS/35/2,,none
+UCCS,36,https://example.org/uc03#layout/UCCS/35/3,,none
+UCCS,36,https://example.org/uc03#layout/UCCS/35/4,"3"" = 1'-0""",own
+UCCS,36,https://example.org/uc03#layout/UCCS/35/5,"1"" = 1'-0""",own
+UCCS,36,https://example.org/uc03#layout/UCCS/35/6,"1/4"" = 1'-0""",own
+UCCS,36,https://example.org/uc03#layout/UCCS/35/7,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,36,https://example.org/uc03#layout/UCCS/35/8,"SCALE: 3"" = 1'-0""",own
+UCCS,36,https://example.org/uc03#layout/UCCS/35/9,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/0,"1 1/2"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/1,"1 1/2"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/10,"1 1/2"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/11,"1 1/2"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/2,"1 1/2"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/3,"1 1/2"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/4,"1 1/2"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/5,"1 1/2"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/6,"3"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/7,"1 1/2"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/8,"1 1/2"" = 1'-0""",own
+UCCS,37,https://example.org/uc03#layout/UCCS/36/9,"1 1/2"" = 1'-0""",own
+UCCS,38,https://example.org/uc03#layout/UCCS/37/0,"SCALE: 3"" = 1'-0""",own
+UCCS,38,https://example.org/uc03#layout/UCCS/37/1,"SCALE: 3"" = 1'-0""",own
+UCCS,38,https://example.org/uc03#layout/UCCS/37/10,,none
+UCCS,38,https://example.org/uc03#layout/UCCS/37/11,,none
+UCCS,38,https://example.org/uc03#layout/UCCS/37/12,,none
+UCCS,38,https://example.org/uc03#layout/UCCS/37/2,"SCALE: 3"" = 1'-0""",own
+UCCS,38,https://example.org/uc03#layout/UCCS/37/3,"SCALE: 3"" = 1'-0""",own
+UCCS,38,https://example.org/uc03#layout/UCCS/37/4,"SCALE: 3"" = 1'-0""",own
+UCCS,38,https://example.org/uc03#layout/UCCS/37/5,"SCALE: 3"" = 1'-0""",own
+UCCS,38,https://example.org/uc03#layout/UCCS/37/6,"6"" = 1'-0""",own
+UCCS,38,https://example.org/uc03#layout/UCCS/37/7,1 : 1,own
+UCCS,38,https://example.org/uc03#layout/UCCS/37/8,"1/2"" = 1'-0""",own
+UCCS,38,https://example.org/uc03#layout/UCCS/37/9,,none
+UCCS,39,https://example.org/uc03#layout/UCCS/38/0,"6"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/1,"6"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/10,"3"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/11,"3"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/12,"3"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/2,"3"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/3,"6"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/4,"6"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/5,"3"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/6,"3"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/7,"3"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/8,"3"" = 1'-0""",own
+UCCS,39,https://example.org/uc03#layout/UCCS/38/9,"3"" = 1'-0""",own
+UCCS,40,https://example.org/uc03#layout/UCCS/39/0,"1 1/2"" = 1'-0""",own
+UCCS,40,https://example.org/uc03#layout/UCCS/39/1,"3"" = 1'-0""",own
+UCCS,40,https://example.org/uc03#layout/UCCS/39/2,"1 1/2"" = 1'-0""",own
+UCCS,40,https://example.org/uc03#layout/UCCS/39/3,"3"" = 1'-0""",own
+UCCS,40,https://example.org/uc03#layout/UCCS/39/4,"3"" = 1'-0""",own
+UCCS,40,https://example.org/uc03#layout/UCCS/39/5,"3"" = 1'-0""",own
+UCCS,40,https://example.org/uc03#layout/UCCS/39/6,"1 1/2"" = 1'-0""",own
+UCCS,40,https://example.org/uc03#layout/UCCS/39/7,"3"" = 1'-0""",own
+UCCS,40,https://example.org/uc03#layout/UCCS/39/8,"3"" = 1'-0""",own
+UCCS,41,https://example.org/uc03#layout/UCCS/40/0,"1 1/2"" = 1'-0""",own
+UCCS,41,https://example.org/uc03#layout/UCCS/40/1,"1 1/2"" = 1'-0""",own
+UCCS,41,https://example.org/uc03#layout/UCCS/40/2,"1 1/2"" = 1'-0""",own
+UCCS,41,https://example.org/uc03#layout/UCCS/40/3,"3/4"" = 1'-0""",own
+UCCS,41,https://example.org/uc03#layout/UCCS/40/4,"3/4"" = 1'-0""",own
+UCCS,41,https://example.org/uc03#layout/UCCS/40/5,"3/4"" = 1'-0""",own
+UCCS,42,https://example.org/uc03#layout/UCCS/41/0,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,42,https://example.org/uc03#layout/UCCS/41/1,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,42,https://example.org/uc03#layout/UCCS/41/2,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,42,https://example.org/uc03#layout/UCCS/41/3,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,42,https://example.org/uc03#layout/UCCS/41/4,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,42,https://example.org/uc03#layout/UCCS/41/5,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,42,https://example.org/uc03#layout/UCCS/41/6,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,42,https://example.org/uc03#layout/UCCS/41/7,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,42,https://example.org/uc03#layout/UCCS/41/8,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,42,https://example.org/uc03#layout/UCCS/41/9,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,43,https://example.org/uc03#layout/UCCS/42/0,"1 1/2"" = 1'-0""",own
+UCCS,43,https://example.org/uc03#layout/UCCS/42/1,"1 1/2"" = 1'-0""",own
+UCCS,43,https://example.org/uc03#layout/UCCS/42/2,"1 1/2"" = 1'-0""",own
+UCCS,44,https://example.org/uc03#layout/UCCS/43/0,"1 1/2"" = 1'-0""",own
+UCCS,44,https://example.org/uc03#layout/UCCS/43/1,"1 1/2"" = 1'-0""",own
+UCCS,44,https://example.org/uc03#layout/UCCS/43/2,"1 1/2"" = 1'-0""",own
+UCCS,44,https://example.org/uc03#layout/UCCS/43/3,"3/4"" = 1'-0""",own
+UCCS,44,https://example.org/uc03#layout/UCCS/43/4,"SCALE: 1 1/2"" = 1'-0""",own
+UCCS,45,https://example.org/uc03#layout/UCCS/44/0,"3/4"" = 1'-0""",own
+UCCS,45,https://example.org/uc03#layout/UCCS/44/1,"3/4"" = 1'-0""",own
+UCCS,45,https://example.org/uc03#layout/UCCS/44/2,"3/4"" = 1'-0""",own
+UCCS,45,https://example.org/uc03#layout/UCCS/44/3,"1/4"" = 1'-0""",own
+UCCS,46,https://example.org/uc03#layout/UCCS/45/0,"1/8"" = 1'-0""",own
+UCCS,47,https://example.org/uc03#layout/UCCS/46/0,"1/8"" = 1'-0""",own
+UCCS,48,https://example.org/uc03#layout/UCCS/47/0,"1/8"" = 1'-0""",own
+UCCS,51,https://example.org/uc03#layout/UCCS/50/0,"1"" = 20'-0""",own
+UCCS,53,https://example.org/uc03#layout/UCCS/52/0,"1/8"" = 1'-0""",own
+UCCS,54,https://example.org/uc03#layout/UCCS/53/0,"1/8"" = 1'-0""",own
+UCCS,55,https://example.org/uc03#layout/UCCS/54/0,"1/8"" = 1'-0""",own
+UCCS,56,https://example.org/uc03#layout/UCCS/55/0,"1/8"" = 1'-0""",own
+UCCS,57,https://example.org/uc03#layout/UCCS/56/0,"1/8"" = 1'-0""",own
+UCCS,58,https://example.org/uc03#layout/UCCS/57/0,"1/4"" = 1'-0""",own
+UCCS,58,https://example.org/uc03#layout/UCCS/57/1,"1/4"" = 1'-0""",own
+UCCS,58,https://example.org/uc03#layout/UCCS/57/2,"1/4"" = 1'-0""",own
+UCCS,58,https://example.org/uc03#layout/UCCS/57/3,"1/4"" = 1'-0""",own
+UCCS,59,https://example.org/uc03#layout/UCCS/58/0,NOT TO SCALE,own
+UCCS,59,https://example.org/uc03#layout/UCCS/58/1,NOT TO SCALE,own
+UCCS,59,https://example.org/uc03#layout/UCCS/58/2,NOT TO SCALE,own
+UCCS,59,https://example.org/uc03#layout/UCCS/58/3,NOT TO SCALE,own
+UCCS,59,https://example.org/uc03#layout/UCCS/58/4,NOT TO SCALE,own
+UCCS,63,https://example.org/uc03#layout/UCCS/62/0,"1/8"" = 1'-0""",own
+UCCS,64,https://example.org/uc03#layout/UCCS/63/0,"1/8"" = 1'-0""",own
+UCCS,65,https://example.org/uc03#layout/UCCS/64/0,"1/8"" = 1'-0""",own
+UCCS,66,https://example.org/uc03#layout/UCCS/65/0,"1/8"" = 1'-0""",own
+UCCS,67,https://example.org/uc03#layout/UCCS/66/0,"1/8"" = 1'-0""",own
+UCCS,68,https://example.org/uc03#layout/UCCS/67/0,"1/8"" = 1'-0""",own
+UCCS,69,https://example.org/uc03#layout/UCCS/68/0,"1/8"" = 1'-0""",own
+UCCS,70,https://example.org/uc03#layout/UCCS/69/0,"1/8"" = 1'-0""",own
+UCCS,71,https://example.org/uc03#layout/UCCS/70/0,"1/8"" = 1'-0""",own
+UCCS,72,https://example.org/uc03#layout/UCCS/71/0,"1/8"" = 1'-0""",own
+UCCS,73,https://example.org/uc03#layout/UCCS/72/0,"1/8"" = 1'-0""",own
+UCCS,74,https://example.org/uc03#layout/UCCS/73/0,"1/8"" = 1'-0""",own
+UCCS,75,https://example.org/uc03#layout/UCCS/74/0,"1/8"" = 1'-0""",own
+UCCS,76,https://example.org/uc03#layout/UCCS/75/0,"1/8"" = 1'-0""",own
+UCCS,77,https://example.org/uc03#layout/UCCS/76/0,"1/8"" = 1'-0""",own
+UCCS,78,https://example.org/uc03#layout/UCCS/77/0,NOT TO SCALE,own
+UCCS,78,https://example.org/uc03#layout/UCCS/77/1,NOT TO SCALE,own
+UCCS,78,https://example.org/uc03#layout/UCCS/77/2,NOT TO SCALE,own
+UCCS,78,https://example.org/uc03#layout/UCCS/77/3,NOT TO SCALE,own
+UCCS,78,https://example.org/uc03#layout/UCCS/77/4,NOT TO SCALE,own
+UCCS,78,https://example.org/uc03#layout/UCCS/77/5,NOT TO SCALE,own
+UCCS,78,https://example.org/uc03#layout/UCCS/77/6,NOT TO SCALE,own
+UCCS,81,https://example.org/uc03#layout/UCCS/80/0,NOT TO SCALE,own
+UCCS,81,https://example.org/uc03#layout/UCCS/80/1,NOT TO SCALE,own
+UCCS,81,https://example.org/uc03#layout/UCCS/80/2,NOT TO SCALE,own
+UCCS,81,https://example.org/uc03#layout/UCCS/80/3,NOT TO SCALE,own
+UCCS,81,https://example.org/uc03#layout/UCCS/80/4,NOT TO SCALE,own
+UCCS,81,https://example.org/uc03#layout/UCCS/80/5,NOT TO SCALE,own
+UCCS,85,https://example.org/uc03#layout/UCCS/84/0,"1/8"" = 1'-0""",own
+UCCS,86,https://example.org/uc03#layout/UCCS/85/0,"1/8"" = 1'-0""",own
+UCCS,87,https://example.org/uc03#layout/UCCS/86/0,"1/8"" = 1'-0""",own
+UCCS,88,https://example.org/uc03#layout/UCCS/87/0,"3/64"" = 1'-0""",own
+UCCS,89,https://example.org/uc03#layout/UCCS/88/0,"1/8"" = 1'-0""",own
+UCCS,90,https://example.org/uc03#layout/UCCS/89/0,"1/8"" = 1'-0""",own
+UCCS,91,https://example.org/uc03#layout/UCCS/90/0,"1/8"" = 1'-0""",own
+UCCS,92,https://example.org/uc03#layout/UCCS/91/0,"3/8"" = 1'-0""",own
+UCCS,92,https://example.org/uc03#layout/UCCS/91/1,"3/8"" = 1'-0""",own
+UCCS,92,https://example.org/uc03#layout/UCCS/91/2,"3/8"" = 1'-0""",own
+UCCS,92,https://example.org/uc03#layout/UCCS/91/3,"3/8"" = 1'-0""",own
+UCCS,94,https://example.org/uc03#layout/UCCS/93/0,"1/8"" = 1'-0""",own
+UCCS,95,https://example.org/uc03#layout/UCCS/94/0,"1/8"" = 1'-0""",own
+UCCS,96,https://example.org/uc03#layout/UCCS/95/0,"1/8"" = 1'-0""",own
+UCCS,97,https://example.org/uc03#layout/UCCS/96/0,"1/16"" = 1'-0""",own
+UCCS,98,https://example.org/uc03#layout/UCCS/97/0,"1/16"" = 1'-0""",own
+UCCS,99,https://example.org/uc03#layout/UCCS/98/0,"1/8"" = 1'-0""",own
+UCCS,100,https://example.org/uc03#layout/UCCS/99/0,"1/8"" = 1'-0""",own
+UCCS,100,https://example.org/uc03#layout/UCCS/99/1,"1/4"" = 1'-0""",own
+UCCS,101,https://example.org/uc03#layout/UCCS/100/0,"1/8"" = 1'-0""",own
+UCCS,102,https://example.org/uc03#layout/UCCS/101/0,"1/8"" = 1'-0""",own
+UCCS,103,https://example.org/uc03#layout/UCCS/102/0,SCALE: NTS,own
+UCCS,104,https://example.org/uc03#layout/UCCS/103/0,"1/8"" = 1'-0""",own
+UCCS,104,https://example.org/uc03#layout/UCCS/103/1,"1/8"" = 1'-0""",own
+UCCS,104,https://example.org/uc03#layout/UCCS/103/2,"1/8"" = 1'-0""",own

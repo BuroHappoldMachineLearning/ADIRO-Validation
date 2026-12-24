@@ -1,0 +1,24 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+
+# UC-DRN CQ 5.4 · Trace the text read from each number in a symbol or inline reference to its reading step.
+# Require a drawing-number reading. As in CQ 6.1, exclude the whole reference if a component has multiple readings.
+SELECT ?inputText ?src ?reference ?number ?text ?step WHERE {
+  ?drawing admeta:drawingIdentifier ?src ;
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?reference .
+  # a reference symbol or an inline reference: not a layout, which contains its references, nor a mention in one
+  ?reference a ?referenceClass .
+  FILTER (?referenceClass IN (adsym:ReferenceSymbol, adsym:InlineLayoutDrawingReference))
+  ?reference admeta:contains ?drawingNumber .
+  ?drawingNumber a adsym:DrawingIdentifierMention .
+  FILTER NOT EXISTS { ?reference admeta:contains ?component . ?first adprov:isReadingOf ?component . ?second adprov:isReadingOf ?component . FILTER (?first != ?second) }
+
+  ?drawingReading adprov:isReadingOf ?drawingNumber ;
+                  adprov:readText    ?printed .
+  BIND(STR(?printed) AS ?inputText)
+  ?reference admeta:contains ?number .
+  ?reading adprov:isReadingOf ?number ;
+           adprov:readText    ?text .
+  OPTIONAL { ?reading adprov:hasInferenceMeta ?step }
+}

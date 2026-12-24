@@ -1,0 +1,8 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+
+# CQ 8.1: the drawings that belong to the Darrington Library bid set package
+SELECT ?drawing WHERE {
+  ?drawing a admeta:DrawingSheet ;
+           admeta:belongsToPackage ?package .
+  ?package admeta:packageName "Darrington Library Tenant Improvements, Darrington WA (Sno-Isle Libraries RFP 2022.11.17): Attachment B, bid set drawings" .
+}

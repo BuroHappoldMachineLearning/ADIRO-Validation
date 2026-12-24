@@ -1,0 +1,256 @@
+set,pdf_page,issued_for,read,decision,accepted_code,accepted_date,date_printed,revision
+DARR,31,CONSTRUCTION DOCUMENTS,not read,accept,,,,urn:bhml:file:sha256:3e50bfa923f0c3d69043701fc54f189c1d458c837e4fecfc1b09c82ad73353b6/page/31/drawing/revision/current-issue
+DARR,34,CONSTRUCTION DOCUMENTS,not read,accept,,,,urn:bhml:file:sha256:3e50bfa923f0c3d69043701fc54f189c1d458c837e4fecfc1b09c82ad73353b6/page/34/drawing/revision/current-issue
+DARR,35,CONSTRUCTION DOCUMENTS,not read,accept,,,,urn:bhml:file:sha256:3e50bfa923f0c3d69043701fc54f189c1d458c837e4fecfc1b09c82ad73353b6/page/35/drawing/revision/current-issue
+DARR,37,CONSTRUCTION DOCUMENTS,not read,accept,,,,urn:bhml:file:sha256:3e50bfa923f0c3d69043701fc54f189c1d458c837e4fecfc1b09c82ad73353b6/page/37/drawing/revision/current-issue
+DARR,40,CONSTRUCTION DOCUMENTS,not read,accept,,,,urn:bhml:file:sha256:3e50bfa923f0c3d69043701fc54f189c1d458c837e4fecfc1b09c82ad73353b6/page/40/drawing/revision/current-issue
+LCAD,33,BID & PERMIT SET,read without a code,accept,0,2022-04-15,04/15/2022,urn:bhml:file:sha256:aea2857b57a48c096ac16d3beb92be65957fb2858d68d4d38a459f63dbbb34d8/page/33/drawing/revision/bid-and-permit-set
+LCAD,35,BID & PERMIT SET,read without a code,accept,0,2022-04-15,04/15/2022,urn:bhml:file:sha256:aea2857b57a48c096ac16d3beb92be65957fb2858d68d4d38a459f63dbbb34d8/page/35/drawing/revision/bid-and-permit-set
+LCAD,36,BID & PERMIT SET,read without a code,accept,0,2022-04-15,04/15/2022,urn:bhml:file:sha256:aea2857b57a48c096ac16d3beb92be65957fb2858d68d4d38a459f63dbbb34d8/page/36/drawing/revision/bid-and-permit-set
+LCAD,37,BID & PERMIT SET,read without a code,accept,0,2022-04-15,04/15/2022,urn:bhml:file:sha256:aea2857b57a48c096ac16d3beb92be65957fb2858d68d4d38a459f63dbbb34d8/page/37/drawing/revision/bid-and-permit-set
+UCCS,2,ADDENDUM 01,read without a date,accept,1,2021-05,XXMAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/2/drawing/revision/addendum-01
+UCCS,2,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/2/drawing/revision/bid-set
+UCCS,2,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/2/drawing/revision/construction-documents
+UCCS,2,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/2/drawing/revision/design-development
+UCCS,2,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/2/drawing/revision/schematic-design
+UCCS,4,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/4/drawing/revision/bid-set
+UCCS,4,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/4/drawing/revision/construction-documents
+UCCS,4,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/4/drawing/revision/design-development
+UCCS,4,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/4/drawing/revision/schematic-design
+UCCS,7,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/7/drawing/revision/bid-set
+UCCS,7,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/7/drawing/revision/construction-documents
+UCCS,7,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/7/drawing/revision/design-development
+UCCS,7,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/7/drawing/revision/schematic-design
+UCCS,8,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/8/drawing/revision/bid-set
+UCCS,9,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/9/drawing/revision/bid-set
+UCCS,9,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/9/drawing/revision/construction-documents
+UCCS,9,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/9/drawing/revision/design-development
+UCCS,9,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/9/drawing/revision/schematic-design
+UCCS,10,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/10/drawing/revision/bid-set
+UCCS,10,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/10/drawing/revision/construction-documents
+UCCS,10,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/10/drawing/revision/design-development
+UCCS,10,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/10/drawing/revision/schematic-design
+UCCS,11,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/11/drawing/revision/bid-set
+UCCS,13,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/13/drawing/revision/bid-set
+UCCS,13,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/13/drawing/revision/construction-documents
+UCCS,13,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/13/drawing/revision/design-development
+UCCS,13,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/13/drawing/revision/schematic-design
+UCCS,15,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/15/drawing/revision/bid-set
+UCCS,15,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/15/drawing/revision/construction-documents
+UCCS,15,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/15/drawing/revision/design-development
+UCCS,15,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/15/drawing/revision/schematic-design
+UCCS,17,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/17/drawing/revision/bid-set
+UCCS,17,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/17/drawing/revision/construction-documents
+UCCS,17,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/17/drawing/revision/design-development
+UCCS,17,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/17/drawing/revision/schematic-design
+UCCS,20,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/20/drawing/revision/bid-set
+UCCS,20,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/20/drawing/revision/construction-documents
+UCCS,20,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/20/drawing/revision/design-development
+UCCS,20,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/20/drawing/revision/schematic-design
+UCCS,22,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/22/drawing/revision/bid-set
+UCCS,22,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/22/drawing/revision/construction-documents
+UCCS,22,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/22/drawing/revision/design-development
+UCCS,22,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/22/drawing/revision/schematic-design
+UCCS,23,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/23/drawing/revision/bid-set
+UCCS,23,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/23/drawing/revision/construction-documents
+UCCS,23,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/23/drawing/revision/design-development
+UCCS,23,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/23/drawing/revision/schematic-design
+UCCS,25,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/25/drawing/revision/bid-set
+UCCS,25,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/25/drawing/revision/construction-documents
+UCCS,25,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/25/drawing/revision/design-development
+UCCS,25,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/25/drawing/revision/schematic-design
+UCCS,26,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/26/drawing/revision/bid-set
+UCCS,26,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/26/drawing/revision/construction-documents
+UCCS,26,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/26/drawing/revision/design-development
+UCCS,26,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/26/drawing/revision/schematic-design
+UCCS,28,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/28/drawing/revision/bid-set
+UCCS,28,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/28/drawing/revision/construction-documents
+UCCS,28,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/28/drawing/revision/design-development
+UCCS,28,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/28/drawing/revision/schematic-design
+UCCS,29,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/29/drawing/revision/bid-set
+UCCS,29,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/29/drawing/revision/construction-documents
+UCCS,29,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/29/drawing/revision/design-development
+UCCS,29,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/29/drawing/revision/schematic-design
+UCCS,31,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/31/drawing/revision/bid-set
+UCCS,32,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/32/drawing/revision/bid-set
+UCCS,32,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/32/drawing/revision/construction-documents
+UCCS,32,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/32/drawing/revision/design-development
+UCCS,32,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/32/drawing/revision/schematic-design
+UCCS,33,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/33/drawing/revision/bid-set
+UCCS,34,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/34/drawing/revision/bid-set
+UCCS,34,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/34/drawing/revision/construction-documents
+UCCS,34,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/34/drawing/revision/design-development
+UCCS,34,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/34/drawing/revision/schematic-design
+UCCS,35,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/35/drawing/revision/bid-set
+UCCS,35,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/35/drawing/revision/construction-documents
+UCCS,35,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/35/drawing/revision/design-development
+UCCS,35,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/35/drawing/revision/schematic-design
+UCCS,36,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/36/drawing/revision/bid-set
+UCCS,36,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/36/drawing/revision/construction-documents
+UCCS,36,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/36/drawing/revision/design-development
+UCCS,36,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/36/drawing/revision/schematic-design
+UCCS,37,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/37/drawing/revision/bid-set
+UCCS,37,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/37/drawing/revision/construction-documents
+UCCS,37,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/37/drawing/revision/design-development
+UCCS,37,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/37/drawing/revision/schematic-design
+UCCS,38,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/38/drawing/revision/bid-set
+UCCS,38,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/38/drawing/revision/construction-documents
+UCCS,38,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/38/drawing/revision/design-development
+UCCS,38,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/38/drawing/revision/schematic-design
+UCCS,41,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/41/drawing/revision/bid-set
+UCCS,41,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/41/drawing/revision/construction-documents
+UCCS,41,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/41/drawing/revision/design-development
+UCCS,41,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/41/drawing/revision/schematic-design
+UCCS,42,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/42/drawing/revision/bid-set
+UCCS,42,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/42/drawing/revision/construction-documents
+UCCS,42,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/42/drawing/revision/design-development
+UCCS,42,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/42/drawing/revision/schematic-design
+UCCS,43,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/43/drawing/revision/bid-set
+UCCS,43,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/43/drawing/revision/construction-documents
+UCCS,43,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/43/drawing/revision/design-development
+UCCS,43,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/43/drawing/revision/schematic-design
+UCCS,44,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/44/drawing/revision/bid-set
+UCCS,44,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/44/drawing/revision/construction-documents
+UCCS,44,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/44/drawing/revision/design-development
+UCCS,44,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/44/drawing/revision/schematic-design
+UCCS,46,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/46/drawing/revision/bid-set
+UCCS,46,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/46/drawing/revision/construction-documents
+UCCS,46,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/46/drawing/revision/design-development
+UCCS,46,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/46/drawing/revision/schematic-design
+UCCS,47,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/47/drawing/revision/bid-set
+UCCS,47,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/47/drawing/revision/construction-documents
+UCCS,47,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/47/drawing/revision/design-development
+UCCS,47,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/47/drawing/revision/schematic-design
+UCCS,49,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/49/drawing/revision/bid-set
+UCCS,50,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/50/drawing/revision/bid-set
+UCCS,50,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/50/drawing/revision/construction-documents
+UCCS,50,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/50/drawing/revision/design-development
+UCCS,50,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/50/drawing/revision/schematic-design
+UCCS,51,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/51/drawing/revision/bid-set
+UCCS,51,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/51/drawing/revision/construction-documents
+UCCS,51,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/51/drawing/revision/design-development
+UCCS,51,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/51/drawing/revision/schematic-design
+UCCS,53,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/53/drawing/revision/bid-set
+UCCS,53,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/53/drawing/revision/construction-documents
+UCCS,53,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/53/drawing/revision/design-development
+UCCS,53,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/53/drawing/revision/schematic-design
+UCCS,54,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/54/drawing/revision/bid-set
+UCCS,54,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/54/drawing/revision/construction-documents
+UCCS,54,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/54/drawing/revision/design-development
+UCCS,54,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/54/drawing/revision/schematic-design
+UCCS,56,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/56/drawing/revision/bid-set
+UCCS,56,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/56/drawing/revision/construction-documents
+UCCS,56,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/56/drawing/revision/design-development
+UCCS,56,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/56/drawing/revision/schematic-design
+UCCS,57,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/57/drawing/revision/bid-set
+UCCS,57,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/57/drawing/revision/construction-documents
+UCCS,57,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/57/drawing/revision/design-development
+UCCS,57,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/57/drawing/revision/schematic-design
+UCCS,59,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/59/drawing/revision/bid-set
+UCCS,59,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/59/drawing/revision/construction-documents
+UCCS,59,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/59/drawing/revision/design-development
+UCCS,59,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/59/drawing/revision/schematic-design
+UCCS,62,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/62/drawing/revision/bid-set
+UCCS,62,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/62/drawing/revision/construction-documents
+UCCS,62,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/62/drawing/revision/design-development
+UCCS,62,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/62/drawing/revision/schematic-design
+UCCS,63,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/63/drawing/revision/bid-set
+UCCS,65,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/65/drawing/revision/bid-set
+UCCS,65,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/65/drawing/revision/construction-documents
+UCCS,65,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/65/drawing/revision/design-development
+UCCS,65,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/65/drawing/revision/schematic-design
+UCCS,66,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/66/drawing/revision/bid-set
+UCCS,66,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/66/drawing/revision/construction-documents
+UCCS,66,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/66/drawing/revision/design-development
+UCCS,66,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/66/drawing/revision/schematic-design
+UCCS,68,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/68/drawing/revision/bid-set
+UCCS,68,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/68/drawing/revision/construction-documents
+UCCS,68,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/68/drawing/revision/design-development
+UCCS,68,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/68/drawing/revision/schematic-design
+UCCS,69,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/69/drawing/revision/bid-set
+UCCS,69,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/69/drawing/revision/construction-documents
+UCCS,69,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/69/drawing/revision/design-development
+UCCS,69,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/69/drawing/revision/schematic-design
+UCCS,70,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/70/drawing/revision/bid-set
+UCCS,70,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/70/drawing/revision/construction-documents
+UCCS,70,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/70/drawing/revision/design-development
+UCCS,70,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/70/drawing/revision/schematic-design
+UCCS,71,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/71/drawing/revision/bid-set
+UCCS,71,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/71/drawing/revision/construction-documents
+UCCS,71,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/71/drawing/revision/design-development
+UCCS,71,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/71/drawing/revision/schematic-design
+UCCS,74,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/74/drawing/revision/bid-set
+UCCS,74,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/74/drawing/revision/construction-documents
+UCCS,74,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/74/drawing/revision/design-development
+UCCS,74,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/74/drawing/revision/schematic-design
+UCCS,77,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/77/drawing/revision/bid-set
+UCCS,77,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/77/drawing/revision/construction-documents
+UCCS,77,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/77/drawing/revision/design-development
+UCCS,77,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/77/drawing/revision/schematic-design
+UCCS,79,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/79/drawing/revision/bid-set
+UCCS,79,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/79/drawing/revision/construction-documents
+UCCS,79,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/79/drawing/revision/design-development
+UCCS,79,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/79/drawing/revision/schematic-design
+UCCS,80,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/80/drawing/revision/bid-set
+UCCS,80,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/80/drawing/revision/construction-documents
+UCCS,80,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/80/drawing/revision/design-development
+UCCS,80,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/80/drawing/revision/schematic-design
+UCCS,81,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/81/drawing/revision/bid-set
+UCCS,81,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/81/drawing/revision/construction-documents
+UCCS,81,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/81/drawing/revision/design-development
+UCCS,81,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/81/drawing/revision/schematic-design
+UCCS,82,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/82/drawing/revision/bid-set
+UCCS,82,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/82/drawing/revision/construction-documents
+UCCS,82,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/82/drawing/revision/design-development
+UCCS,82,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/82/drawing/revision/schematic-design
+UCCS,83,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/83/drawing/revision/bid-set
+UCCS,83,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/83/drawing/revision/construction-documents
+UCCS,83,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/83/drawing/revision/design-development
+UCCS,84,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/84/drawing/revision/bid-set
+UCCS,84,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/84/drawing/revision/construction-documents
+UCCS,85,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/85/drawing/revision/bid-set
+UCCS,85,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/85/drawing/revision/construction-documents
+UCCS,86,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/86/drawing/revision/bid-set
+UCCS,86,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/86/drawing/revision/construction-documents
+UCCS,88,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/88/drawing/revision/bid-set
+UCCS,88,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/88/drawing/revision/construction-documents
+UCCS,88,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/88/drawing/revision/design-development
+UCCS,88,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/88/drawing/revision/schematic-design
+UCCS,89,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/89/drawing/revision/bid-set
+UCCS,89,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/89/drawing/revision/construction-documents
+UCCS,89,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/89/drawing/revision/design-development
+UCCS,89,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/89/drawing/revision/schematic-design
+UCCS,92,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/92/drawing/revision/bid-set
+UCCS,92,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/92/drawing/revision/construction-documents
+UCCS,92,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/92/drawing/revision/design-development
+UCCS,92,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/92/drawing/revision/schematic-design
+UCCS,95,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/95/drawing/revision/bid-set
+UCCS,95,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/95/drawing/revision/construction-documents
+UCCS,97,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/97/drawing/revision/bid-set
+UCCS,97,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/97/drawing/revision/construction-documents
+UCCS,97,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/97/drawing/revision/design-development
+UCCS,97,SCHEMATIC DESIGN,read without a date,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/97/drawing/revision/schematic-design
+UCCS,98,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/98/drawing/revision/bid-set
+UCCS,98,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/98/drawing/revision/construction-documents
+UCCS,98,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/98/drawing/revision/design-development
+UCCS,98,SCHEMATIC DESIGN,not read,accept,,2020-10-19,19OCT2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/98/drawing/revision/schematic-design
+UCCS,99,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/99/drawing/revision/bid-set
+UCCS,99,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/99/drawing/revision/construction-documents
+UCCS,99,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/99/drawing/revision/design-development
+UCCS,100,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/100/drawing/revision/bid-set
+UCCS,100,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/100/drawing/revision/construction-documents
+UCCS,100,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/100/drawing/revision/design-development
+UCCS,101,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/101/drawing/revision/bid-set
+UCCS,101,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/101/drawing/revision/construction-documents
+UCCS,101,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/101/drawing/revision/design-development
+UCCS,102,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/102/drawing/revision/bid-set
+UCCS,102,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/102/drawing/revision/construction-documents
+UCCS,102,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/102/drawing/revision/design-development
+UCCS,104,BID SET,not read,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/104/drawing/revision/bid-set
+UCCS,104,CONSTRUCTION DOCUMENTS,not read,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/104/drawing/revision/construction-documents
+UCCS,104,DESIGN DEVELOPMENT,not read,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/104/drawing/revision/design-development
+UCCS,106,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/106/drawing/revision/bid-set
+UCCS,106,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/106/drawing/revision/construction-documents
+UCCS,106,DESIGN DEVELOPMENT,read without a date,accept,,2020-12-23,23DEC2020,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/106/drawing/revision/design-development
+UCCS,107,BID SET,read without a date,accept,,2021-05-04,04MAY2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/107/drawing/revision/bid-set
+UCCS,107,CONSTRUCTION DOCUMENTS,read without a date,accept,,2021-04-15,15APR2021,urn:bhml:file:sha256:f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a/page/107/drawing/revision/construction-documents

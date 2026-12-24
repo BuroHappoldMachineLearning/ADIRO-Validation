@@ -1,0 +1,20 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+
+# UC-DRN CQ 6.3 · Find current layout assertions whose linking step used a superseded drawing-number assertion for the same reference.
+# Negative case only. Both review states return zero rows for this dependency.
+SELECT ?assertion ?reference ?target ?drawingAssertion ?supersededBy WHERE {
+  ?assertion adprov:hasAssertionKind adsym:ReferencedLayoutField ;
+             adprov:assertedAbout    ?reference ;
+             adprov:hasInferenceMeta/prov:used ?drawingAssertion .
+  # the assertion the step used about the drawing number of the same reference (profile, convention 7)
+  ?drawingAssertion adprov:hasAssertionKind adsym:ReferencedDrawingField ;
+                    adprov:hasSource        ?drawingNumber .
+  ?reference admeta:contains ?drawingNumber .
+  ?supersededBy adprov:supersedes ?drawingAssertion ;
+                adprov:hasAcceptance adprov:Accepted .
+  FILTER NOT EXISTS { ?newer adprov:supersedes+ ?assertion ; adprov:hasAcceptance adprov:Accepted }
+  OPTIONAL { ?assertion adprov:hasValueEntity ?target }
+}

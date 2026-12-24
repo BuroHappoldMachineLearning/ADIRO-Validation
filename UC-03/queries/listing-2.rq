@@ -1,0 +1,29 @@
+PREFIX m: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX s: <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX p: <https://w3id.org/adiro/adiro_provenance#>
+# UC-DRN CQ 7.1 | Section 5.3, Listing 1.4
+# Run separately on DS01–DS04. Combine the four results within each review state.
+# ?number identifies a layout-number occurrence in ?reference. Each candidate can yield a row.
+# ?candidateLayout is optional. ?unresolvedReason gives the outcome or, if absent, the acceptance status.
+# Before review, expect nine rows for seven references. After review, expect three rows for three references.
+# See expected-results/listing-2.csv. Use 7.1.rq to check both drawing and layout numbers.
+SELECT ?reference ?number ?candidateLayout ?unresolvedReason WHERE {
+  ?reference m:contains ?number .
+  ?number a s:LayoutIdentifierMention .
+  ?assertion p:hasSource ?number ;
+             p:assertedAbout ?reference ;
+             p:hasAssertionKind s:ReferencedLayoutField .
+  FILTER NOT EXISTS {
+    ?newerAssertion p:supersedes+ ?assertion ;
+                    p:hasAcceptance p:Accepted .
+  }
+  FILTER NOT EXISTS {
+    ?assertion p:hasValueEntity ?targetLayout ;
+               p:hasAcceptance p:Accepted .
+    ?reference s:referencesLayout ?targetLayout .
+  }
+  OPTIONAL { ?assertion p:hasValueEntity ?candidateLayout }
+  OPTIONAL { ?assertion p:hasOutcome ?outcome }
+  OPTIONAL { ?assertion p:hasAcceptance ?acceptanceStatus }
+  BIND(COALESCE(?outcome, ?acceptanceStatus) AS ?unresolvedReason)
+}

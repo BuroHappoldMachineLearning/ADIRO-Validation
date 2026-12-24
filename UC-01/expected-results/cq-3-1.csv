@@ -1,0 +1,8 @@
+set,page,number,code,possibly
+LCAD,33,P001,0,false
+LCAD,34,P002,0,false
+LCAD,35,P100,0,false
+LCAD,36,P101,0,false
+LCAD,37,P201,0,false
+LCAD,38,P300,0,false
+UCCS,2,G1.1,1,true

@@ -1,0 +1,19 @@
+PREFIX admeta:  <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:   <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX adprov:  <https://w3id.org/adiro/adiro_provenance#>
+PREFIX adgeom:  <https://w3id.org/adiro/adiro_geometry#>
+PREFIX prov:    <http://www.w3.org/ns/prov#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+# UC-DRN CQ 5.2 · Trace each symbol box to its detection step and any recorded run, model, agent and configuration.
+# This export omits configuration details. Optional fields can be unbound.
+SELECT ?src ?symbol ?run ?started ?step ?model ?agent ?configuration WHERE {
+  ?drawing admeta:drawingIdentifier ?src ;
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?symbol .
+  ?symbol a adsym:ReferenceSymbol ;
+          adgeom:hasBoundingBox/adprov:hasInferenceMeta ?step .
+  OPTIONAL { ?step adprov:inferredWith ?model }
+  OPTIONAL { ?step adprov:inferredBy ?agent }
+  OPTIONAL { ?step dcterms:isPartOf ?run . OPTIONAL { ?run prov:startedAtTime ?started } }
+  OPTIONAL { ?step prov:used ?configuration . ?configuration a adprov:Configuration }
+}

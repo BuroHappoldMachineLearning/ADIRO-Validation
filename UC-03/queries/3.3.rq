@@ -1,0 +1,25 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+
+# UC-DRN CQ 3.3 · List other drawings connected by symbols in either direction.
+# The variable ?ga001 ranges over all drawings with an identifier (?src).
+SELECT DISTINCT ?src ?connectedDrawing WHERE {
+  ?ga001 admeta:drawingIdentifier ?src .
+  {
+    # outgoing: a symbol on the source drawing targets a layout of the connected drawing
+    ?ga001 (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?symbol .
+    ?symbol a adsym:ReferenceSymbol ;
+            adsym:referencesLayout ?targetLayout .
+    ?connectedDrawing admeta:hasLayout ?targetLayout .
+  }
+  UNION
+  {
+    # incoming: a symbol on the connected drawing targets a layout of the source drawing
+    ?ga001 admeta:hasLayout ?targetLayout .
+    ?symbol a adsym:ReferenceSymbol ;
+            adsym:referencesLayout ?targetLayout .
+    ?connectedDrawing admeta:drawingIdentifier|admeta:hasLayout [] ;
+                      (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?symbol .
+  }
+  FILTER(?connectedDrawing != ?ga001)
+}

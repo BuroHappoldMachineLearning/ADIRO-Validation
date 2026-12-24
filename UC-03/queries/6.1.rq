@@ -1,0 +1,41 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+PREFIX adgeom: <https://w3id.org/adiro/adiro_geometry#>
+
+# UC-DRN CQ 6.1 · Trace each number to its detection or reading step, linking assertion and review decision.
+# Require a drawing-number reading. As in CQ 5.4, exclude the whole reference if a component has multiple readings.
+SELECT ?inputText ?src ?number ?text ?foundBy ?assertion ?linkedBy ?target ?outcome ?acceptance ?acceptedBy ?rule WHERE {
+  ?drawing admeta:drawingIdentifier ?src ;
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?reference .
+  # a reference symbol or an inline reference: not a layout, which contains its references, nor a mention in one
+  ?reference a ?referenceClass .
+  FILTER (?referenceClass IN (adsym:ReferenceSymbol, adsym:InlineLayoutDrawingReference))
+  ?reference admeta:contains ?drawingNumber .
+  ?drawingNumber a adsym:DrawingIdentifierMention .
+  FILTER NOT EXISTS { ?reference admeta:contains ?component . ?first adprov:isReadingOf ?component . ?second adprov:isReadingOf ?component . FILTER (?first != ?second) }
+
+  ?drawingReading adprov:isReadingOf ?drawingNumber ;
+                  adprov:readText    ?printed .
+  BIND(STR(?printed) AS ?inputText)
+  ?reference admeta:contains ?number .
+  # Prefer the detection step for a box, then the reading step.
+  OPTIONAL { ?number adgeom:hasBoundingBox/adprov:hasInferenceMeta ?detectedBy }
+  OPTIONAL { ?reading adprov:isReadingOf ?number ;
+                      adprov:hasInferenceMeta ?readBy .
+             OPTIONAL { ?reading adprov:readText ?text } }
+  BIND (COALESCE(?detectedBy, ?readBy) AS ?foundBy)
+  OPTIONAL {
+    ?assertion adprov:hasSource        ?number ;
+               adprov:hasAssertionKind ?kind ;
+               adprov:hasInferenceMeta ?linkedBy .
+    FILTER (?kind IN (adsym:ReferencedDrawingField, adsym:ReferencedLayoutField))
+    FILTER NOT EXISTS { ?newer adprov:supersedes+ ?assertion ; adprov:hasAcceptance adprov:Accepted }
+    OPTIONAL { ?assertion adprov:hasValueEntity ?target }
+    OPTIONAL { ?assertion adprov:hasOutcome ?outcome }
+    OPTIONAL { ?assertion adprov:hasAcceptance ?status }
+    OPTIONAL { ?assertion adprov:acceptedBy ?acceptedBy }
+    OPTIONAL { ?assertion adprov:acceptedUnder ?rule }
+    BIND (COALESCE(?status, adprov:Pending) AS ?acceptance)
+  }
+}

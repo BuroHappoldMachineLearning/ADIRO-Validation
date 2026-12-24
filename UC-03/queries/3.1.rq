@@ -1,0 +1,11 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+
+# UC-DRN CQ 3.1 · List distinct outgoing target layouts per source drawing number.
+# Several symbols can share a target. For individual symbols on M-1.1, see listing-1.rq (Listing 1.3).
+SELECT DISTINCT ?src ?targetLayout WHERE {
+  ?drawing admeta:drawingIdentifier ?src ;
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?symbol .
+  ?symbol a adsym:ReferenceSymbol ;
+          adsym:referencesLayout ?targetLayout .
+}

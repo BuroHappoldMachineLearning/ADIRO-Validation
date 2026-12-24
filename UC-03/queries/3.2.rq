@@ -1,0 +1,14 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+
+# UC-DRN CQ 3.2 · Find source layouts containing symbols that point to each target drawing (?dst).
+# Symbols attached only to a sheet have no source layout for this query.
+SELECT DISTINCT ?dst ?sourceLayout WHERE {
+  ?targetDrawing admeta:drawingIdentifier ?dst ;
+                 admeta:hasLayout ?targetLayout .
+  ?symbol a adsym:ReferenceSymbol ;
+          adsym:referencesLayout ?targetLayout .
+  ?sourceLayout (admeta:contains|adsym:hasReferenceSymbol)+ ?symbol .
+  # a layout: stated with hasLayout, or attached with contains and typed Layout
+  { [] admeta:hasLayout ?sourceLayout } UNION { ?sourceLayout a admeta:Layout }
+}

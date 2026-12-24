@@ -1,0 +1,15 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX rdfs:   <http://www.w3.org/2000/01/rdf-schema#>
+
+# CQ 6.2: the content types of the layouts of each project, with the number of layouts. A layout that no content type
+# fits is not counted. For one project, add: FILTER (?name = "LCAD Base Station #2")
+SELECT ?project ?name ?contentType (COUNT(DISTINCT ?layout) AS ?layouts) WHERE {
+  ?sheet   a admeta:DrawingSheet ;
+           admeta:belongsToProject ?project ;
+           admeta:contains ?layout .
+  ?project admeta:projectName ?name .
+  ?layout  a admeta:Layout ;
+           admeta:hasProperty ?value .
+  ?value   a ?contentType .
+  ?contentType rdfs:subClassOf+ admeta:LayoutContentType .
+} GROUP BY ?project ?name ?contentType

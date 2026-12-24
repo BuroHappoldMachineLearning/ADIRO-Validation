@@ -1,0 +1,17 @@
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+
+# UC-DRN CQ 7.5 · Find pending or rejected type assertions for symbols and drawing-number mentions.
+# Treat an absent acceptance status as Pending. Exclude assertions superseded by an accepted correction.
+SELECT ?detection ?assertion ?acceptance ?confidence ?step WHERE {
+  VALUES ?type { adsym:ReferenceSymbol adsym:DrawingIdentifierMention }
+  ?assertion adprov:assertedAbout    ?detection ;
+             adprov:hasAssertionKind adprov:DetectedType ;
+             adprov:hasValueEntity   ?type .
+  FILTER NOT EXISTS { ?newer adprov:supersedes+ ?assertion ; adprov:hasAcceptance adprov:Accepted }
+  OPTIONAL { ?assertion adprov:hasAcceptance ?status }
+  BIND (COALESCE(?status, adprov:Pending) AS ?acceptance)
+  FILTER (?acceptance IN (adprov:Pending, adprov:Rejected))
+  OPTIONAL { ?assertion adprov:hasConfidence ?confidence }
+  OPTIONAL { ?assertion adprov:hasInferenceMeta ?step }
+}

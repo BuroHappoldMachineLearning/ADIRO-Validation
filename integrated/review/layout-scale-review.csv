@@ -1,0 +1,6 @@
+set,pdf_page,layout_key,field_kind,value_read,decision,accepted_value,note,accepted_at,reviewed_assertion
+LCAD,15,LCAD/14/0,LayoutScaleField,"1/4""=1'-0""           ISLAND END",correct,"1/4""=1'-0""",ISLAND END names the side shown. It is printed on the same line and is not part of the scale.,2026-12-24T11:26:20Z,https://example.org/uc03#a/layoutscale-v1/LCAD/14/0
+LCAD,15,LCAD/14/1,LayoutScaleField,"1/4""=1'-0""           ISLAND REAR",correct,"1/4""=1'-0""",ISLAND REAR names the side shown. It is printed on the same line and is not part of the scale.,2026-12-24T11:26:20Z,https://example.org/uc03#a/layoutscale-v1/LCAD/14/1
+LCAD,15,LCAD/14/2,LayoutScaleField,"1/4""=1'-0""           ISLAND FRONT",correct,"1/4""=1'-0""",ISLAND FRONT names the side shown. It is printed on the same line and is not part of the scale.,2026-12-24T11:26:20Z,https://example.org/uc03#a/layoutscale-v1/LCAD/14/2
+LCAD,38,LCAD/37/0,LayoutScaleField,SCALE:,not_printed,,"Only the label SCALE: is printed, with no value after it.",2026-12-24T11:26:20Z,https://example.org/uc03#a/layoutscale-v1/LCAD/37/0
+LCAD,38,LCAD/37/1,LayoutScaleField,SCALE:,not_printed,,"Only the label SCALE: is printed, with no value after it.",2026-12-24T11:26:20Z,https://example.org/uc03#a/layoutscale-v1/LCAD/37/1

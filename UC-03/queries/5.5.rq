@@ -1,0 +1,31 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+PREFIX adprov: <https://w3id.org/adiro/adiro_provenance#>
+PREFIX adgeom: <https://w3id.org/adiro/adiro_geometry#>
+PREFIX prov:   <http://www.w3.org/ns/prov#>
+
+# UC-DRN CQ 5.5 · Find pages with a recorded search but no stored detection of the requested kind.
+# Count each page and search kind separately. A result does not prove physical absence.
+SELECT DISTINCT ?filename ?number ?lookedFor WHERE {
+  VALUES ?lookedFor { adsym:ReferenceSymbol adsym:DrawingIdentifierMention }
+  ?file adprov:fileName ?filename .
+  ?step adprov:hasStepKind adprov:RegionDetection ;
+        adprov:looksFor    ?lookedFor ;
+        prov:used|adprov:inferredFrom ?page .
+  FILTER NOT EXISTS { ?step adprov:errorMessage ?error }
+  ?page adprov:belongsToFile ?file ;
+        adprov:pageNumber    ?number .
+  FILTER NOT EXISTS {
+    # one of them on the page: typed, or detected with a type assertion not rejected
+    { ?found a ?lookedFor }
+    UNION
+    { ?type adprov:assertedAbout    ?found ;
+            adprov:hasAssertionKind adprov:DetectedType ;
+            adprov:hasValueEntity   ?lookedFor .
+      FILTER NOT EXISTS { ?type adprov:hasAcceptance adprov:Rejected } }
+    { ?found adgeom:hasBoundingBox/adgeom:inCoordinateFrame/adgeom:describesPage ?page }
+    UNION
+    { ?drawing admeta:isOnPage ?page ;
+               (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?found }
+  }
+}

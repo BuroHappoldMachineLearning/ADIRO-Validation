@@ -1,0 +1,400 @@
+{
+  "sets": [
+    {
+      "name": "DARR",
+      "content_hash": "3e50bfa923f0c3d69043701fc54f189c1d458c837e4fecfc1b09c82ad73353b6",
+      "pages_in_scope": "2-40"
+    },
+    {
+      "name": "UCCS",
+      "content_hash": "f6aeba095f1db0471587fe39a35223c0937a287a23010bdc276d9beae0b56d6a",
+      "pages_in_scope": "2-92,94-108"
+    },
+    {
+      "name": "LCAD",
+      "content_hash": "aea2857b57a48c096ac16d3beb92be65957fb2858d68d4d38a459f63dbbb34d8",
+      "pages_in_scope": "1-48"
+    },
+    {
+      "name": "HOLABIRD",
+      "content_hash": "bed29875f07412b154caa6abd03ecb9b46b31aa89e5afd509b5caa522ab57aaf",
+      "pages_in_scope": "1-128,131-135,145-149"
+    }
+  ],
+  "cqs": [
+    {
+      "name": "uc01-cq-1-1",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-1-1.rq",
+      "page_variable": "drawing",
+      "compare": [
+        "number"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-1-1.csv",
+        "after-review": "expected-results/cq-1-1.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-1-2",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-1-2.rq",
+      "page_variable": "sheet",
+      "compare": [
+        "number",
+        "title"
+      ],
+      "ignore_case_spacing_dashes": [
+        "title"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-1-2.csv",
+        "after-review": "expected-results/cq-1-2.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-1-3",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-1-3.rq",
+      "page_variable": "sheet",
+      "compare": [
+        "scale"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-1-3.csv",
+        "after-review": "expected-results/cq-1-3.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-1-5",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-1-5.rq",
+      "page_variable": "sheet",
+      "compare": [],
+      "expected": {
+        "before-review": "expected-results/cq-1-5.csv",
+        "after-review": "expected-results/cq-1-5.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-2-1",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-2-1.rq",
+      "page_variable": "drawing",
+      "compare": [],
+      "expected": {
+        "before-review": "expected-results/cq-2-1.csv",
+        "after-review": "expected-results/cq-2-1.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-2-2",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-2-2.rq",
+      "page_variable": null,
+      "compare": [
+        "drawings"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-2-2.csv",
+        "after-review": "expected-results/cq-2-2.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-2-3",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-2-3.rq",
+      "page_variable": "drawing",
+      "compare": [
+        "number",
+        "name"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-2-3.csv",
+        "after-review": "expected-results/cq-2-3.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-2-4",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-2-4.rq",
+      "page_variable": "drawing",
+      "compare": [],
+      "expected": {
+        "before-review": "expected-results/cq-2-4.csv",
+        "after-review": "expected-results/cq-2-4.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-3-2",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-3-2.rq",
+      "page_variable": "drawing",
+      "compare": [
+        "issueDate",
+        "possibly"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-3-2.csv",
+        "after-review": "expected-results/cq-3-2.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-3-1",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-3-1.rq",
+      "page_variable": "drawing",
+      "compare": [
+        "number",
+        "code",
+        "possibly"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-3-1.csv",
+        "after-review": "expected-results/cq-3-1.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-3-3",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-3-3.rq",
+      "page_variable": "drawing",
+      "compare": [
+        "name",
+        "issueDate"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-3-3.csv",
+        "after-review": "expected-results/cq-3-3.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-3-4",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-3-4.rq",
+      "page_variable": "table",
+      "compare": [],
+      "expected": {
+        "before-review": "expected-results/cq-3-4.csv",
+        "after-review": "expected-results/cq-3-4.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-3-5",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-3-5.rq",
+      "page_variable": "drawing",
+      "compare": [],
+      "expected": {
+        "before-review": "expected-results/cq-3-5-before.csv",
+        "after-review": "expected-results/cq-3-5-after.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-3-6",
+      "use_case": "UC-01",
+      "graph": "provenance",
+      "query": "queries/cq-3-6.rq",
+      "page_variable": "drawing",
+      "compare": [
+        "reason",
+        "acceptance"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-3-6-before.csv",
+        "after-review": "expected-results/cq-3-6-after.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-4-1",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-4-1.rq",
+      "page_variable": "drawing",
+      "compare": [
+        "name"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-4-1.csv",
+        "after-review": "expected-results/cq-4-1.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-4-2",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-4-2.rq",
+      "page_variable": "drawing",
+      "compare": [
+        "name"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-4-2.csv",
+        "after-review": "expected-results/cq-4-2.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-4-4",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-4-4.rq",
+      "page_variable": "drawing",
+      "compare": [],
+      "expected": {
+        "before-review": "expected-results/cq-4-4.csv",
+        "after-review": "expected-results/cq-4-4.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-4-5",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-4-5.rq",
+      "page_variable": "drawing",
+      "compare": [
+        "noChecker",
+        "noApprover"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-4-5.csv",
+        "after-review": "expected-results/cq-4-5.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-4-6",
+      "use_case": "UC-01",
+      "graph": "provenance",
+      "query": "queries/cq-4-6.rq",
+      "page_variable": "drawing",
+      "compare": [
+        "reason"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-4-6.csv",
+        "after-review": "expected-results/cq-4-6.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-7-1",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-7-1.rq",
+      "page_variable": "drawing",
+      "compare": [],
+      "expected": {
+        "before-review": "expected-results/cq-7-1.csv",
+        "after-review": "expected-results/cq-7-1.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-7-1-tender",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-7-1-tender.rq",
+      "page_variable": "drawing",
+      "compare": [
+        "possibly"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-7-1-tender.csv",
+        "after-review": "expected-results/cq-7-1-tender.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-7-3",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-7-3.rq",
+      "page_variable": "drawing",
+      "compare": [],
+      "expected": {
+        "before-review": "expected-results/cq-7-3.csv",
+        "after-review": "expected-results/cq-7-3.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-8-1",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-8-1.rq",
+      "page_variable": "drawing",
+      "compare": [],
+      "expected": {
+        "before-review": "expected-results/cq-8-1.csv",
+        "after-review": "expected-results/cq-8-1.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-9-1",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-9-1.rq",
+      "page_variable": null,
+      "compare": [
+        "fileName",
+        "pageNumber"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-9-1.csv",
+        "after-review": "expected-results/cq-9-1.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-9-2",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-9-2.rq",
+      "page_variable": "drawing",
+      "compare": [],
+      "expected": {
+        "before-review": "expected-results/cq-9-2.csv",
+        "after-review": "expected-results/cq-9-2.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-9-3",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-9-3.rq",
+      "page_variable": null,
+      "compare": [
+        "file",
+        "drawings"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-9-3.csv",
+        "after-review": "expected-results/cq-9-3.csv"
+      }
+    },
+    {
+      "name": "uc01-cq-9-5",
+      "use_case": "UC-01",
+      "graph": "semantic",
+      "query": "queries/cq-9-5.rq",
+      "page_variable": null,
+      "compare": [
+        "file",
+        "origin",
+        "sourceLocation",
+        "sourcePage"
+      ],
+      "expected": {
+        "before-review": "expected-results/cq-9-5.csv",
+        "after-review": "expected-results/cq-9-5.csv"
+      }
+    }
+  ]
+}

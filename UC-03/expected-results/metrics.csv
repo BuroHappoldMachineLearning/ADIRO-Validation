@@ -1,0 +1,9 @@
+state,set,layouts,numbered,titles,scales,complete,links,targets,target_complete,authors_missing,duplicate_warnings
+before,DARR,139,136,139,133,130,133,87,87,40,0
+before,HOLABIRD,326,303,325,313,290,216,93,93,149,1
+before,LCAD,157,144,157,147,142,125,51,51,48,0
+before,UCCS,358,352,358,338,338,391,140,140,133,5
+after,DARR,138,136,138,132,130,133,87,87,40,0
+after,HOLABIRD,325,297,325,314,295,229,95,95,149,0
+after,LCAD,156,144,156,148,143,125,51,51,48,0
+after,UCCS,361,355,357,337,337,391,140,140,133,5

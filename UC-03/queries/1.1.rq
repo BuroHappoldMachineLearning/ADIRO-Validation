@@ -1,0 +1,10 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+PREFIX adsym:  <https://w3id.org/adiro/adiro_drawing_symbology#>
+
+# UC-DRN CQ 1.1 · List reference symbols by source drawing number (?src).
+# A symbol may belong to a layout or directly to the drawing.
+SELECT DISTINCT ?src ?symbol WHERE {
+  ?drawing admeta:drawingIdentifier ?src ;
+           (admeta:hasLayout|admeta:contains|adsym:hasReferenceSymbol)+ ?symbol .
+  ?symbol a adsym:ReferenceSymbol .
+}

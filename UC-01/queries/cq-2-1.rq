@@ -1,0 +1,8 @@
+PREFIX admeta: <https://w3id.org/adiro/adiro_drawing_metadata#>
+
+# CQ 2.1: the drawings that belong to project "LCAD Base Station #2"
+SELECT ?drawing WHERE {
+  ?drawing a admeta:DrawingSheet ;
+           admeta:belongsToProject ?project .
+  ?project admeta:projectName "LCAD Base Station #2" .
+}

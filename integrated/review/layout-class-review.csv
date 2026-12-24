@@ -1,0 +1,157 @@
+set,pdf_page,layout_key,drawing,layout_identifier,layout_title,initial_discipline,initial_content_type,reviewed_discipline,reviewed_content_type,decision,note,reviewed_at
+LCAD,2,LCAD/1/0,A1.1,1,ARCHITECTURAL SITE PLAN,Architectural,Plan,Architectural,Plan,accept,,2026-12-24T12:36:21Z
+LCAD,3,LCAD/2/0,A1.2,1,TYP. SIDEWALK DETAILS,Architectural,Detail,Architectural,Detail,accept,,2026-12-24T12:36:32Z
+LCAD,3,LCAD/2/1,A1.2,2,TRASH ENCLOSURE PLAN,Architectural,Plan,Architectural,Plan,accept,,2026-12-24T12:36:34Z
+LCAD,3,LCAD/2/2,A1.2,3,PIPE BOLLARD DETAIL,Architectural,Detail,Architectural,Detail,accept,,2026-12-24T12:36:36Z
+LCAD,3,LCAD/2/3,A1.2,4,HINGE DETAIL,Architectural,Detail,Architectural,Detail,accept,,2026-12-24T12:36:37Z
+LCAD,3,LCAD/2/4,A1.2,5,FRONT ELEVATION,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:36:40Z
+LCAD,3,LCAD/2/5,A1.2,6,REAR ELEVATION,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:36:43Z
+LCAD,3,LCAD/2/6,A1.2,7,RIGHT SIDE ELEVATION,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:36:45Z
+LCAD,3,LCAD/2/7,A1.2,8,LEFT SIDE ELEVATION,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:36:46Z
+LCAD,3,LCAD/2/8,A1.2,9,SECTION THRU TRASH ENCLOSURE,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:48:21Z
+LCAD,4,LCAD/3/0,A2.1,1,FLOOR PLAN,Architectural,Plan,Architectural,Plan,accept,,2026-12-24T12:48:23Z
+LCAD,4,LCAD/3/1,A2.1,2,PARTITION TYPES,Architectural,Detail,Architectural,Detail,accept,,2026-12-24T12:48:28Z
+LCAD,5,LCAD/4/0,A2.2,1,REFLECTED CEILING PLAN,Architectural,Plan,Architectural,Plan,accept,,2026-12-24T12:48:30Z
+LCAD,5,LCAD/4/1,A2.2,3,SECTION THRU LOCKER SOFFIT,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:48:17Z
+LCAD,5,LCAD/4/2,A2.2,2,TYP. GYPSUM BOARD CEILING CONTROL JOINT,Architectural,Detail,Architectural,Detail,accept,,2026-12-24T12:49:00Z
+LCAD,6,LCAD/5/0,A2.3,1,ROOF PLAN,Architectural,Plan,Architectural,Plan,accept,,2026-12-24T12:51:44Z
+LCAD,6,LCAD/5/1,A2.3,2,DETAIL @ VENT STACK,Architectural,Detail,Architectural,Detail,accept,,2026-12-24T12:51:49Z
+LCAD,6,LCAD/5/2,A2.3,3,DETAIL @ FLUE STACK,Architectural,Detail,Architectural,Detail,accept,,2026-12-24T12:51:51Z
+LCAD,6,LCAD/5/3,A2.3,4,RIDGE VENT DETAIL,Architectural,Detail,Architectural,Detail,accept,,2026-12-24T12:51:56Z
+LCAD,6,LCAD/5/4,A2.3,5,DETAIL @ DOWN SPOUT,Architectural,Detail,Architectural,Detail,accept,,2026-12-24T12:52:01Z
+LCAD,7,LCAD/6/0,A2.4,1,FINISH PLAN,Architectural,Plan,Architectural,Plan,accept,,2026-12-24T12:52:02Z
+LCAD,8,LCAD/7/0,A3.1,1,NORTH ELEVATION,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:52:29Z
+LCAD,8,LCAD/7/1,A3.1,2,WEST ELEVATION,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:52:30Z
+LCAD,9,LCAD/8/0,A3.2,1,SOUTH ELEVATION,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:52:30Z
+LCAD,9,LCAD/8/1,A3.2,2,EAST ELEVATION,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:52:31Z
+LCAD,10,LCAD/9/0,A3.3,1,BUILDING SECTION - CROSS SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:52:39Z
+LCAD,10,LCAD/9/1,A3.3,2,BUILDING SECTION - CROSS SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:52:49Z
+LCAD,10,LCAD/9/2,A3.3,3,BUILDING SECTION - LONGITUDINAL,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:52:50Z
+LCAD,10,LCAD/9/3,A3.3,4,BUILDING SECTION - CROSS SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:52:52Z
+LCAD,11,LCAD/10/0,A4.1,1,WALL SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:53:06Z
+LCAD,11,LCAD/10/1,A4.1,2,WALL SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:53:08Z
+LCAD,11,LCAD/10/2,A4.1,3,WALL SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:53:08Z
+LCAD,11,LCAD/10/3,A4.1,4,WINDOW JAMB / SHUTTER DETAIL,Architectural,Detail,Architectural,Detail,accept,,2026-12-24T12:53:11Z
+LCAD,12,LCAD/11/0,A4.2,1,WALL SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:53:13Z
+LCAD,12,LCAD/11/1,A4.2,2,WALL SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:53:14Z
+LCAD,13,LCAD/12/0,A4.3,1,WALL SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:53:16Z
+LCAD,13,LCAD/12/1,A4.3,2,WALL SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:53:19Z
+LCAD,14,LCAD/13/0,A4.4,2,WALL SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:53:26Z
+LCAD,14,LCAD/13/1,A4.4,1,WALL SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:53:37Z
+LCAD,15,LCAD/14/0,A5.1,1,KITCHEN CABINETS,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:55:20Z
+LCAD,15,LCAD/14/1,A5.1,2,KITCHEN CABINETS,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:55:17Z
+LCAD,15,LCAD/14/2,A5.1,3,KITCHEN CABINETS,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:55:15Z
+LCAD,15,LCAD/14/3,A5.1,4,KITCHEN CABINETS,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:55:11Z
+LCAD,15,LCAD/14/4,A5.1,5,KITCHEN CABINETS,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:55:07Z
+LCAD,15,LCAD/14/5,A5.1,6,H.C. TOILET ELEVATIONS,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:54:57Z
+LCAD,15,LCAD/14/6,A5.1,7,TOILET ELEVATIONS,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:55:22Z
+LCAD,15,LCAD/14/7,A5.1,8,TOILET ELEVATIONS,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:55:23Z
+LCAD,15,LCAD/14/8,A5.1,9,RESTROOM PLAN,Architectural,Plan,Architectural,Plan,accept,,2026-12-24T12:55:24Z
+LCAD,15,LCAD/14/9,A5.1,10,RESTROOM & SAFE ROOM PLAN,Architectural,Plan,Architectural,Plan,accept,,2026-12-24T12:55:25Z
+LCAD,15,LCAD/14/10,A5.1,11,LIVING ROOM DESK ELEVATION,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:55:27Z
+LCAD,15,LCAD/14/11,A5.1,12,TYPICAL LOCKER ELEVATION,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:55:30Z
+LCAD,15,LCAD/14/12,A5.1,13,CABINET SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:55:31Z
+LCAD,15,LCAD/14/13,A5.1,14,CABINET SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:55:32Z
+LCAD,15,LCAD/14/14,A5.1,15,VANITY SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:55:33Z
+LCAD,15,LCAD/14/15,A5.1,16,LAUNDRY ROOM ELEVATION,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:55:36Z
+LCAD,16,LCAD/15/0,A5.2,1,LOCKER SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:55:37Z
+LCAD,16,LCAD/15/1,A5.2,2,VANITY SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:55:38Z
+LCAD,16,LCAD/15/2,A5.2,3,CABINET SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:55:39Z
+LCAD,16,LCAD/15/3,A5.2,4,CABINET SECTION,Architectural,Section,Architectural,Section,accept,,2026-12-24T12:55:41Z
+LCAD,16,LCAD/15/4,A5.2,5,FIRE EXTINGUSHER CAB,Architectural,Detail,Architectural,Section,correct,,2026-12-24T12:56:13Z
+LCAD,17,LCAD/16/0,A5.3,1,APPARATUS BAY ELEVATIONS,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:56:16Z
+LCAD,17,LCAD/16/1,A5.3,,ELEVATION  A,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:56:19Z
+LCAD,17,LCAD/16/2,A5.3,,ELEVATION  B,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:56:20Z
+LCAD,17,LCAD/16/3,A5.3,,ELEVATION  C,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:56:21Z
+LCAD,17,LCAD/16/4,A5.3,,ELEVATION  D,Architectural,Elevation,Architectural,Elevation,accept,,2026-12-24T12:56:23Z
+LCAD,18,LCAD/17/0,A6.1,1,DOOR TYPES,Architectural,Elevation,Architectural,Table,correct,Schedule,2026-12-24T12:58:36Z
+LCAD,18,LCAD/17/1,A6.1,2,WINDOW TYPES,Architectural,Elevation,Architectural,Table,correct,Schedule,2026-12-24T12:58:42Z
+LCAD,18,LCAD/17/2,A6.1,3,FRAME TYPES,Architectural,Elevation,Architectural,Table,correct,Schedule,2026-12-24T12:58:44Z
+LCAD,21,LCAD/20/0,S1.3,A,TYP FOUNDATION PIPE PENETRATION DETAILS,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:57:31Z
+LCAD,21,LCAD/20/1,S1.3,B,TYP SLAB-ON-GRADE CONSTRUCTION JOINT DETAILS,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:57:33Z
+LCAD,21,LCAD/20/2,S1.3,C,TYP DEPRESSED SLAB SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T12:57:36Z
+LCAD,21,LCAD/20/3,S1.3,D,TYP CONCRETE WALL REINFORCEMENT,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:57:42Z
+LCAD,21,LCAD/20/4,S1.3,E,TYP TRENCH DRAIN DETAIL,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:57:43Z
+LCAD,21,LCAD/20/5,S1.3,F,TYP REINF @ INTERIOR CORNERS,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:57:45Z
+LCAD,21,LCAD/20/6,S1.3,G,TYP THICKENED SLAB @ CMU WALL,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:57:46Z
+LCAD,21,LCAD/20/7,S1.3,H,TYP FOOTING STEP,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:57:47Z
+LCAD,21,LCAD/20/8,S1.3,J,TYP CMU WALL COURSES,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:57:48Z
+LCAD,21,LCAD/20/9,S1.3,K,TYP CMU WALL CORNERS & INTERSECTIONS,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:57:49Z
+LCAD,21,LCAD/20/10,S1.3,L,TYP CMU JAMB DETAILS,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:57:51Z
+LCAD,22,LCAD/21/0,S1.4,A,TYP SHEAR WALL SHEATHING AND FASTENER SCHEDULE,Structural,Detail,Structural,Table,correct,Schedule,2026-12-24T12:59:58Z
+LCAD,22,LCAD/21/1,S1.4,B,TYP ROOF SHEATHING DETAIL,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:58:51Z
+LCAD,22,LCAD/21/2,S1.4,C,TYP HOLDOWN SCHEDULE & DETAILS,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:58:55Z
+LCAD,22,LCAD/21/3,S1.4,D,TYP STAGGERED EDGE NAILING DETAIL,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:59:13Z
+LCAD,22,LCAD/21/4,S1.4,E,TYP SILL PLATE ANCHOR BOLT DETAIL,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:59:15Z
+LCAD,22,LCAD/21/5,S1.4,F,TYP BLKG @ ROOF OPENING,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:59:17Z
+LCAD,22,LCAD/21/6,S1.4,G,TYP STRUCTURAL WALL PANEL FRAMING ELEVATION,Structural,Elevation,Structural,Elevation,accept,,2026-12-24T12:59:18Z
+LCAD,22,LCAD/21/7,S1.4,H,TYP TOP PLATE SPLICE DETAIL,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:59:22Z
+LCAD,23,LCAD/22/0,S1.5,A,TYP SLIP CONNECTION @ NON LOAD-BEARING WOOD PARTITION WALL,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:59:24Z
+LCAD,23,LCAD/22/1,S1.5,B,"8"" CMU BOND BEAM",Structural,Detail,Structural,Detail,accept,,2026-12-24T12:59:26Z
+LCAD,23,LCAD/22/2,S1.5,C,TYPICAL SHEATHING GAP DETAIL,Structural,Detail,Structural,Detail,accept,,2026-12-24T12:59:27Z
+LCAD,23,LCAD/22/3,S1.5,D,TYP REINFORCED MASONRY WALL ELEVATION,Structural,Elevation,Structural,Elevation,accept,,2026-12-24T12:59:29Z
+LCAD,24,LCAD/23/0,S2.1,,FOUNDATION PLAN,Structural,Plan,Structural,Plan,accept,,2026-12-24T12:59:31Z
+LCAD,24,LCAD/23/1,S2.1,A,TRASH ENCLOSURE,Structural,Plan,Structural,Plan,accept,,2026-12-24T13:00:13Z
+LCAD,25,LCAD/24/0,S2.2,,ROOF FRAMING PLAN,Structural,Plan,Structural,Plan,accept,,2026-12-24T13:00:14Z
+LCAD,25,LCAD/24/1,S2.2,,HEADER SCHEDULE,Structural,Table,Structural,Table,accept,,2026-12-24T13:00:35Z
+LCAD,25,LCAD/24/2,S2.2,,LEGEND - FRAMING PLAN,Structural,,Structural,,accept,Legend,2026-12-24T13:00:50Z
+LCAD,25,LCAD/24/4,S2.2,A,SAFE ROOM ROOF FRAMING,Structural,Plan,Structural,Plan,accept,,2026-12-24T13:01:07Z
+LCAD,26,LCAD/25/0,S3.1,A,FOUNDATION SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:09Z
+LCAD,26,LCAD/25/1,S3.1,B,FOUNDATION SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:09Z
+LCAD,26,LCAD/25/2,S3.1,C,FOUNDATION SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:11Z
+LCAD,26,LCAD/25/3,S3.1,D,FOUNDATION SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:12Z
+LCAD,26,LCAD/25/4,S3.1,E,FOUNDATION SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:12Z
+LCAD,26,LCAD/25/5,S3.1,F,FOUNDATION SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:14Z
+LCAD,26,LCAD/25/6,S3.1,G,FOUNDATION SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:16Z
+LCAD,26,LCAD/25/7,S3.1,H,FOUNDATION SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:17Z
+LCAD,26,LCAD/25/8,S3.1,J,FOUNDATION SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:18Z
+LCAD,26,LCAD/25/9,S3.1,K,FOUNDATION SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:19Z
+LCAD,26,LCAD/25/10,S3.1,L,TYP CMU TRASH ENCLOSURE,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:35Z
+LCAD,27,LCAD/26/0,S3.2,A,FRAMING SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:37Z
+LCAD,27,LCAD/26/1,S3.2,B,FRAMING SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:38Z
+LCAD,27,LCAD/26/2,S3.2,C,FRAMING SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:39Z
+LCAD,27,LCAD/26/3,S3.2,D,FRAMING SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:39Z
+LCAD,27,LCAD/26/4,S3.2,E,FRAMING SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:40Z
+LCAD,27,LCAD/26/5,S3.2,F,FRAMING SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:41Z
+LCAD,27,LCAD/26/6,S3.2,G,FRAMING SECTION,Structural,Section,Structural,Section,accept,,2026-12-24T13:01:41Z
+LCAD,30,LCAD/29/0,M1.2,1,GF-1 INTAKE VENTILATOR DETAIL,Mechanical,Detail,Mechanical,Detail,accept,,2026-12-24T13:02:43Z
+LCAD,30,LCAD/29/1,M1.2,2,CONCENTRIC VENT THRU ROOF,Mechanical,Detail,Mechanical,Detail,accept,,2026-12-24T13:02:44Z
+LCAD,30,LCAD/29/2,M1.2,3,DOWN DISCHARGE GAS FURNACE DETAIL,Mechanical,Detail,Mechanical,Detail,accept,,2026-12-24T13:02:47Z
+LCAD,30,LCAD/29/3,M1.2,4,CEILING EXHAUST FAN DETAIL,Mechanical,Detail,Mechanical,Detail,accept,,2026-12-24T13:02:49Z
+LCAD,30,LCAD/29/4,M1.2,5,CLOTHES DRYER VENT DETAILS,Mechanical,Detail,Mechanical,Detail,accept,,2026-12-24T13:02:51Z
+LCAD,30,LCAD/29/5,M1.2,6,BLUE DUCT DETAIL,Mechanical,Detail,Mechanical,Detail,accept,,2026-12-24T13:02:52Z
+LCAD,30,LCAD/29/6,M1.2,7,INSULATED PIPE - SLEEVE DETAIL,Mechanical,Detail,Mechanical,Detail,accept,,2026-12-24T13:02:53Z
+LCAD,30,LCAD/29/7,M1.2,8,PIPE DROP DETAIL,Mechanical,Detail,Mechanical,Detail,accept,,2026-12-24T13:02:58Z
+LCAD,30,LCAD/29/8,M1.2,9,DUCTLESS SPLIT FCU MOUNTING DETAIL,Mechanical,Detail,Mechanical,Detail,accept,,2026-12-24T13:03:02Z
+LCAD,30,LCAD/29/9,M1.2,10,BRANCH DUCT - AIR GRILLE DETAIL,Mechanical,Detail,Mechanical,Detail,accept,,2026-12-24T13:03:04Z
+LCAD,30,LCAD/29/10,M1.2,11,GRADE PIPE SUPPORT DETAIL,Mechanical,Detail,Mechanical,Detail,accept,,2026-12-24T13:03:05Z
+LCAD,31,LCAD/30/0,M2.0,1,MECHANICAL FOUNDATION PLAN,Mechanical,Plan,Mechanical,Plan,accept,,2026-12-24T13:03:07Z
+LCAD,32,LCAD/31/0,M2.1,1,MECHANICAL PLAN,Mechanical,Plan,Mechanical,Plan,accept,,2026-12-24T13:03:09Z
+LCAD,35,LCAD/34/0,P100,1,WASTE & VENT PLUMBING PLAN,Plumbing,Plan,Plumbing,Plan,accept,,2026-12-24T13:03:12Z
+LCAD,35,LCAD/34/1,P100,2,DRAINAGE TILE DETAIL,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:03:14Z
+LCAD,36,LCAD/35/0,P101,2,GAS PIPE ROOF PENETRATION DETAIL,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:05:03Z
+LCAD,36,LCAD/35/1,P101,3,GAS HEATER DETAIL,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:05:05Z
+LCAD,36,LCAD/35/2,P101,4,TEMPERING VALVE DETAIL,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:05:06Z
+LCAD,36,LCAD/35/3,P101,1,WATER & GAS PLUMBING PLAN,Plumbing,Plan,Plumbing,Plan,accept,,2026-12-24T13:05:11Z
+LCAD,37,LCAD/36/0,P201,1,WALL CLEAN-OUT,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:05:15Z
+LCAD,37,LCAD/36/1,P201,2,WATER SERVICE ENTRANCE,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:05:24Z
+LCAD,37,LCAD/36/2,P201,3,HAMMER ARRESTER,Plumbing,Detail,Plumbing,Table,correct,Schedule,2026-12-24T13:06:15Z
+LCAD,37,LCAD/36/3,P201,4,FLOOR SINK,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:06:18Z
+LCAD,37,LCAD/36/4,P201,5,GAS CONNECTION TO KITCHEN EQUIPMENT DETAIL,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:06:19Z
+LCAD,37,LCAD/36/5,P201,6,TRAP PRIMER DETAIL,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:06:24Z
+LCAD,37,LCAD/36/6,P201,7,WALL CLEANOUT DETAIL,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:06:28Z
+LCAD,37,LCAD/36/7,P201,8,PIPE HANGER,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:07:01Z
+LCAD,37,LCAD/36/8,P201,9,VENT THRU ROOF DETAIL,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:07:02Z
+LCAD,37,LCAD/36/9,P201,10,DUPLEX INSTANT HOT WATER HEATER,Plumbing,Detail,Plumbing,Detail,accept,,2026-12-24T13:07:07Z
+LCAD,38,LCAD/37/0,P300,1,DOMESTIC WATER,Plumbing,,Plumbing,Perspective,correct,Schematic,2026-12-24T13:07:43Z
+LCAD,38,LCAD/37/1,P300,2,SANITARY AND VENT RISER,Plumbing,,Plumbing,Perspective,correct,Schematic,2026-12-24T13:07:44Z
+LCAD,39,LCAD/38/0,E1.0,1,RISER DIAGRAM,Electrical,,Electrical,,accept,Schematic,2026-12-24T13:07:33Z
+LCAD,39,LCAD/38/1,E1.0,,GROUNDING DETAIL,Electrical,,Electrical,Detail,correct,Schematic,2026-12-24T13:07:54Z
+LCAD,40,LCAD/39/0,E2.0,1,ELECTRICAL LIGHTING PLAN,Lighting,Plan,Lighting,Plan,accept,,2026-12-24T13:07:57Z
+LCAD,41,LCAD/40/0,E3.0,1,ELECTRICAL POWER PLAN,Electrical,Plan,Electrical,Plan,accept,,2026-12-24T13:07:58Z
+LCAD,41,LCAD/40/1,E3.0,2,EMERGENCY SHUT OFF DETAIL,Electrical,,Electrical,Detail,correct,Schematic,2026-12-24T13:08:14Z
+LCAD,42,LCAD/41/0,E4.0,E2.0,ELECTRICAL SITE PLAN,Electrical,Plan,Electrical,Plan,accept,,2026-12-24T13:08:16Z
+LCAD,42,LCAD/41/1,E4.0,,POLE BASE DETAIL,Electrical,Detail,Electrical,Detail,accept,,2026-12-24T13:08:19Z
+LCAD,48,LCAD/47/0,FP2.0,,FIRE PROTECTION DRY PIPE VALVE DETAIL:,FireLifeSafety,Detail,FireLifeSafety,Detail,accept,,2026-12-24T13:08:29Z
+LCAD,48,LCAD/47/1,FP2.0,,FIRE PROTECTION RISER CHECK SERVICE ENTRANCE DETAIL:,FireLifeSafety,Detail,FireLifeSafety,Detail,accept,,2026-12-24T13:08:31Z
+LCAD,48,LCAD/47/2,FP2.0,1,FIRE PROTECTION PLAN,FireLifeSafety,Plan,FireLifeSafety,Plan,accept,,2026-12-24T13:08:36Z
